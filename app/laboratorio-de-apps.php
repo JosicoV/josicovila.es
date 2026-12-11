@@ -508,15 +508,16 @@ function render_specimen(array $app, array $stage_meta, array $icons, string $gi
   <a class="nav-logo" href="/" aria-label="Inicio JosicoVila.es">
     <img src="/media/img/firma-transparente-blanco.png" alt="Josico Vila" width="120" height="36">
   </a>
-  <ul class="nav-links" role="list">
+  <button class="nav-hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links-menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="nav-links-menu" role="list">
     <li><a href="/">Blog</a></li>
+    <li><a href="/obras/">Obras</a></li>
     <li><a href="/mundo3D/">Mundo 3D</a></li>
     <li><a href="/blog/guia-nuevos-jugadores/">Guía</a></li>
     <li><a href="/laboratorio-de-apps/" aria-current="page">Laboratorio</a></li>
   </ul>
-  <button class="nav-hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links-menu">
-    <span></span><span></span><span></span>
-  </button>
   <a class="nav-cta" href="/mundo3D/" aria-label="Jugar al Mundo 3D de Josico Vila">▶ Jugar ahora</a>
 </nav>
 

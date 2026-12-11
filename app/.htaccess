@@ -18,6 +18,9 @@
     # Mundo 3D
     RewriteRule ^mundo3D/?$ index-juego.php [L,QSA]
 
+    # Biblioteca de Obras
+    RewriteRule ^obras(?:/.*)?$ obras.php [L]
+
     # Blog — tag must come before post (tag has two segments: tag/nombre)
     RewriteRule ^blog/tag/([^/]+)/?$ index.php?tag=$1 [L,QSA]
     RewriteRule ^blog/([^/]+)/?$    index.php?post=$1 [L,QSA]

@@ -690,7 +690,7 @@ h1.post-title {
   article.card.wide { flex-direction: column; }
   article.card.wide .card-img { width: 100%; min-height: 220px; aspect-ratio: 16/9; }
 }
-@media (max-width: 600px) {
+@media (max-width: 760px) {
   nav.site-nav {
     padding: 0 1.2rem;
     flex-wrap: wrap;
@@ -718,6 +718,9 @@ h1.post-title {
     border-bottom: 1px solid color-mix(in oklch, var(--border) 60%, transparent);
   }
   .nav-links li:last-child a { border-bottom: none; }
+}
+
+@media (max-width: 600px) {
   .blog-hero-content { padding: 0 1.2rem; }
   .filter-inner { padding: 0 1.2rem; }
   .blog-main { padding: 2.5rem 0 4rem; }

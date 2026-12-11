@@ -8,7 +8,9 @@ services:
       dockerfile: Dockerfile
     container_name: josicovila-es-web
     ports:
-      - "8081:80"
+      - "127.0.0.1:8081:80"
+    environment:
+      OBRAS_PILOTO_LOCAL: "1"
     volumes:
       - ./app:/var/www/html
       - ./data/cristal-musica:/var/www/html/CRISTAL/musica
