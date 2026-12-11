@@ -1655,6 +1655,66 @@ $blogPosts = [
         'meta_description' => 'Descubre cómo la narrativa ambiental de JosicoVila.es da vida al pueblo, las islas flotantes y sus rincones especiales mediante sonidos, atmósferas y exploración intuitiva.',
         'tags' => ['narrativa ambiental', 'exploración', 'sonidos posicionales', 'islas flotantes', 'mundo 3D', 'JosicoVila.es', 'diseño de juego']
     ],
+    [
+        'slug' => 'del-vibe-coding-a-los-sistemas-multiagente',
+        'title' => 'Del Vibe Coding a los sistemas multiagente: cómo ha cambiado mi forma de programar',
+        'date' => '2026-12-11',
+        'content' => '
+        <img src="/BLOG_media/media/img/del-vibe-coding-a-los-sistemas-multiagente.png" alt="Un taller de programación con varios agentes de inteligencia artificial colaborando" title="Un taller de programación con varios agentes de inteligencia artificial colaborando" loading="lazy">
+        <br><br>
+        <p>En mayo de 2025 os contaba cómo la inteligencia artificial se había convertido en una aliada creativa. Desde entonces he seguido experimentando con ella, y mi forma de utilizarla para programar ha cambiado bastante.</p>
+        <h2>De una conversación a un equipo de trabajo</h2>
+        <p>Con herramientas como OpenAI Codex, Claude Code y OpenCode he pasado de pedir cambios directamente a experimentar con procesos más estructurados. El Vibe Coding sigue siendo útil para probar ideas o resolver pequeños cambios. Pero cuando el proyecto crece, también crece la necesidad de controlar qué se modifica y por qué.</p>
+        <p>Ahí entran el <strong>Spec-Driven Development (SDD)</strong> y los sistemas multiagente. En mis experimentos, un agente puede coordinar el trabajo, otro diseñar la arquitectura, otro implementar los cambios y otro revisar el resultado.</p>
+        <h2>Dos familias de modelos, distintas perspectivas</h2>
+        <p>Una de las cosas que más me interesa es utilizar modelos de diferentes proveedores para implementar y revisar código. La revisión cruzada puede ayudar a detectar errores que una primera revisión no encontró, aunque no sustituye las pruebas ni garantiza que todo esté bien.</p>
+        <h2>La decisión sigue siendo mía</h2>
+        <p>No todos los cambios necesitan semejante organización. A veces basta una conversación con Codex; otras veces prefiero definir requisitos, pruebas y límites antes de tocar el código. Lo interesante es elegir el proceso adecuado para cada tarea.</p>
+        <p>La inteligencia artificial no ha hecho que pierda las ganas de programar. Al contrario: me ha dado nuevas formas de experimentar con ideas que antes habría tardado mucho más en explorar.</p>
+        ',
+        'meta_description' => 'Cómo ha evolucionado el desarrollo asistido por IA de Josico Vila: Vibe Coding, SDD, Codex, Claude Code y sistemas multiagente.',
+        'tags' => ['inteligencia artificial', 'Codex', 'Claude Code', 'SDD', 'multiagentes', 'desarrollo web']
+    ],
+    [
+        'slug' => 'dos-webs-un-universo-creativo',
+        'title' => 'Dos webs, un mismo universo creativo: JosicoVila.es y JosicoVila.com',
+        'date' => '2026-12-11',
+        'content' => '
+        <img src="/BLOG_media/media/img/dos-webs-un-universo-creativo.png" alt="Un dragón junto a dos portales, uno hacia un pueblo medieval y otro hacia un universo musical" title="Un dragón junto a dos portales, uno hacia un pueblo medieval y otro hacia un universo musical" loading="lazy">
+        <br><br>
+        <p>Si has llegado hasta aquí explorando el Pueblo de los Dragones, quizá te hayas preguntado por qué tengo dos páginas web. Ambas llevan mi nombre, pero cada una tiene una forma distinta de acercarte a lo que hago.</p>
+        <h2>JosicoVila.es: descubrir a través de un mundo</h2>
+        <p>Esta web nació de las ganas de unir programación, música y escritura en un lugar que pudiera recorrerse. Los dragones, los portales y las islas flotantes son una manera de convertir esa curiosidad en un viaje.</p>
+        <p>Aquí también tiene su lugar <strong>El Códice</strong>, dentro del universo de JosicoVila.es.</p>
+        <h2>JosicoVila.com: otra forma de escuchar</h2>
+        <p>En <a href="https://josicovila.com/" target="_blank" rel="noopener noreferrer">JosicoVila.com</a> he querido dar un acceso más directo a mi trabajo musical. Allí puedo organizar las composiciones, facilitar su búsqueda y dedicar espacio a la música sin necesidad de recorrer primero un escenario 3D.</p>
+        <h2>Dos caminos que se complementan</h2>
+        <p>No quiero que una web sustituya a la otra. Me gusta que puedas elegir entre explorar con calma un mundo de fantasía o ir directamente a buscar una melodía. Son dos maneras distintas de compartir una misma inquietud creativa.</p>
+        <p>Y detrás de ambas sigue estando la motivación que me acompaña desde el principio: todo por y para mis sobrinos.</p>
+        ',
+        'meta_description' => 'Conoce las diferencias entre JosicoVila.es, el Pueblo de los Dragones, y JosicoVila.com, una plataforma centrada en la música instrumental de Josico Vila.',
+        'tags' => ['JosicoVila.es', 'JosicoVila.com', 'música instrumental', 'mundo 3D', 'El Códice']
+    ],
+    [
+        'slug' => 'curriculum-renovado-nueva-etapa',
+        'title' => 'Un currículum renovado para una nueva etapa profesional',
+        'date' => '2026-12-11',
+        'content' => '
+        <img src="/BLOG_media/media/img/curriculum-renovado-nueva-etapa.png" alt="Mesa de trabajo con un currículum de dos columnas y un ordenador portátil" title="Mesa de trabajo con un currículum de dos columnas y un ordenador portátil" loading="lazy">
+        <br><br>
+        <p>Hoy quiero compartir una novedad un poco diferente a las habituales del blog. He preparado una nueva versión de mi currículum, tanto en español como en inglés, para reflejar mejor mi trayectoria y todo lo que he aprendido durante estos últimos años.</p>
+        <h2>Dos etapas en Visual Technologies</h2>
+        <p>Mi experiencia en Visual Technologies se divide en dos periodos: de junio de 2023 a junio de 2024 y de octubre de 2025 a noviembre de 2026. Allí he trabajado en proyectos de desarrollo web, entre ellos la aplicación Inspector y las webs corporativas.</p>
+        <h2>Una competencia que ha ganado protagonismo</h2>
+        <p>He querido dar un espacio propio al desarrollo asistido por inteligencia artificial. Es un ámbito en el que he dedicado muchas horas a experimentar con herramientas, metodologías, agentes especializados y modelos de lenguaje en local.</p>
+        <h2>Un diseño pensado también para el papel</h2>
+        <p>El nuevo diseño reúne el contenido en una sola página A4, con dos columnas, fotografía y código QR. La idea es que resulte cómodo tanto para consultar en pantalla como para imprimir.</p>
+        <p>Estoy abierto a nuevas oportunidades profesionales como desarrollador Full Stack y a proyectos en los que pueda aplicar mi experiencia con inteligencia artificial.</p>
+        <p>Puedes consultar mi perfil profesional en <a href="/curriculum/es/">español</a> o en <a href="/resume/en/">inglés</a>.</p>
+        ',
+        'meta_description' => 'José Vila prepara un currículum bilingüe renovado con su experiencia Full Stack, sus dos etapas en Visual Technologies y desarrollo asistido por IA.',
+        'tags' => ['currículum', 'desarrollo Full Stack', 'inteligencia artificial', 'trayectoria profesional', 'Josico Vila']
+    ],
     // Añade más entradas aquí en el futuro
 ];
 ?>
