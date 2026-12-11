@@ -185,8 +185,11 @@ usort($blogPosts, function($a, $b) {
 $all_posts = $blogPosts;
 
 // ── URL & routing ──
-$proto    = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off' || ($_SERVER['SERVER_PORT'] ?? 80) == 443) ? 'https:' : 'http:';
 $host     = $_SERVER['HTTP_HOST'] ?? 'josicovila.es';
+$is_public_host = in_array(strtolower(explode(':', $host, 2)[0]), ['josicovila.es', 'www.josicovila.es'], true);
+// The public site terminates HTTPS at the reverse proxy.
+$is_https = $is_public_host || (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') || ($_SERVER['SERVER_PORT'] ?? 80) == 443;
+$proto    = $is_https ? 'https:' : 'http:';
 $base_url = $proto . '//' . $host;
 
 $currentPost        = null;
