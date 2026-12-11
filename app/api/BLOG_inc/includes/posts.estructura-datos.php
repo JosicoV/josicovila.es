@@ -1715,6 +1715,123 @@ $blogPosts = [
         'meta_description' => 'José Vila prepara un currículum bilingüe renovado con su experiencia Full Stack, sus dos etapas en Visual Technologies y desarrollo asistido por IA.',
         'tags' => ['currículum', 'desarrollo Full Stack', 'inteligencia artificial', 'trayectoria profesional', 'Josico Vila']
     ],
+    [
+        'slug' => 'autonomous-worlds-personajes-autonomos',
+        'title' => 'Autonomous Worlds: ¿y si los personajes de un mundo digital tuvieran iniciativa propia?',
+        'date' => '2026-12-11',
+        'content' => '
+        <img src="/BLOG_media/media/img/autonomous-worlds-personajes-autonomos.png" alt="Personajes y agentes digitales explorando un universo de islas flotantes" title="Personajes y agentes digitales explorando un universo de islas flotantes" loading="lazy">
+        <br><br>
+        <p>Hay una pregunta que lleva tiempo rondándome: ¿qué pasaría si los personajes de un mundo digital no se limitaran a esperar a que el jugador les hablara? De esa curiosidad nace <strong>Autonomous Worlds (AW)</strong>, un proyecto personal de experimentación con inteligencia artificial y personajes autónomos. No se trata de anunciar un juego terminado, sino de compartir una línea de investigación que me resulta especialmente apasionante.</p>
+        <h2>Más allá de los diálogos predefinidos</h2>
+        <p>En muchos videojuegos, los personajes tienen un conjunto de respuestas escritas de antemano. Esto funciona estupendamente cuando queremos controlar la narrativa, pero me interesa explorar otra posibilidad: personajes que puedan interpretar el contexto, recordar lo ocurrido y decidir cuándo tienen algo que aportar. No pretendo eliminar los guiones, sino experimentar con una capa adicional de comportamiento.</p>
+        <h2>Conversaciones que no dependen de mí</h2>
+        <p>Imaginemos que estoy hablando con Suki y Ashley. Si Suki pregunta directamente a Ashley qué música le gusta, me gustaría que Ashley pudiera contestar sin que yo tuviera que intervenir. Incluso si nadie la menciona, podría tener sentido que se incorporase a una conversación sobre un asunto que le interesa. La diferencia parece pequeña, pero puede cambiar por completo la sensación de estar conversando con varios personajes.</p>
+        <h2>Memoria, personalidad y contexto</h2>
+        <p>Para conseguirlo no basta con enviar una pregunta a un modelo de lenguaje. Hay que decidir qué información recibe cada personaje, qué acontecimientos merece la pena recordar y cómo mantener una personalidad coherente. También importa que los recuerdos puedan actualizarse y que un personaje no conozca automáticamente todo lo que saben los demás. Son decisiones de diseño tan importantes como la elección del modelo.</p>
+        <h2>El reto de darles iniciativa sin perder el control</h2>
+        <p>Una conversación autónoma también plantea problemas técnicos. ¿Qué ocurre si escribo un mensaje mientras un personaje está preparando su respuesta? ¿Y si la conversación cambia antes de que termine? Estoy explorando formas de organizar intervenciones, priorizar menciones directas y descartar respuestas que hayan perdido su sentido. No quiero que todos hablen constantemente, sino que sepan cuándo intervenir y cuándo escuchar.</p>
+        <h2>Un laboratorio en evolución</h2>
+        <p>El proyecto sigue en desarrollo y las pruebas son fundamentales para distinguir una demostración bonita de un comportamiento realmente consistente. Me interesa tanto la arquitectura que sostiene el sistema como la experiencia que percibe quien conversa con él. AW es independiente del Pueblo de los Dragones; comparten mi curiosidad por los mundos digitales, pero no estoy anunciando una integración entre ambos.</p>
+        <p>Quizá lo más fascinante de este camino sea descubrir que construir personajes convincentes no consiste únicamente en enseñarles a hablar, sino también en diseñar las condiciones para que sus silencios, recuerdos e intervenciones tengan sentido.</p>
+        ',
+        'meta_description' => 'Exploro con Autonomous Worlds cómo crear personajes digitales con memoria, iniciativa y conversaciones más naturales mediante inteligencia artificial.',
+        'tags' => ['Autonomous Worlds', 'inteligencia artificial', 'agentes autónomos', 'narrativa interactiva', 'desarrollo de software']
+    ],
+    [
+        'slug' => 'jv-studio-programacion-composicion-musical',
+        'title' => 'JV Studio: cuando la programación y la composición musical se encuentran',
+        'date' => '2026-12-11',
+        'content' => '
+        <img src="/BLOG_media/media/img/jv-studio-programacion-composicion-musical.png" alt="Estudio de composición musical con teclado, instrumentos y herramientas digitales" title="Estudio de composición musical con teclado, instrumentos y herramientas digitales" loading="lazy">
+        <br><br>
+        <p>Desde que empecé a componer música instrumental en 2018, he pasado muchas horas entre teclados, instrumentos virtuales y programas de producción musical. Pero hay otra actividad a la que dedico todavía más tiempo: programar. <strong>JV Studio</strong>, dentro de <a href="https://josicovila.com/">JosicoVila.com</a>, representa una forma de acercar esas dos pasiones.</p>
+        <h2>De escuchar música a experimentar con ella</h2>
+        <p>Mi catálogo musical permite descubrir composiciones ya terminadas. Un estudio musical plantea una experiencia diferente: acercarse al sonido como material creativo. Me interesa que la tecnología no sea una barrera entre una idea y su expresión, y que un navegador pueda convertirse también en un lugar para experimentar con instrumentos.</p>
+        <h2>Una biblioteca de sonidos</h2>
+        <p>En el trabajo realizado para JV Studio he reunido una biblioteca de 17 instrumentos y 789 muestras de audio. Detrás de esas cifras hay cuestiones que me interesan mucho como desarrollador: cómo organizar los recursos, cuándo cargarlos y cómo ofrecer una experiencia fluida sin descargar más datos de los necesarios. Una biblioteca sonora no solo debe sonar bien; también tiene que ser manejable.</p>
+        <h2>El reto técnico del audio en la web</h2>
+        <p>Al trabajar con audio interactivo, la latencia importa especialmente. Entre una acción del usuario y el sonido correspondiente debe transcurrir el menor tiempo posible. La gestión de la memoria, la reproducción simultánea de sonidos y las restricciones de audio de los navegadores son aspectos que conviene tener presentes. Son retos muy distintos de los que encontramos al desarrollar una página informativa.</p>
+        <h2>Dos formas de entender un mismo proyecto</h2>
+        <p>Como compositor, me interesa la expresividad de un instrumento y las posibilidades que ofrece al combinarlo con otros. Como programador, me preocupan la arquitectura, la interfaz y el rendimiento. JV Studio es precisamente el lugar donde esas dos perspectivas se encuentran y donde una decisión técnica puede acabar teniendo consecuencias creativas.</p>
+        <h2>Crear herramientas también es crear</h2>
+        <p>No pretendo presentar JV Studio como sustituto de un estudio profesional de producción musical. Lo veo como una oportunidad para aprender, experimentar y acercar la música a la web de otra manera. Construir una herramienta que permita explorar sonidos tiene para mí un encanto parecido al de escribir una melodía: empiezas con piezas pequeñas y poco a poco descubres cómo pueden encajar.</p>
+        <p>Si quieres conocer la vertiente musical de mis proyectos, te invito a visitar JosicoVila.com. Allí conviven mi catálogo instrumental y este interés por construir nuevas herramientas creativas.</p>
+        ',
+        'meta_description' => 'Conoce JV Studio, mi proyecto musical en JosicoVila.com que une instrumentos virtuales, muestras de audio y programación web.',
+        'tags' => ['JV Studio', 'JosicoVila.com', 'música instrumental', 'audio web', 'instrumentos virtuales']
+    ],
+    [
+        'slug' => 'el-codice-palabras-que-perduran',
+        'title' => 'El Códice: palabras que perduran dentro de un universo digital',
+        'date' => '2026-12-11',
+        'content' => '
+        <img src="/BLOG_media/media/img/el-codice-palabras-que-perduran.png" alt="Códice ilustrado abierto en una biblioteca de fantasía iluminada por velas" title="Códice ilustrado abierto en una biblioteca de fantasía iluminada por velas" loading="lazy">
+        <br><br>
+        <p>Cuando empecé a imaginar JosicoVila.es, tenía claro que no quería limitarme a mostrar mis creaciones en una sucesión de enlaces. Quería que la música y las palabras tuvieran un lugar dentro de un universo propio. Hoy quiero dedicar unas líneas a <strong>El Códice</strong>, un proyecto que pertenece a JosicoVila.es, y a la importancia que tiene la escritura dentro de todo lo que hago.</p>
+        <h2>Las historias como parte de mi mundo</h2>
+        <p>Escribir me permite explorar ideas de una manera distinta a la programación o la música. Un relato puede detenerse en un instante, plantear una pregunta incómoda o imaginar una realidad que no existe. No todas las historias necesitan un universo gigantesco; algunas encuentran su fuerza precisamente en lo que dejan sin explicar.</p>
+        <h2>Leer y escuchar</h2>
+        <p>En el Pueblo de los Dragones he querido integrar mis relatos originales y mis libros dentro de la experiencia de exploración. Los relatos también cuentan con versiones narradas por mí, una forma distinta de acercarse a las palabras. Leer una historia a nuestro propio ritmo y escucharla con una voz que marca las pausas pueden producir sensaciones diferentes, incluso cuando el texto es el mismo.</p>
+        <h2>El valor de descubrir sin prisas</h2>
+        <p>Me gusta la idea de que una historia pueda encontrarse por curiosidad. En el mundo 3D, los portales y los rincones dedicados a la literatura forman parte de esa filosofía. No quiero que la lectura se convierta en una obligación para avanzar: prefiero que sea una invitación a detenerse y descubrir algo nuevo.</p>
+        <h2>Literatura y tecnología</h2>
+        <p>El Códice me sirve también para reflexionar sobre cómo presentamos las obras escritas en Internet. Un entorno interactivo puede aportar atmósfera y contexto, mientras que una presentación directa puede facilitar que alguien encuentre un texto concreto. Ambas formas de acceso tienen valor y me interesa explorar cómo pueden complementarse sin que una reste importancia a la otra.</p>
+        <h2>Una motivación que sigue intacta</h2>
+        <p>Muchos de mis proyectos nacen del deseo de compartir con mis sobrinos aquello que hago: programar, componer y escribir. Me gusta pensar que las historias tienen una vida más allá del momento en que las terminamos y que pueden volver a encontrarse tiempo después, con una mirada diferente. Esa motivación sigue presente en JosicoVila.es y en El Códice.</p>
+        <p>Porque a veces una página escrita puede ser un lugar tan interesante para explorar como una isla flotante. Solo necesita que alguien tenga la curiosidad de abrirla.</p>
+        ',
+        'meta_description' => 'Una reflexión sobre El Códice, la literatura y las historias que forman parte del universo creativo de JosicoVila.es.',
+        'tags' => ['El Códice', 'JosicoVila.es', 'literatura', 'relatos cortos', 'libros', 'narrativa']
+    ],
+    [
+        'slug' => 'generacion-contenido-multimedia-ia',
+        'title' => 'Crear con inteligencia artificial: de una idea a una pieza multimedia',
+        'date' => '2026-12-11',
+        'content' => '
+        <img src="/BLOG_media/media/img/generacion-contenido-multimedia-ia.png" alt="Taller creativo con herramientas digitales de imagen, vídeo, sonido y escritura" title="Taller creativo con herramientas digitales de imagen, vídeo, sonido y escritura" loading="lazy">
+        <br><br>
+        <p>Cuando empecé a utilizar inteligencia artificial en mis proyectos, buena parte de mi atención estaba puesta en la programación. Con el tiempo he ido explorando otras posibilidades: generar imágenes para acompañar una publicación, preparar materiales visuales para la música y experimentar con procesos de edición de vídeo. Me interesa especialmente la relación entre estas herramientas y una idea creativa que ya existe.</p>
+        <h2>Todo empieza antes del prompt</h2>
+        <p>Una imagen espectacular no siempre es la imagen adecuada. Antes de generar nada, intento pensar qué quiero comunicar, a quién va dirigido y dónde se verá. Una portada horizontal para el blog tiene necesidades diferentes de un vídeo vertical para redes sociales. La composición, el encuadre y la coherencia visual importan tanto como el nivel de detalle.</p>
+        <h2>De una imagen a una secuencia</h2>
+        <p>El vídeo añade otra dimensión al problema: la continuidad. Un personaje que cambia de aspecto entre planos o un movimiento que no encaja con la escena puede romper la ilusión. Por eso me interesa organizar el trabajo en pequeñas secuencias, seleccionar las mejores tomas y utilizar la edición para darles ritmo. La generación es una parte del proceso, no necesariamente el resultado final.</p>
+        <h2>La música como punto de partida</h2>
+        <p>En mi caso hay una ventaja creativa: dispongo de composiciones instrumentales propias que pueden servir de hilo conductor. Puedo imaginar una secuencia a partir de una melodía y buscar imágenes que acompañen sus cambios de intensidad. Esto no significa que la música esté generada por IA; son dos disciplinas que pueden colaborar sin confundirse.</p>
+        <h2>Automatización con criterio</h2>
+        <p>También he experimentado con bibliotecas de efectos y procesos de edición que se pueden controlar mediante scripts y configuraciones. La posibilidad de reutilizar un efecto, producir varias versiones o comprobar automáticamente ciertos requisitos me parece especialmente interesante. Aun así, una revisión visual sigue siendo imprescindible: un resultado técnicamente correcto puede no transmitir lo que buscaba.</p>
+        <h2>Licencias, transparencia y responsabilidad</h2>
+        <p>Crear materiales multimedia implica prestar atención a las licencias de los recursos, a las condiciones de uso de los modelos y a los derechos de las personas representadas. También considero importante distinguir una ilustración generada de una fotografía documental cuando esa diferencia sea relevante. La facilidad para producir imágenes no elimina esas responsabilidades.</p>
+        <p>Para mí, el objetivo no es producir contenido por producirlo. Es disponer de nuevas herramientas para contar historias, acompañar mis composiciones y dar forma a ideas que antes resultaban más difíciles de llevar a la práctica.</p>
+        ',
+        'meta_description' => 'Comparto mi experiencia experimentando con IA para imágenes, vídeo y flujos multimedia, manteniendo el criterio creativo y técnico.',
+        'tags' => ['inteligencia artificial', 'generación multimedia', 'vídeo', 'imágenes', 'automatización', 'creatividad']
+    ],
+    [
+        'slug' => 'modelos-lenguaje-local-laboratorio-ia',
+        'title' => 'Modelos de lenguaje en local: mi propio laboratorio de inteligencia artificial',
+        'date' => '2026-12-11',
+        'content' => '
+        <img src="/BLOG_media/media/img/modelos-lenguaje-local-laboratorio-ia.png" alt="Ordenador personal con tarjeta gráfica e interfaz de modelos de lenguaje locales" title="Ordenador personal con tarjeta gráfica e interfaz de modelos de lenguaje locales" loading="lazy">
+        <br><br>
+        <p>¿Es posible utilizar un modelo de lenguaje sin enviar cada pregunta a un servicio externo? Esta cuestión me ha llevado a experimentar con modelos de inteligencia artificial ejecutados en mi propio ordenador. No busco sustituir todas las herramientas que utilizo en la nube, sino comprender mejor qué puedo hacer con mis recursos y construir un pequeño laboratorio de pruebas.</p>
+        <h2>Qué significa ejecutar un modelo en local</h2>
+        <p>En lugar de enviar una petición a un proveedor remoto, el ordenador carga los parámetros del modelo y realiza la inferencia con sus propios recursos. Para ello se necesita un motor de ejecución y suficiente memoria. Una tarjeta gráfica puede acelerar considerablemente el proceso, aunque también existen configuraciones que utilizan la CPU o combinan ambos tipos de procesamiento.</p>
+        <h2>Las herramientas con las que he experimentado</h2>
+        <p>Entre las herramientas que he probado están <strong>Ollama y Open WebUI</strong>. La primera facilita la ejecución de modelos y ofrece una interfaz de programación; la segunda permite interactuar con ellos desde una interfaz web. También he experimentado con modelos de las familias Llama y Qwen, incluyendo variantes orientadas a tareas de programación. Lo interesante es comparar cómo responden ante una misma tarea y no quedarse únicamente con el nombre del modelo.</p>
+        <h2>Los límites del hardware</h2>
+        <p>Mi equipo de sobremesa cuenta con una RTX 4060 de 8 GB de memoria gráfica. Eso obliga a elegir con cuidado el tamaño de los modelos y su configuración. La cuantización reduce la memoria que ocupan los parámetros, a cambio de posibles pérdidas de precisión. Además, el contexto de la conversación y otros elementos del motor de inferencia también consumen memoria. No basta con comprobar cuánto pesa el archivo del modelo.</p>
+        <h2>Privacidad y control</h2>
+        <p>Un modelo local puede procesar información sin enviarla a un proveedor externo, siempre que el resto del flujo también esté configurado para trabajar de esa manera. Las interfaces, extensiones y herramientas conectadas pueden introducir comunicaciones externas, así que conviene revisar la configuración. Tener el modelo en casa no equivale automáticamente a tener un sistema privado o seguro.</p>
+        <h2>Aplicaciones y experimentación</h2>
+        <p>Me interesa utilizar estos modelos para pequeñas tareas de programación, clasificación de información y experimentos con personajes digitales. También permiten probar interfaces y sistemas de memoria sin depender de una llamada remota para cada interacción. Hay que evaluar la calidad de las respuestas y elegir las tareas según las capacidades reales de cada modelo.</p>
+        <h2>Local y nube: dos herramientas complementarias</h2>
+        <p>No considero que una opción deba eliminar a la otra. Los modelos locales ofrecen control y un espacio muy interesante para experimentar; los servicios remotos pueden aportar capacidades que mi hardware no permite ejecutar cómodamente. Mi intención es combinar ambos enfoques y seguir aprendiendo dónde tiene sentido utilizar cada uno.</p>
+        <p>Al final, lo que más disfruto es poder abrir el ordenador, probar una idea y entender un poco mejor cómo funciona la tecnología que tengo entre manos.</p>
+        ',
+        'meta_description' => 'Mi experiencia con Ollama, Open WebUI y modelos de lenguaje locales: recursos, cuantización, privacidad y aplicaciones prácticas.',
+        'tags' => ['LLM', 'IA local', 'Ollama', 'Open WebUI', 'Llama', 'Qwen', 'hardware']
+    ],
     // Añade más entradas aquí en el futuro
 ];
 ?>
