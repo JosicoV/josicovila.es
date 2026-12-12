@@ -120,10 +120,23 @@ foreach (array_combine(array_keys($destinosAmazon), $libros) as $slug => $libro)
 comprobar(str_contains($cabeceras, '200 OK'), 'Música debe responder HTTP 200.');
 comprobar(str_contains($portada, 'href="/obras/musica/"'), 'La portada debe enlazar a Música.');
 comprobar(str_contains($listaMusica, 'href="https://josicovila.com/"'), 'Falta el enlace al catálogo musical.');
-comprobar(!preg_match('/<(audio|video|iframe)\b/i', $listaMusica), 'El listado debe reservar la escucha al catálogo musical.');
-preg_match_all('~<h2>(.*?)</h2>~', $listaMusica, $nombres);
+comprobar(preg_match_all('/<audio\b[^>]*>/', $listaMusica, $reproductores) === 1 &&
+    !str_contains($reproductores[0][0], 'autoplay') && str_contains($reproductores[0][0], 'preload="metadata"'),
+    'Debe haber un solo reproductor con precarga de metadatos y sin inicio automático.');
+comprobar(!preg_match('/<(video|iframe)\b/i', $listaMusica), 'El listado no debe incrustar vídeo.');
+preg_match_all('~<h2><a[^>]+data-reproducir-album[^>]*>(.*?)</a></h2>~', $listaMusica, $nombres);
 $albumes = obrasCatalogoMusica();
 comprobar(count($albumes) === 15 && array_map('html_entity_decode', $nombres[1]) === array_column($albumes, 'nombre'), 'El listado debe coincidir con los quince álbumes originales.');
+preg_match_all('~<a data-pista href="([^"]+)">~', $listaMusica, $pistas);
+$esperadas = [];
+foreach ($albumes as $album) {
+    foreach ($album['canciones'] as $cancion) {
+        $esperadas[] = obrasUrlPista($cancion['ruta'], getenv('OBRAS_PILOTO_LOCAL') === '1');
+    }
+}
+comprobar(count($esperadas) === 115 && $pistas[1] === $esperadas, 'Las 115 pistas deben enlazar a los MP3 originales en orden.');
+comprobar(obrasUrlPista('DragonRage/6Wind_in_my wings.mp3', false) === '/CRISTAL/musica/DragonRage/6Wind_in_my%20wings.mp3',
+    'La URL del MP3 debe codificar espacios y conservar las carpetas.');
 foreach ($albumes as $album) {
     $cubierta = obrasPortadaAlbum($album['imagen']);
     if ($cubierta === null) {

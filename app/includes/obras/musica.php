@@ -18,3 +18,14 @@ function obrasPortadaAlbum(string $archivo): ?string
     $ruta = '/CRISTAL/musica/DISCOS/' . $archivo;
     return is_file(__DIR__ . '/../..' . $ruta) ? $ruta : null;
 }
+
+function obrasUrlPista(string $archivo, bool $esLocal): string
+{
+    $segmentos = explode('/', $archivo);
+    $base = '/CRISTAL/musica/';
+    $ruta = $base . implode('/', array_map('rawurlencode', $segmentos));
+
+    return $esLocal && !is_file(__DIR__ . '/../..' . $base . $archivo)
+        ? 'https://josicovila.es' . $ruta
+        : $ruta;
+}

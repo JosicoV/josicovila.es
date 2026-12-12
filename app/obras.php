@@ -268,7 +268,7 @@ if ($obra) {
         </nav>
         <h1><?= $esc($nombreCategoria) ?></h1>
         <?php if ($esMusica): ?>
-        <p class="obras-entradilla"><?= count($catalogo) ?> álbumes instrumentales, del más reciente al primero. Abre cualquiera para ver sus temas.</p>
+        <p class="obras-entradilla"><?= count($catalogo) ?> álbumes instrumentales. Pulsa un título para escuchar el álbum o abre la lista para elegir un tema.</p>
         <p class="obras-acciones"><a class="obras-boton" href="https://josicovila.com/">Escuchar en JosicoVila.com</a></p>
         <?php elseif ($esLibro): ?>
         <p class="obras-entradilla"><?= count($catalogo) ?> libros publicados, disponibles en Amazon.</p>
@@ -292,13 +292,13 @@ if ($obra) {
             <?= $vinilo($album, $indice === 0 ? '(max-width: 760px) 80vw, 420px' : '260px', $indice > 0) ?>
             <div class="album-texto">
                 <p class="album-numero">Disco <?= count($catalogo) - $indice ?><?= $indice === 0 ? ' · El más reciente' : '' ?></p>
-                <h2><?= $esc($album['nombre']) ?></h2>
+                <h2><a class="obras-reproducir-album" data-reproducir-album href="<?= $esc(obrasUrlPista($album['canciones'][0]['ruta'], $esLocal)) ?>" aria-label="Reproducir álbum <?= $esc($album['nombre']) ?>"><?= $esc($album['nombre']) ?></a></h2>
                 <p><?= $esc(html_entity_decode(strip_tags($album['texto']), ENT_QUOTES | ENT_HTML5, 'UTF-8')) ?></p>
                 <details<?= $indice === 0 ? ' open' : '' ?>>
                     <summary><?= count($album['canciones']) ?> temas</summary>
                     <ol>
                         <?php foreach ($album['canciones'] as $cancion): ?>
-                        <li><?= $esc($cancion['nombre']) ?></li>
+                        <li><a data-pista href="<?= $esc(obrasUrlPista($cancion['ruta'], $esLocal)) ?>"><?= $esc($cancion['nombre']) ?></a></li>
                         <?php endforeach; ?>
                     </ol>
                 </details>
@@ -306,6 +306,7 @@ if ($obra) {
         </li>
         <?php endforeach; ?>
     </ul>
+    <script defer src="/js/obras-musica.js?v=<?= filemtime(__DIR__ . '/js/obras-musica.js') ?>"></script>
 
     <?php elseif ($esLibro): ?>
     <ul class="obras-libros">
@@ -445,6 +446,37 @@ if ($obra) {
         <img src="/media/img/firma-transparente-blanco.png" alt="Josico Vila" width="100" height="30">
     </div>
     <p>© <?= date('Y') ?> <a href="/">JosicoVila.es</a> · Blog personal sobre el <a href="/mundo3D/">Pueblo de los Dragones</a></p>
+    <?php if ($listado && $esMusica): ?>
+    <section class="obras-reproductor" aria-label="Reproductor de música" hidden>
+        <div class="obras-plato" aria-hidden="true">
+            <div class="obras-plato-disco"><span class="vinilo"></span></div>
+            <svg class="obras-plato-brazo" viewBox="0 0 24 106" fill="none">
+                <circle cx="12" cy="12" r="11" fill="#2a2e38"/>
+                <circle cx="12" cy="12" r="5.5" fill="#d9dbe0"/>
+                <path d="M12 12v76" stroke="#d9dbe0" stroke-width="3" stroke-linecap="round"/>
+                <path d="M8 84h8l-1.5 17h-5z" fill="#e8a33d"/>
+            </svg>
+        </div>
+        <div class="obras-reproductor-info" role="status">
+            <p data-titulo></p>
+            <p data-album-activo></p>
+            <p data-error></p>
+        </div>
+        <div class="obras-reproductor-controles">
+            <button type="button" data-salto="album-anterior" aria-label="Álbum anterior" title="Álbum anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14L3 12zM21 5v14l-9-7z"/></svg></button>
+            <button type="button" data-salto="pista-anterior" aria-label="Tema anterior" title="Tema anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h2.5v14H5zM19 5v14L8.5 12z"/></svg></button>
+            <button type="button" data-reproducir aria-label="Reproducir" title="Reproducir"><svg data-icono="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><svg data-icono="pausa" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4.5v16H6zM13.5 4H18v16h-4.5z"/></svg></button>
+            <button type="button" data-salto="pista-siguiente" aria-label="Tema siguiente" title="Tema siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 5H19v14h-2.5zM5 5v14l10.5-7z"/></svg></button>
+            <button type="button" data-salto="album-siguiente" aria-label="Álbum siguiente" title="Álbum siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5v14l9-7zM12 5v14l9-7z"/></svg></button>
+        </div>
+        <div class="obras-reproductor-tiempo">
+            <span data-transcurrido aria-hidden="true">0:00</span>
+            <input type="range" min="0" max="0" value="0" step="1" aria-label="Posición de reproducción" disabled>
+            <span data-duracion aria-hidden="true">–:––</span>
+        </div>
+        <audio preload="metadata"></audio>
+    </section>
+    <?php endif; ?>
 </footer>
 
 <script>
