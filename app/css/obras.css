@@ -472,7 +472,7 @@
     background: linear-gradient(to bottom, oklch(9% .018 260 / .15) 0, oklch(9% .018 260 / .82) 52%, var(--bg) 88%);
   }
 
-  .hoja { display: flex; }
+  .hoja { display: flex; align-items: stretch; }
   .escena { height: 300px; }
   .hoja-texto { padding: 1.2rem var(--margen) 2rem; }
 
