@@ -53,6 +53,7 @@
 
     const aviso = document.createElement('section');
     aviso.className = 'jv-consentimiento';
+    aviso.id = 'jv-consentimiento-aviso';
     aviso.setAttribute('aria-labelledby', 'jv-consentimiento-titulo');
     aviso.innerHTML = `
         <h2 id="jv-consentimiento-titulo">${texto.titulo}</h2>
@@ -64,24 +65,36 @@
     const preferencias = document.createElement('button');
     preferencias.type = 'button';
     preferencias.className = 'jv-consentimiento-preferencias';
-    preferencias.textContent = texto.ajustes;
+    preferencias.setAttribute('aria-label', texto.ajustes);
+    preferencias.setAttribute('aria-controls', aviso.id);
+    preferencias.title = texto.ajustes;
+    preferencias.innerHTML = '<span aria-hidden="true">🍪</span>';
+
+    function mostrarAviso(visible) {
+        aviso.hidden = !visible;
+        preferencias.setAttribute('aria-expanded', String(visible));
+    }
+
     preferencias.addEventListener('click', () => {
-        aviso.hidden = false;
-        aviso.querySelector('button').focus();
+        const abrir = aviso.hidden;
+        mostrarAviso(abrir);
+        if (abrir) aviso.querySelector('button').focus();
+    });
+    aviso.addEventListener('keydown', event => {
+        if (event.key !== 'Escape') return;
+        mostrarAviso(false);
+        preferencias.focus();
     });
 
     const inicial = leerEleccion();
-    aviso.hidden = inicial === 'aceptar' || inicial === 'rechazar';
-    document.body.append(aviso);
-    const pie = document.querySelector('footer');
-    if (!pie) preferencias.classList.add('jv-consentimiento-flotante');
-    (pie || document.body).append(preferencias);
+    mostrarAviso(inicial !== 'aceptar' && inicial !== 'rechazar');
+    document.body.append(preferencias, aviso);
 
     aviso.addEventListener('click', event => {
         const eleccion = event.target.closest('button[data-eleccion]')?.dataset.eleccion;
         if (!eleccion) return;
         document.cookie = clave + '=' + eleccion + '; Path=/; Max-Age=15552000; SameSite=Lax' + dominio + seguro;
-        aviso.hidden = true;
+        mostrarAviso(false);
         preferencias.focus({ preventScroll: true });
         if (eleccion === 'aceptar') cargarAnalytics();
         else desactivarAnalytics();
