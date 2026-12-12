@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 $raiz = '/var/www/html';
+require $raiz . '/includes/obras/comun.php';
 require $raiz . '/includes/obras/relatos.php';
 require $raiz . '/includes/obras/libros.php';
 require $raiz . '/includes/obras/musica.php';
@@ -76,7 +77,7 @@ foreach (OBRAS_RELATOS_VISIBLES as $slug => $id) {
 
 [$portada, $cabeceras] = consultar('/obras/');
 comprobar(str_contains($cabeceras, '200 OK') && str_contains($portada, 'href="/obras/relatos/"'), 'La portada debe enlazar a Relatos.');
-foreach (['/blog/', '/laboratorio-de-apps/'] as $rutaMenu) {
+foreach (['/blog/', '/laboratorio-de-apps/', '/obras/', '/obras/relatos/', '/obras/relatos/bruja/'] as $rutaMenu) {
     [$paginaMenu, $respuestaMenu] = consultar($rutaMenu);
     comprobar(str_contains($respuestaMenu, '200 OK'), 'No responde la página con el menú: ' . $rutaMenu);
     comprobar(preg_match('~<nav class="site-nav".*?</nav>~s', $paginaMenu, $menu) === 1, 'No aparece el menú principal.');
@@ -103,7 +104,9 @@ comprobar($enlaces[1] === array_keys($destinosAmazon), 'El listado debe incluir 
 foreach (array_combine(array_keys($destinosAmazon), $libros) as $slug => $libro) {
     [$ficha, $cabeceras] = consultar('/obras/libros/' . $slug . '/');
     comprobar(str_contains($cabeceras, '200 OK'), 'La ficha debe responder HTTP 200.');
-    comprobar(str_contains($ficha, '<h1>' . htmlspecialchars($libro['nombre'], ENT_QUOTES, 'UTF-8') . '</h1>'), 'No coincide el título: ' . $slug);
+    [$tituloLibro, $anioLibro] = obrasTituloYAnio($libro['nombre']);
+    comprobar($anioLibro !== null && str_contains($ficha, '<span>' . $anioLibro . '</span>'), 'No aparece el año: ' . $slug);
+    comprobar(str_contains($ficha, '<h1>' . htmlspecialchars($tituloLibro, ENT_QUOTES, 'UTF-8') . '</h1>'), 'No coincide el título: ' . $slug);
     comprobar(str_contains($ficha, '<p>' . htmlspecialchars($libro['descripcion'], ENT_QUOTES, 'UTF-8') . '</p>'), 'No coincide la sinopsis: ' . $slug);
     comprobar(str_contains($ficha, 'href="https://www.amazon.es/dp/' . $destinosAmazon[$slug] . '"'), 'El enlace de Amazon no coincide: ' . $slug);
     comprobar(str_contains($ficha, 'href="/obras/libros/"'), 'Falta el regreso al listado.');

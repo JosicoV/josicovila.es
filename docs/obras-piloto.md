@@ -36,3 +36,9 @@ Los formatos aparecen si el archivo correspondiente está en `data/relatos-audio
 ## Verificación
 
 La [prueba PHP](../tests/obras-piloto.php) compara el contenido de las fichas con sus fuentes. También cubre saneado, control de visibilidad, orden, estado HTTP, medios y los cuatro destinos de Amazon tal como salen en el HTML local. Chrome comprobó el listado de Relatos a 320, 390, 768 y 1440 px, su primer foco de teclado y las trece fichas a 390 px. Las portadas se decodificaron y los trece reproductores leyeron los metadatos de los MP3. Los trece PDF responden y `pdfinfo` puede leerlos. La accesibilidad del PDF original queda fuera de esta validación.
+
+## Rediseño visual
+
+- **Vista.** [obras.php](../app/obras.php) usa el menú, las tipografías y el pie del blog. [obras.css](../app/css/obras.css) añade los volúmenes y vinilos en CSS, sin imágenes ni dependencias nuevas. Con `prefers-reduced-motion` se desactivan animaciones y transiciones.
+- **Miniaturas.** `app/media/img/obras/` guarda copias JPEG de 480 px con el mismo nombre base que la portada original, que llega a medir 4000 px. Al añadir una obra conviene generar la suya. Si falta, se carga el original.
+- **Obras que se cruzan.** Las parejas entre álbumes y textos están en `OBRAS_CONEXIONES`, dentro de [comun.php](../app/includes/obras/comun.php).

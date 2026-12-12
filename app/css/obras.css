@@ -1,79 +1,511 @@
-.obras {
-  position: relative;
-  width: min(100% - 2rem, 72ch);
-  margin: clamp(1.75rem, 5vw, 4.5rem) auto;
-  overflow-wrap: anywhere;
+/* ══════════════════════════════════════════════════════
+   JosicoVila.es — Biblioteca de Obras
+   Se apoya en blog-styles.css: colores, tipografías, menú,
+   barra de filtros, migas y pie salen de allí.
+   ══════════════════════════════════════════════════════ */
+
+.pagina-obras {
+  --ancho: 1280px;
+  --margen: 2.5rem;
+  --nav: 64px;
+  --salida: cubic-bezier(.16, 1, .3, 1);
 }
 
-.obras h1, .obras h2 { font-family: var(--ff-display); }
-.obras h1 { font-size: clamp(2rem, 8vw, 3.25rem); line-height: 1.15; }
-.obras h2 { font-size: 1.25rem; }
-.obras a { color: var(--gold); text-decoration: underline; text-underline-offset: .18em; }
-.obras :is(a, audio):focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
-.obras-nav { margin-bottom: 1.5rem; }
-.obras-catalogo { margin-top: 1.5rem; }
+/* La portada pulsada viaja del listado a su ficha (navegadores compatibles) */
+@view-transition { navigation: auto; }
 
-.obras-ficha {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: clamp(1rem, 4vw, 2rem);
-  padding-bottom: 1.5rem;
-  border-bottom: 1px solid var(--border);
-}
+.nav-links a[aria-current] { color: var(--gold); }
 
-.obras-ficha > div { flex: 1 1 15rem; }
-.obras-ficha p { margin-top: .75rem; }
-.obras-cubierta {
-  width: clamp(7rem, 23vw, 10rem);
-  aspect-ratio: 2 / 3;
-  object-fit: contain;
-  border-radius: .35rem;
-}
-.obras-formatos { display: grid; justify-items: start; gap: .75rem; margin-top: 1.5rem; }
-.obras-formatos audio { max-width: 100%; }
-.obras-texto { margin: 2rem 0 0; }
+.obras { position: relative; z-index: 1; overflow-x: clip; overflow-wrap: break-word; }
+.obras ul, .obras ol { list-style: none; }
+.obras img { display: block; max-width: 100%; height: auto; }
+.obras :is(h1, h2, h3) { font-family: var(--ff-display); line-height: 1.15; text-wrap: balance; }
+.obras :is(a, button, summary, audio):focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
 
-.obras-lista { display: grid; gap: .75rem; list-style: none; }
-.obras-tarjeta {
-  display: flex;
-  align-items: flex-start;
-  gap: clamp(.75rem, 3vw, 1.25rem);
-  padding: clamp(.75rem, 3vw, 1.25rem);
-  border: 1px solid var(--border);
-  border-radius: .5rem;
-  background: var(--card);
-}
-.obras-tarjeta img {
-  width: clamp(3.75rem, 16vw, 5.5rem);
-  flex: none;
-  aspect-ratio: 2 / 3;
-  object-fit: contain;
-}
-.obras-tarjeta p { margin-top: .35rem; }
+.obras-entradilla { max-width: 56ch; color: oklch(72% .01 260); font-size: 1.05rem; line-height: 1.7; }
 
-.obras-albumes { grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr)); }
-.obras-albumes .obras-tarjeta { display: grid; align-content: start; gap: .75rem; }
-.obras-albumes .obras-tarjeta img { width: 100%; aspect-ratio: 1; }
-.obras-albumes .obras-tarjeta h2 { font-size: 1rem; line-height: 1.35; }
-
-.obras-presentacion { margin-top: .75rem; }
-.obras-accesos { grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); }
-.obras-accesos a {
-  display: grid;
-  align-content: start;
-  gap: .5rem;
-  height: 100%;
-  padding: 1rem;
-  border: 1px solid var(--border);
-  border-radius: .5rem;
-  background: var(--card);
+.obras-acciones { display: flex; flex-wrap: wrap; gap: .75rem; }
+.obras-boton {
+  display: inline-block;
+  padding: .7rem 1.3rem;
+  border: 1px solid var(--gold);
+  background: var(--gold);
+  color: var(--bg);
+  font-size: .9rem;
+  font-weight: 600;
   text-decoration: none;
+  transition: background .2s, color .2s;
 }
-.obras-accesos a:hover { border-color: var(--gold); }
-.obras-accesos strong { font-family: var(--ff-display); font-size: 1.25rem; text-decoration: underline; }
-.obras-accesos span { color: var(--text); }
+.obras-boton:hover { background: transparent; color: var(--gold); }
+.obras-boton.secundario { border-color: var(--subtle); background: transparent; color: var(--text); }
+.obras-boton.secundario:hover { border-color: var(--gold); color: var(--gold); }
 
-@media (max-width: 560px) {
-  .obras-accesos { grid-template-columns: 1fr; }
+/* ══════════════════════════════════════════════════════
+   OBJETOS: volumen (relatos y libros) y vinilo (álbumes)
+   ══════════════════════════════════════════════════════ */
+.tomo {
+  --grosor: 9px;
+  --giro: -20deg;
+  position: relative;
+  display: block;
+  aspect-ratio: 480 / 766;
+  transform: perspective(1100px) rotateY(var(--giro));
+  transform-style: preserve-3d;
+  transition: transform .7s var(--salida);
+}
+.tomo-libros { --grosor: 30px; --giro: -28deg; }
+.tomo img {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transform: translateZ(calc(var(--grosor) / 2));
+}
+/* Canto de las hojas */
+.tomo::before {
+  content: '';
+  position: absolute; top: .6%; right: 0;
+  width: var(--grosor); height: 98.8%;
+  background: repeating-linear-gradient(90deg, oklch(88% .03 85) 0 1px, oklch(70% .035 80) 1px 2.5px);
+  transform: translateX(50%) rotateY(90deg);
+}
+/* Contracubierta y sombra */
+.tomo::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: oklch(14% .02 260);
+  box-shadow: 1.2rem 1.6rem 2.6rem oklch(3% .01 260 / .85);
+  transform: translateZ(calc(var(--grosor) / -2));
+}
+
+.funda { position: relative; display: block; aspect-ratio: 1; }
+.funda img {
+  position: relative;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  box-shadow: .4rem 1rem 2.2rem oklch(3% .01 260 / .75);
+}
+.vinilo {
+  position: absolute; inset: 3%;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, var(--bg) 0 1.6%, transparent 2%),
+    radial-gradient(circle, transparent 0 17.5%, oklch(8% .01 260) 18% 19.5%, transparent 20%),
+    var(--galleta, none) center / 37% no-repeat,
+    conic-gradient(from 25deg, transparent 0 8%, oklch(75% .02 260 / .28) 13%, transparent 19% 50%, oklch(75% .02 260 / .22) 62%, transparent 69%),
+    repeating-radial-gradient(circle, oklch(25% .01 260) 0 1px, oklch(16% .01 260) 1.5px 3px);
+  transform: translateX(var(--fuera, 12%)) rotate(var(--vuelta, 0deg));
+  transition: transform 1s var(--salida);
+}
+/* Recorta la galleta cuadrada para que el álbum quede como etiqueta redonda */
+.vinilo::after {
+  content: '';
+  position: absolute; inset: 0;
+  border-radius: 50%;
+  background: repeating-radial-gradient(circle, oklch(25% .01 260) 0 1px, oklch(16% .01 260) 1.5px 3px);
+  -webkit-mask: radial-gradient(circle closest-side, transparent 36.5%, #000 37% 54%, transparent 54.5%);
+  mask: radial-gradient(circle closest-side, transparent 36.5%, #000 37% 54%, transparent 54.5%);
+}
+
+/* ══════════════════════════════════════════════════════
+   PORTADA — hero con el muro de portadas
+   ══════════════════════════════════════════════════════ */
+.obras-hero {
+  position: relative;
+  display: flex; align-items: flex-end;
+  min-height: min(88vh, 820px);
+  margin-top: var(--nav);
+  padding-bottom: 4.5rem;
+  overflow: hidden;
+}
+.obras-hero .blog-hero-content { max-width: 620px; }
+.obras-titular {
+  margin-bottom: 1rem;
+  font-size: clamp(3.8rem, 11vw, 8.5rem);
+  font-weight: 900;
+  line-height: .95 !important;
+  animation: heroEnter .7s .35s ease both;
+}
+.obras-hero .blog-hero-excerpt { color: oklch(78% .01 260); }
+.obras-cifras { display: flex; flex-wrap: wrap; gap: .4rem 2rem; animation: heroEnter .6s .65s ease both; }
+.obras-cifras li { color: oklch(72% .01 260); font-size: .95rem; }
+.obras-cifras strong { margin-right: .25rem; color: var(--gold); font-family: var(--ff-display); font-size: 1.5rem; }
+
+.obras-muro {
+  position: absolute; top: -22%; right: -7%;
+  display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.1rem;
+  width: 78%; min-width: 820px;
+  transform: rotate(7deg);
+}
+.obras-muro > div { display: grid; align-content: start; gap: 1.1rem; }
+.obras-muro > div:nth-child(even) { margin-top: -7rem; }
+.obras-muro img { width: 100%; filter: saturate(.85); animation: cardEnter 1s var(--salida) both; }
+.obras-muro > div:nth-child(2) img { animation-delay: .1s; }
+.obras-muro > div:nth-child(3) img { animation-delay: .2s; }
+.obras-muro > div:nth-child(4) img { animation-delay: .3s; }
+.obras-muro > div:nth-child(5) img { animation-delay: .4s; }
+.obras-hero::before {
+  content: '';
+  position: absolute; inset: 0 0 -2px; z-index: 1;
+  background:
+    linear-gradient(to bottom, transparent 45%, var(--bg) 94%),
+    linear-gradient(to right, var(--bg) 18%, oklch(9% .018 260 / .78) 42%, oklch(9% .018 260 / .12) 78%);
+}
+.obras-hero .blog-hero-content { z-index: 2; }
+
+/* ── Tríptico ── */
+.obras-triptico {
+  display: flex;
+  gap: 1.5px;
+  max-width: var(--ancho);
+  margin: 0 auto;
+  background: var(--border);
+  border: solid var(--border);
+  border-width: 1.5px 0;
+}
+.hoja {
+  flex: 1 1 0;
+  display: flex; flex-direction: column;
+  min-width: 0;
+  background: var(--card);
+  color: var(--text);
+  text-decoration: none;
+  overflow: hidden;
+  transition: flex-grow .7s var(--salida), background .3s;
+}
+.hoja-musica  { --tono: var(--green); }
+.hoja-relatos { --tono: var(--amber); }
+.hoja-libros  { --tono: var(--violet); }
+.escena {
+  position: relative;
+  display: block;
+  height: 350px;
+  background: radial-gradient(ellipse 75% 65% at 50% 58%, color-mix(in oklch, var(--tono) 24%, transparent), transparent);
+}
+.hoja-texto { position: relative; display: grid; gap: .6rem; padding: 1.5rem 2rem 2rem; }
+.hoja-texto strong { font-family: var(--ff-display); font-size: clamp(1.6rem, 2.6vw, 2.2rem); line-height: 1.1; }
+.hoja-texto span { max-width: 34ch; color: oklch(72% .01 260); }
+.hoja-texto em { margin-top: .4rem; color: var(--tono); font-style: normal; font-weight: 600; }
+.hoja-texto i { display: inline-block; font-style: normal; transition: transform .4s var(--salida); }
+
+.hoja-musica .funda { position: absolute; width: 190px; left: calc(50% - 125px); top: 96px; }
+.hoja-musica .funda:first-child { transform: translate(38px, -46px) scale(.86); filter: brightness(.55); }
+.hoja-musica .funda:last-child { --fuera: 34%; }
+
+.hoja-relatos .escena > img {
+  --n: 0;
+  position: absolute; left: calc(50% - 66px); top: 84px;
+  width: 132px;
+  transform-origin: 50% 130%;
+  transform: translateX(calc(var(--n) * 34px)) rotate(calc(var(--n) * 7deg));
+  box-shadow: 0 .8rem 1.8rem oklch(3% .01 260 / .75);
+  transition: transform .7s var(--salida);
+}
+.hoja-relatos img:nth-child(1) { --n: -2; }
+.hoja-relatos img:nth-child(2) { --n: -1; }
+.hoja-relatos img:nth-child(4) { --n: 1; }
+.hoja-relatos img:nth-child(5) { --n: 2; }
+
+.hoja-libros .escena { display: flex; justify-content: center; align-items: flex-end; padding-bottom: 40px; }
+.hoja-libros .tomo { --giro: -46deg; --grosor: 24px; flex: none; width: 116px; margin-inline: -9px; }
+
+@media (hover: hover) {
+  .hoja:is(:hover, :focus-visible) { flex-grow: 1.14; background: var(--card-hover); }
+  .hoja:hover i { transform: translateX(.4rem); }
+  .hoja-musica:hover .funda:last-child { --fuera: 56%; --vuelta: 200deg; }
+  .hoja-relatos:hover .escena > img { transform: translateX(calc(var(--n) * 58px)) rotate(calc(var(--n) * 8deg)); }
+  .hoja-libros:hover .tomo { --giro: -32deg; }
+}
+
+/* ── Obras que se cruzan ── */
+.obras-cruces { max-width: var(--ancho); margin: 0 auto; padding: 7rem var(--margen) 8rem; }
+.obras-cruces > h2 { margin-bottom: .8rem; font-size: clamp(1.9rem, 4vw, 3rem); font-weight: 900; }
+.cruce { display: grid; grid-template-columns: 1.25fr 1fr; align-items: center; gap: clamp(2rem, 6vw, 6rem); margin-top: 5rem; }
+.cruce:nth-of-type(even) { grid-template-columns: 1fr 1.25fr; }
+.cruce:nth-of-type(even) .cruce-escena { order: 2; }
+.cruce-escena { display: flex; align-items: center; justify-content: center; }
+.cruce-escena .tomo { z-index: 1; width: 38%; max-width: 210px; }
+.cruce-escena .funda { --fuera: 30%; width: 50%; max-width: 280px; margin-left: -4%; }
+.cruce:hover .funda { --fuera: 44%; --vuelta: 160deg; }
+.cruce:hover .tomo { --giro: -10deg; }
+.cruce h3 { margin-bottom: .9rem; font-size: clamp(1.4rem, 2.6vw, 2rem); }
+.cruce-texto > p:not(.obras-acciones) { max-width: 46ch; margin-bottom: 1.6rem; color: oklch(75% .01 260); line-height: 1.75; }
+
+/* ══════════════════════════════════════════════════════
+   LISTADOS
+   ══════════════════════════════════════════════════════ */
+.obras-cabecera {
+  max-width: var(--ancho);
+  margin: var(--nav) auto 0;
+  padding: 4rem var(--margen) 3rem;
+}
+.obras-cabecera .breadcrumb { margin-bottom: 1.2rem; }
+.obras-cabecera h1 { margin-bottom: 1rem; font-size: clamp(2.8rem, 8vw, 5.5rem); font-weight: 900; line-height: 1; }
+.obras-cabecera .obras-acciones { margin-top: 1.6rem; }
+.obras-perdida { min-height: 62vh; padding-top: 7rem; }
+.obras-perdida h1 { font-size: clamp(2.2rem, 6vw, 4rem); }
+.obras a.filter-btn { text-decoration: none; }
+
+.album-numero { color: var(--gold); font-family: var(--ff-medieval); font-size: .85rem; }
+
+/* ── Música ── */
+.obras-albumes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 4rem 4.5rem;
+  max-width: var(--ancho);
+  margin: 0 auto;
+  padding: 4rem calc(var(--margen) + 2rem) 7rem var(--margen);
+}
+.album { position: relative; scroll-margin-top: 150px; }
+.album:is(:hover, :has(details[open])) .funda { --fuera: 30%; --vuelta: 140deg; }
+.album:hover { z-index: 1; }
+.album-texto { display: grid; gap: .5rem; margin-top: 1.4rem; }
+.album h2 { font-size: 1.25rem; }
+.album-texto > p:not(.album-numero) { color: oklch(70% .01 260); font-size: .92rem; }
+.album summary {
+  width: fit-content;
+  padding: .35rem 0;
+  color: var(--text);
+  font-size: .9rem; font-weight: 600;
+  cursor: pointer;
+}
+.album summary:hover { color: var(--gold); }
+.album summary::marker { color: var(--gold); }
+.album ol { margin-top: .4rem; counter-reset: tema; }
+.album ol li {
+  display: flex; gap: .9rem;
+  padding: .42rem 0;
+  border-top: 1px solid var(--border);
+  color: oklch(80% .008 80);
+  font-size: .9rem;
+  counter-increment: tema;
+}
+.album ol li::before { content: counter(tema); min-width: 1.1rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+.album:first-child {
+  grid-column: 1 / -1;
+  display: grid; grid-template-columns: minmax(0, 420px) minmax(0, 1fr); align-items: center;
+  gap: clamp(7rem, 15vw, 12rem);
+  margin-bottom: 1.5rem;
+}
+.album:first-child .funda { --fuera: 36%; }
+.album:first-child:hover .funda { --fuera: 42%; --vuelta: 220deg; }
+.album:first-child .album-texto { margin-top: 0; }
+.album:first-child h2 { font-size: clamp(2rem, 4.5vw, 3.4rem); font-weight: 900; }
+
+/* ── Relatos ── */
+.obras-ratos {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .6rem;
+  max-width: var(--ancho);
+  margin: 0 auto;
+  padding: 2.5rem var(--margen) 0;
+}
+.obras-ratos[hidden] { display: none; }
+.obras-ratos span { margin-right: .6rem; font-family: var(--ff-quote); font-size: 1.25rem; font-style: italic; }
+.obras-ratos button {
+  padding: .55rem 1rem;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: oklch(72% .01 260);
+  font: 500 .88rem var(--ff-body);
+  cursor: pointer;
+  transition: color .2s, border-color .2s, background .2s;
+}
+.obras-ratos button:hover { border-color: var(--gold); color: var(--gold); }
+.obras-ratos button[aria-pressed="true"] { border-color: var(--gold); background: var(--gold); color: var(--bg); }
+
+.obras-relatos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+  gap: 4rem 3.5rem;
+  max-width: var(--ancho);
+  margin: 0 auto;
+  padding: 3.5rem var(--margen) 7rem;
+}
+.relato, .libro, .obras-siguientes li { position: relative; }
+.relato[hidden] { display: none; }
+.relato .tomo { margin-bottom: 1.8rem; }
+.relato h2 { font-size: 1.2rem; }
+.relato p { margin-top: .5rem; color: oklch(70% .01 260); font-size: .92rem; }
+.relato .relato-datos { color: var(--amber); font-size: .85rem; }
+
+/* Toda la pieza es pulsable; el enlace real es el título */
+:is(.relato, .libro) h2 a, .obras-siguientes h3 a { color: inherit; text-decoration: none; transition: color .2s; }
+:is(.relato, .libro) h2 a::after, .obras-siguientes h3 a::after { content: ''; position: absolute; inset: 0; z-index: 1; }
+:is(.relato, .libro):hover h2 a, .obras-siguientes li:hover h3 a { color: var(--gold); }
+:is(.relato, .libro, .obras-siguientes li):is(:hover, :focus-within) .tomo { --giro: -4deg; }
+
+/* ── Libros ── */
+.obras-libros {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr));
+  gap: 5.5rem 5rem;
+  max-width: var(--ancho);
+  margin: 0 auto;
+  padding: 5rem var(--margen) 8rem;
+}
+.libro { display: grid; grid-template-columns: minmax(0, 230px) minmax(0, 1fr); align-items: center; gap: 2.8rem; }
+.libro h2 { margin: .4rem 0 .9rem; font-size: clamp(1.4rem, 2.4vw, 1.9rem); }
+.libro p:not(.album-numero) { color: oklch(72% .01 260); line-height: 1.7; }
+
+/* ══════════════════════════════════════════════════════
+   FICHA
+   ══════════════════════════════════════════════════════ */
+.obras-ficha { position: relative; margin-top: var(--nav); overflow: hidden; }
+.obras-ficha::before {
+  content: '';
+  position: absolute; inset: -80px;
+  background: var(--fondo, none) center / cover;
+  filter: blur(50px) saturate(1.2) brightness(.5);
+}
+.obras-ficha::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(to bottom, oklch(9% .018 260 / .35), var(--bg));
+}
+.obras-ficha-interior {
+  position: relative; z-index: 1;
+  display: grid; grid-template-columns: 290px minmax(0, 1fr); align-items: center;
+  gap: clamp(2.5rem, 6vw, 5.5rem);
+  max-width: 1060px;
+  min-height: min(78vh, 680px);
+  margin: 0 auto;
+  padding: 4rem var(--margen);
+}
+.obras-ficha h1 { margin-bottom: 1.2rem; font-size: clamp(2.1rem, 5vw, 3.8rem); font-weight: 900; line-height: 1.08; }
+.obras-ficha h1 + p { max-width: 50ch; margin-bottom: 1.5rem; color: oklch(86% .008 80); font-size: 1.12rem; line-height: 1.7; }
+.obras-ficha :is(.breadcrumb, .post-meta) { animation: none; }
+.obras-ficha :is(.breadcrumb, .breadcrumb a, .post-meta) { color: oklch(76% .01 260); }
+.obras-ficha .breadcrumb a:hover { color: var(--gold); }
+.obras-ficha .obras-acciones { margin-top: 2rem; }
+
+/* La narración acompaña la lectura, fija bajo el menú */
+.obras-formatos {
+  position: sticky; top: var(--nav); z-index: 90;
+  border-block: 1px solid var(--border);
+  background: color-mix(in oklch, var(--bg) 92%, transparent);
+  backdrop-filter: blur(20px);
+}
+.obras-formatos > div {
+  display: flex; align-items: center; gap: 1.2rem;
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: .6rem var(--margen);
+}
+.obras-formatos-rotulo { flex: none; font-family: var(--ff-quote); font-size: 1.1rem; font-style: italic; }
+.obras-formatos audio { flex: 1; min-width: 0; height: 40px; color-scheme: dark; }
+.obras-formatos .obras-boton { flex: none; padding: .5rem 1rem; }
+
+.obras-lectura { max-width: 72ch; margin: 0 auto; padding: 4.5rem 2rem 5rem; }
+.obras-texto p { font-size: 1.14rem; line-height: 1.85; }
+.con-capitular .obras-texto > p:first-of-type::first-letter {
+  float: left;
+  margin: .06em .12em 0 0;
+  color: var(--gold);
+  font-family: var(--ff-medieval);
+  font-size: 4.4rem;
+  line-height: .82;
+}
+
+.obras-afin {
+  display: grid; grid-template-columns: 220px minmax(0, 1fr); align-items: center;
+  gap: clamp(6rem, 12vw, 8rem);
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 3rem var(--margen) 5rem;
+}
+.obras-afin .funda { --fuera: 34%; }
+.obras-afin:hover .funda { --fuera: 48%; --vuelta: 180deg; }
+.obras-afin h2 { margin-bottom: .8rem; font-size: clamp(1.4rem, 3vw, 2rem); }
+.obras-afin p { margin-bottom: 1.3rem; color: oklch(75% .01 260); line-height: 1.7; }
+
+.obras-siguientes { border-top: 1px solid var(--border); background: var(--surface); }
+.obras-siguientes > * { max-width: 1060px; margin: 0 auto; padding-inline: var(--margen); }
+.obras-siguientes h2 { padding-top: 4rem; font-size: clamp(1.5rem, 3vw, 2.1rem); }
+.obras-siguientes ul { display: grid; grid-template-columns: repeat(4, minmax(0, 200px)); gap: 3rem; padding-block: 2.5rem 5rem; }
+.obras-siguientes h3 { margin-top: 1.4rem; font-size: 1.05rem; }
+
+/* ══════════════════════════════════════════════════════
+   MOVIMIENTO LIGADO AL DESPLAZAMIENTO
+   Solo mejora: sin soporte, todo se ve en su sitio.
+   ══════════════════════════════════════════════════════ */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .obras-muro > div { animation: muro-sube linear both; animation-timeline: scroll(root); animation-range: 0 100vh; }
+    .obras-muro > div:nth-child(even) { animation-name: muro-baja; }
+    .cruce-escena .tomo { animation: entra-izquierda linear both; animation-timeline: view(); animation-range: entry 0% cover 35%; }
+    .cruce-escena .funda { animation: entra-derecha linear both; animation-timeline: view(); animation-range: entry 0% cover 35%; }
+  }
+}
+@keyframes muro-sube { to { translate: 0 -110px; } }
+@keyframes muro-baja { to { translate: 0 90px; } }
+@keyframes entra-izquierda { from { translate: -70px 0; } }
+@keyframes entra-derecha { from { translate: 70px 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+  .pagina-obras *, .pagina-obras *::before, .pagina-obras *::after { animation: none !important; transition: none !important; }
+}
+
+/* ══════════════════════════════════════════════════════
+   ADAPTACIÓN
+   ══════════════════════════════════════════════════════ */
+@media (max-width: 900px) {
+  .obras-triptico { flex-direction: column; }
+  .hoja { flex: none; display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
+  .escena { height: 310px; }
+  .hoja-musica .funda { top: 76px; width: 170px; }
+  .hoja-relatos .escena > img { top: 70px; width: 116px; left: calc(50% - 58px); }
+  .hoja-libros .tomo { width: 104px; }
+  .album:first-child { gap: 7rem; }
+}
+
+@media (max-width: 760px) {
+  .pagina-obras { --margen: 1.2rem; --nav: 56px; }
+  .filter-bar { top: var(--nav); }
+
+  .obras-hero { min-height: 86svh; padding-bottom: 3rem; }
+  .obras-hero .blog-hero-content { padding-inline: var(--margen); }
+  .obras-muro { top: -14%; right: -45%; width: 175%; min-width: 0; gap: .7rem; }
+  .obras-muro > div { gap: .7rem; }
+  .obras-hero::before {
+    background: linear-gradient(to bottom, oklch(9% .018 260 / .15) 0, oklch(9% .018 260 / .82) 52%, var(--bg) 88%);
+  }
+
+  .hoja { display: flex; }
+  .escena { height: 300px; }
+  .hoja-texto { padding: 1.2rem var(--margen) 2rem; }
+
+  .obras-cruces { padding-block: 4.5rem 5rem; }
+  .cruce, .cruce:nth-of-type(even) { grid-template-columns: 1fr; margin-top: 3.5rem; }
+  .cruce:nth-of-type(even) .cruce-escena { order: 0; }
+  .cruce-escena { justify-content: flex-start; }
+
+  .obras-cabecera { padding-block: 2.5rem 2rem; }
+  .obras-perdida { padding-top: 4rem; }
+
+  .obras-albumes { grid-template-columns: 1fr; gap: 3.5rem; padding-block: 2.5rem 5rem; }
+  .album .funda { width: 74%; --fuera: 24%; }
+  .album:first-child { display: block; margin-bottom: 0; }
+  .album:first-child .album-texto { margin-top: 1.6rem; }
+
+  .obras-ratos { padding-top: 1.8rem; }
+  .obras-ratos span { width: 100%; }
+  .obras-relatos { grid-template-columns: 1fr 1fr; gap: 2.8rem 1.8rem; padding-block: 2.2rem 5rem; }
+  .relato h2 { font-size: 1.02rem; }
+
+  .obras-libros { gap: 3.5rem; padding-block: 3rem 5rem; }
+  .libro { grid-template-columns: 128px minmax(0, 1fr); gap: 1.8rem; }
+  .tomo-libros { --grosor: 20px; }
+
+  .obras-ficha-interior { grid-template-columns: 1fr; gap: 2.2rem; min-height: 0; padding-block: 2.5rem; }
+  .obras-ficha-interior > .tomo { width: 180px; }
+  .obras-formatos-rotulo { display: none; }
+  .obras-formatos > div { gap: .7rem; }
+  .obras-lectura { padding: 2.8rem var(--margen) 3.5rem; }
+  .obras-texto p { font-size: 1.08rem; }
+
+  .obras-afin { grid-template-columns: 1fr; gap: 2rem; }
+  .obras-afin .funda { width: 180px; }
+  .obras-siguientes ul { grid-template-columns: 1fr 1fr; gap: 2.4rem 1.8rem; }
 }
