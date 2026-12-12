@@ -136,12 +136,6 @@ function render_specimen(array $app, array $stage_meta, array $icons, string $gi
 
   <link rel="stylesheet" href="/css/blog-styles.css">
 
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MZ739R29ER"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date()); gtag('config', 'G-MZ739R29ER');
-  </script>
 
   <script type="application/ld+json">
   {
@@ -501,6 +495,8 @@ function render_specimen(array $app, array $stage_meta, array $icons, string $gi
       .lab-main { padding: 80px 20px 80px; }
     }
   </style>
+  <link rel="stylesheet" href="/css/consentimiento.css">
+  <script defer src="/js/consentimiento.js"></script>
 </head>
 <body>
 

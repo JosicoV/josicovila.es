@@ -259,13 +259,6 @@ if (isset($_GET['post'])) {
 
   <link rel="stylesheet" href="/css/blog-styles.css">
 
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MZ739R29ER"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date()); gtag('config', 'G-MZ739R29ER');
-  </script>
 
   <!-- JSON-LD -->
   <?php if ($is_single && $currentPost): ?>
@@ -293,6 +286,8 @@ if (isset($_GET['post'])) {
   }
   </script>
   <?php endif; ?>
+  <link rel="stylesheet" href="/css/consentimiento.css">
+  <script defer src="/js/consentimiento.js"></script>
 </head>
 <body>
 

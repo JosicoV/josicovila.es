@@ -2795,6 +2795,8 @@ $viteAssets = vite('src/main.js'); // Llama a la función vite() pasando tu punt
     ?>
 
 
+  <link rel="stylesheet" href="/css/consentimiento.css">
+  <script defer src="/js/consentimiento.js"></script>
 </head>
 <body>
     <div class="extras">

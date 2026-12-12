@@ -136,6 +136,8 @@ if ($obra) {
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Uncial+Antiqua&family=Almendra:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/css/blog-styles.css">
     <link rel="stylesheet" href="/css/obras.css?v=<?= filemtime(__DIR__ . '/css/obras.css') ?>">
+  <link rel="stylesheet" href="/css/consentimiento.css">
+  <script defer src="/js/consentimiento.js"></script>
 </head>
 <body class="pagina-obras">
 
