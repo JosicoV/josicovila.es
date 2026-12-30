@@ -1,0 +1,51 @@
+/* Capa visual del sitio. No cambia medidas del tablero ni reglas del juego. */
+:root {
+  --tinta: #080b13;
+  --papel: #080b13;
+  --gris: #b9b6a7;
+  --linea: #39404d;
+  --acento: #d4b465;
+  color: #ece8df;
+  background: #080b13;
+}
+body { background: radial-gradient(1000px 700px at 85% 0, #a78bfa15, transparent 65%), #080b13; }
+.presentacion h1 { font-family: 'Cormorant Garamond', Georgia, serif; color: #ece8df; }
+.marca { color: #d4b465; }
+.entradilla, .privacidad { color: #b9b6a7; }
+.privacidad a { color: #d4b465; }
+.muestra, .escena { background: #080b13; }
+.manos span { background: #121826; color: #ece8df; }
+.manos input:checked + span { background: #d4b465; border-color: #d4b465; color: #101318; }
+.manos input:focus-visible + span, :focus-visible { outline-color: #5fb5b5; }
+.principal, .detener { background: #d4b465; border-color: #d4b465; color: #101318; }
+.principal:hover, .detener:hover { background: #e4ca8b; }
+.secundario { color: #ece8df; border-color: #a38e5e; }
+.secundario:hover { background: #d4b46517; }
+.error { background: #4b252a; color: #ffe0d5; }
+.ayuda-agarre { background: #ffffff04; }
+.ayuda-agarre svg [fill='#ffc93c'] { fill: #d4b465; }
+.cristal, .marcador, .mensaje { background: #0c111ddf; color: #ece8df; }
+.cristal:is(button):hover { background: #1d2737; }
+.abajo .manos input:checked + span { background: #d4b465; color: #101318; }
+.carga, .opciones, .final { background: #101622; color: #ece8df; }
+.campo select { background: #080d18; color: #ece8df; color-scheme: dark; }
+.interruptor small, .rendimiento { color: #b9b6a7; }
+.interruptor input { background: #556171; }
+.interruptor input:checked { background: #a58a43; }
+.opciones button:hover { background: #d4b46517; }
+.opciones :focus-visible, .final :focus-visible { outline-color: #5fb5b5; }
+.jv-regreso-inicio { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-bottom: 18px; color: #d4b465; font-size: 13px; text-underline-offset: 4px; }
+.jv-regreso { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 14px; border: 1px solid #d4b46588; border-radius: 12px; background: #0c111def; color: #ece8df; font-size: 13px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.jv-regreso:hover { background: #263044; color: #e4ca8b; }
+.jv-regreso svg { flex: none; }
+@media (max-width: 1120px) {
+  .jv-regreso-texto { display: none; }
+  .jv-regreso { min-width: 44px; padding-inline: 11px; }
+}
+@media (max-width: 480px) {
+  /* El recuento 0/6 sigue visible; las seis marcas son decorativas. */
+  .arriba .puntos { display: none; }
+}
+@media (max-height: 480px) and (min-aspect-ratio: 1) {
+  .jv-regreso { min-height: 44px; }
+}

@@ -1,0 +1,25 @@
+{
+  "source_revision": "b66d36e",
+  "source_version": "0.2.0",
+  "files": {
+    "icono.svg": "6b3ec5739f394d92616935735386329eec2bd12c92ac6fbd03a2a69f2545229f",
+    "index.html": "7a67c5f4b87e5f8a5a7c92c78071bac0621192629dafd7d88c2591f4c0af457a",
+    "assets/index-DzXo2zjC.css": "7dd98c4675fdfe28730b64c41f9c4741d19e0c70ac944afccd51cc4edf1e936a",
+    "assets/index-i9h-u6ee.js": "deac5fd04f1ce6f66c744aff56b5c42ad8dcd044c356f1ae54f18f7328a4d17f",
+    "assets/montserrat-cyrillic-ext-wght-normal-Cmc1_LUF.woff2": "4540c5ef4cbbc5a096effd2d7a239741c0f8d1fe56afea1d060db861cd63a5f8",
+    "assets/montserrat-cyrillic-wght-normal-CMtrrEDB.woff2": "b15175b2dab142e126df5fa3737036797218aa2cd4bb017fd25700975dbfc779",
+    "assets/montserrat-extra-wght-normal-Cv2mSMRi.woff2": "10c4e7c055a34f605004f7ae61adfe5e743411782347ab97d76422776dcafe2c",
+    "assets/montserrat-latin-ext-wght-normal-B_7B5AW0.woff2": "88e7f79e70f390f0fc7c05ce6f41c7399dc2fb8a69d37b10534bff3ae3be89db",
+    "assets/montserrat-latin-wght-normal-B5d5yhrU.woff2": "defd0e9855688499a01d8e6f849c74715eeb9ccb014325eb9f0b4fb93afe936a",
+    "assets/montserrat-vietnamese-wght-normal-fKHMlUP5.woff2": "a947370920fd6ad03d102e6f7a73f85e677de465b04f631b1dc7636677e98aca",
+    "assets/vision_bundle-BsqFQnpg.js": "a33baa8cba05a3ed067de468c8b18120a06d45e68f1f50248cd5c1f91b4f0633",
+    "recursos/licencias/LEEME.txt": "8732b04a1d28665aa6e2b7b086ce7bc22a35139c7b53303074cead17c69b9185",
+    "recursos/licencias/mediapipe-apache-2.0.txt": "8707eef0533987efc5b155d64761eeb6e20793f50b9bd1a68dad1cf4719d0ed8",
+    "recursos/licencias/montserrat-ofl.txt": "e8ea3e532e2fcccd6fc50989bbb31869e424cd5f00dc4f63f866b08a4c2ebd9c",
+    "recursos/modelos/hand_landmarker.task": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+    "recursos/wasm/vision_wasm_internal.js": "e7fd9858e8e8f221d9b96eddc11f8e077f263e0b7bbd79d3cbe882b134274f8c",
+    "recursos/wasm/vision_wasm_internal.wasm": "6a5c64584c2ab61c763b6e204afbdbc7ce1caf7f5216187322bca8df94f646bc",
+    "recursos/wasm/vision_wasm_nosimd_internal.js": "438d1fe8ff7f4d946025bc211c291543c037d8a3785ed4eee60f1f521b236296",
+    "recursos/wasm/vision_wasm_nosimd_internal.wasm": "8a3092d34c79d3f57e6ba8592105e8a90f6b07c27891ffecd14cca428bfd3e31"
+  }
+}

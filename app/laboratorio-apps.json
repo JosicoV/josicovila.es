@@ -82,5 +82,30 @@
         { "label": "Visitar", "url": "https://routepartner.josicovila.com", "style": "gold" }
       ]
     }
+    ,
+    {
+      "id": "006",
+      "name": "JV Studio Gesture",
+      "subtitle": "Tus manos son la interfaz",
+      "stage": "free",
+      "layout": "normal",
+      "glow": "rgba(95,181,181,.16)",
+      "icon": "screen",
+      "description": "Dos experiencias de interacción gestual con tu cámara: señala seis círculos o agarra y coloca fichas. Sin instalaciones. Sin registros. Con acceso libre.",
+      "tags": [
+        "Cámara",
+        "Gestos",
+        "Educación",
+        "Web"
+      ],
+      "meta": "Dos experiencias · v <b>0.2</b>",
+      "buttons": [
+        {
+          "label": "Descubrir Gesture",
+          "url": "/gesture/",
+          "style": "gold"
+        }
+      ]
+    }
   ]
 }

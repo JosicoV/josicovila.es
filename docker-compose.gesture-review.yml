@@ -1,0 +1,15 @@
+# Solo revision LOCAL. No redes de proxy ni volumenes del VPS.
+name: jv-gesture-review
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: jv-gesture-review:local
+    container_name: jv-gesture-review-web
+    ports:
+      - "127.0.0.1:4186:80"
+    volumes:
+      - ./app:/var/www/html:ro
+      - ./data/blog-media:/var/www/html/BLOG_media:ro
+      - ./tests:/tests:ro

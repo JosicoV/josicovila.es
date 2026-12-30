@@ -1,0 +1,4 @@
+# Mantener exactamente los bytes del build aprobado, tambien al versionar desde Windows.
+/app/gesture/experiencias/** -text
+/app/gesture/experiencias/index.html whitespace=cr-at-eol
+/app/gesture/tema-experiencias.css -text

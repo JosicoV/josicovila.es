@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;self&#39; &#39;wasm-unsafe-eval&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39;; font-src &#39;self&#39;; img-src &#39;self&#39; data: blob:; media-src &#39;self&#39; blob: mediastream:; connect-src &#39;self&#39;; base-uri &#39;none&#39;; form-action &#39;none&#39;">
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Los seis círculos · JV Studio Gesture</title>
+  <meta name="description" content="Señala seis círculos con el índice frente a la cámara. Todo se procesa en tu dispositivo." />
+  <meta name="theme-color" content="#080b13" />
+  <meta name="referrer" content="no-referrer" />
+  <link rel="icon" href="./icono.svg" type="image/svg+xml" />
+  <script type="module" crossorigin src="./assets/index-i9h-u6ee.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DzXo2zjC.css">
+  <link rel="stylesheet" href="../fuentes/fuentes.css">
+  <link rel="stylesheet" href="../tema-experiencias.css">
+</head>
+<body>
+  <main id="inicio" class="inicio">
+    <div class="presentacion">
+      <a id="volver-gesture-inicio" class="jv-regreso-inicio" href="../">← Volver a Gesture</a>
+      <p class="marca">JV Studio Gesture</p>
+      <h1>Los seis <br />círculos</h1>
+      <p class="entradilla">Ponte frente a la cámara, señala cada círculo con el índice y mantén el dedo quieto un momento. Sin prisa y sin tocar nada.</p>
+
+      <div id="preparado">
+        <label class="campo selector-modo">Experiencia<select class="modo-juego" aria-label="Experiencia inicial"><option value="senalar">Señalar</option><option value="agarrar">Agarrar y colocar</option></select></label>
+        <div id="ayuda-agarre" class="ayuda-agarre" hidden><svg viewBox="0 0 180 48" width="180" height="48" role="img" aria-label="Dos yemas se juntan sobre la ficha y se abren al llegar al destino"><path d="M8 8 L36 24 L8 40 M54 24 H104" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="45" cy="24" r="10" fill="#ffc93c" stroke="currentColor" stroke-width="2"/><circle cx="128" cy="24" r="17" fill="none" stroke="currentColor" stroke-width="2"/><path d="M162 8 L142 14 M162 40 L142 34" stroke="currentColor" stroke-width="4"/></svg><p>Junta el pulgar y el índice sobre la ficha. Muévela y abre los dedos para soltarla en el destino del mismo número. La primera colocación ya cuenta. Sin límite de tiempo.</p><small>Sin cámara: arrastra con ratón o dedo; con teclado, flechas y Espacio para agarrar o soltar.</small></div>
+        <fieldset class="manos">
+          <legend>¿Con qué mano vas a señalar?</legend>
+          <label><input type="radio" name="mano" value="izquierda" /><span>Izquierda</span></label>
+          <label><input type="radio" name="mano" value="derecha" checked /><span>Derecha</span></label>
+        </fieldset>
+        <div id="error" class="error" role="alert" tabindex="-1" hidden>
+          <strong id="error-titulo"></strong>
+          <p id="error-ayuda"></p>
+        </div>
+        <div class="acciones">
+          <button id="activar" class="principal" type="button">Activar cámara</button>
+          <button id="sin-camara" class="secundario" type="button">Probar con ratón o toque</button>
+        </div>
+      </div>
+
+      <div id="esperando" class="esperando" role="status" hidden>
+        <p><strong>Esperando tu permiso</strong><br />El navegador te preguntará si puede usar la cámara.</p>
+        <button id="cancelar" class="secundario" type="button">Cancelar</button>
+      </div>
+
+      <p class="privacidad">El vídeo se analiza en este dispositivo. No se graba ni se envía, y no se usa el micrófono. <a href="./recursos/licencias/LEEME.txt" target="_blank" rel="noopener">Licencias</a></p>
+    </div>
+    <div class="muestra"><canvas id="demo" role="img" aria-label="Una mano señala uno a uno seis círculos numerados y cada uno se completa con una marca."></canvas></div>
+  </main>
+
+  <section id="escena" class="escena" aria-label="Juego" hidden>
+    <video id="video" playsinline muted aria-hidden="true"></video>
+    <canvas id="lienzo"></canvas>
+
+    <header id="arriba" class="arriba">
+      <div class="marcador" id="marcador" role="img" aria-label="0 de 6 círculos">
+        <span id="puntos" class="puntos" aria-hidden="true"></span><b id="cuenta">0/6</b>
+      </div>
+      <p id="mensaje" class="mensaje" role="status"></p>
+      <div class="salidas">
+        <a id="volver-gesture" class="jv-regreso" href="../" aria-label="Volver a la presentación de Gesture" title="Volver a Gesture"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5 3 12l7 7M3 12h17"/></svg><span class="jv-regreso-texto">Volver a Gesture</span></a>
+        <button id="salir-limpia" class="cristal" type="button" hidden>Mostrar controles</button>
+        <button id="detener" class="detener" type="button">Detener cámara</button>
+      </div>
+    </header>
+
+    <div id="carga" class="carga" hidden>
+      <p id="carga-texto">Preparando el reconocimiento de manos</p>
+      <progress id="carga-barra" max="1" value="0" aria-labelledby="carga-texto"></progress>
+    </div>
+
+    <footer id="abajo" class="abajo">
+      <fieldset class="manos cristal" id="manos-juego">
+        <legend class="oculto">Mano que señala</legend>
+        <label><input type="radio" name="mano-juego" value="izquierda" /><span>Izquierda</span></label>
+        <label><input type="radio" name="mano-juego" value="derecha" checked /><span>Derecha</span></label>
+      </fieldset>
+      <p id="aviso-puntero" class="aviso-puntero cristal" hidden>Modo sin cámara</p>
+      <button id="reiniciar" class="cristal" type="button">Reiniciar</button>
+      <button id="abrir-opciones" class="cristal" type="button" aria-expanded="false" aria-controls="opciones">Opciones</button>
+    </footer>
+
+    <div id="opciones" class="opciones" role="group" aria-label="Opciones" hidden>
+      <label class="campo">Experiencia<select class="modo-juego" aria-label="Experiencia durante el juego"><option value="senalar">Señalar</option><option value="agarrar">Agarrar y colocar</option></select></label>
+      <button id="centrar-ficha" type="button" hidden>Devolver ficha al centro</button>
+      <label id="campo-margen" class="interruptor" hidden><span>Ayuda de agarre<small>Amplía el contacto alrededor de la ficha</small></span><input id="margen-agarre" type="checkbox" role="switch" checked /></label>
+      <div class="solo-camara">
+        <label class="campo" id="campo-camara" hidden>Cámara<select id="camara"></select></label>
+        <label class="interruptor"><span>Vista completa<small>Enseña toda la imagen, sin recortes</small></span><input type="checkbox" role="switch" id="completa" /></label>
+        <label class="interruptor"><span>Mi cámara ya se ve en espejo<small>Actívalo si confunde izquierda y derecha</small></span><input type="checkbox" role="switch" id="espejada" /></label>
+      </div>
+      <label class="interruptor"><span>Estela del puntero</span><input type="checkbox" role="switch" id="estela" checked /></label>
+      <button id="limpia" type="button">Vista limpia para grabar</button>
+      <button id="informe" type="button">Descargar informe</button>
+      <p id="rendimiento" class="rendimiento"></p>
+    </div>
+
+    <div id="final" class="final" role="dialog" aria-labelledby="final-cuenta" aria-describedby="final-texto" hidden>
+      <p id="final-cuenta" class="final-cuenta">6/6</p>
+      <p id="final-texto"></p>
+      <button id="otra-vez" class="principal" type="button">Volver a jugar</button>
+      <button id="informe-final" class="secundario" type="button">Descargar informe</button>
+    </div>
+  </section>
+  <noscript>Esta experiencia necesita JavaScript.</noscript>
+</body>
+</html>

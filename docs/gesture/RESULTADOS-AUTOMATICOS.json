@@ -1,0 +1,166 @@
+{
+  "fecha": "2026-12-30T20:36:36.492Z",
+  "base": "http://localhost:4186",
+  "resultados": [
+    {
+      "nombre": "logica aprobada intacta y capa visual autorizada",
+      "estado": "superado",
+      "detalle": {
+        "revision": "b66d36e",
+        "archivos_originales_intactos": 18,
+        "excepcion_autorizada": "HTML de envoltura; enlaces y CSS del sitio; JavaScript sin cambios"
+      }
+    },
+    {
+      "nombre": "Apache: MIME, CSP, microfono, cache, compresion y modelos",
+      "estado": "superado"
+    },
+    {
+      "nombre": "rutas previas y nueva ficha del laboratorio",
+      "estado": "superado"
+    },
+    {
+      "nombre": "chrome: enlace Gesture en todo el menu principal, escritorio y movil",
+      "estado": "superado",
+      "detalle": {
+        "rutas": 4,
+        "tamaños": 8
+      }
+    },
+    {
+      "nombre": "chrome: presentacion, metadatos, movil/tablet/portatil/ultrapanoramico",
+      "estado": "superado",
+      "detalle": {
+        "tamaños": 8
+      }
+    },
+    {
+      "nombre": "chrome: consentimiento previo no carga analitica ni activa camara",
+      "estado": "superado",
+      "detalle": {
+        "elecciones": [
+          null,
+          "aceptar",
+          "rechazar"
+        ],
+        "solicitudes": "solo GET al propio origen, sin cuerpos"
+      }
+    },
+    {
+      "nombre": "chrome: colores del sitio y regreso visible en seleccion, juego y vista limpia",
+      "estado": "superado"
+    },
+    {
+      "nombre": "chrome: ambas experiencias 6/6 bajo Apache sin cambiar dificultad",
+      "estado": "superado"
+    },
+    {
+      "nombre": "chrome: permiso denegado y reintento sin recargar",
+      "estado": "superado"
+    },
+    {
+      "nombre": "chrome: tactil y cambio de orientacion sin puntos accidentales",
+      "estado": "superado"
+    },
+    {
+      "nombre": "msedge: enlace Gesture en todo el menu principal, escritorio y movil",
+      "estado": "superado",
+      "detalle": {
+        "rutas": 4,
+        "tamaños": 8
+      }
+    },
+    {
+      "nombre": "msedge: presentacion, metadatos, movil/tablet/portatil/ultrapanoramico",
+      "estado": "superado",
+      "detalle": {
+        "tamaños": 8
+      }
+    },
+    {
+      "nombre": "msedge: consentimiento previo no carga analitica ni activa camara",
+      "estado": "superado",
+      "detalle": {
+        "elecciones": [
+          null,
+          "aceptar",
+          "rechazar"
+        ],
+        "solicitudes": "solo GET al propio origen, sin cuerpos"
+      }
+    },
+    {
+      "nombre": "msedge: colores del sitio y regreso visible en seleccion, juego y vista limpia",
+      "estado": "superado"
+    },
+    {
+      "nombre": "msedge: ambas experiencias 6/6 bajo Apache sin cambiar dificultad",
+      "estado": "superado"
+    },
+    {
+      "nombre": "msedge: permiso denegado y reintento sin recargar",
+      "estado": "superado"
+    },
+    {
+      "nombre": "msedge: tactil y cambio de orientacion sin puntos accidentales",
+      "estado": "superado"
+    },
+    {
+      "nombre": "chrome: modelo y WASM reales, solo video, cambio de modo, parada y abandono",
+      "estado": "superado",
+      "detalle": {
+        "tipo": "camara simulada con detector real; no prueba fisica",
+        "fps": "16 imágenes por segundo, 24 ms por análisis, GPU",
+        "recursos": [
+          {
+            "archivo": "hand_landmarker.task",
+            "transferidos": 7819405,
+            "comprimidos": 7819105,
+            "originales": 7819105
+          },
+          {
+            "archivo": "vision_wasm_internal.wasm",
+            "transferidos": 3287248,
+            "comprimidos": 3286948,
+            "originales": 11153617
+          }
+        ],
+        "solicitudes": 27,
+        "paradas": 2,
+        "errores": []
+      }
+    },
+    {
+      "nombre": "msedge: modelo y WASM reales, solo video, cambio de modo, parada y abandono",
+      "estado": "superado",
+      "detalle": {
+        "tipo": "camara simulada con detector real; no prueba fisica",
+        "fps": "",
+        "recursos": [
+          {
+            "archivo": "hand_landmarker.task",
+            "transferidos": 7819405,
+            "comprimidos": 7819105,
+            "originales": 7819105
+          },
+          {
+            "archivo": "vision_wasm_internal.wasm",
+            "transferidos": 3287248,
+            "comprimidos": 3286948,
+            "originales": 11153617
+          }
+        ],
+        "solicitudes": 27,
+        "paradas": 2,
+        "errores": []
+      }
+    },
+    {
+      "nombre": "HTTPS local: contexto seguro, recursos y ausencia de contenido mixto",
+      "estado": "superado",
+      "detalle": {
+        "certificado": "autofirmado solo en revision local; HTTPS publico pendiente del despliegue autorizado"
+      }
+    }
+  ]
+}

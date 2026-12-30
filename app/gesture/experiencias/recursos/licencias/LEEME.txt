@@ -1,0 +1,14 @@
+Componentes de terceros incluidos en WEB-01 y WEB-02
+
+MediaPipe Tasks Vision 0.10.35 (JavaScript y WASM, sin modificar)
+  Origen: https://www.npmjs.com/package/@mediapipe/tasks-vision/v/0.10.35
+  Licencia: Apache 2.0, en mediapipe-apache-2.0.txt
+
+Modelo Hand Landmarker, float16, versión 1 (sin modificar)
+  Origen: https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
+  SHA-256: fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1
+  Licencia: Apache 2.0, según la ficha oficial del modelo:
+  https://storage.googleapis.com/mediapipe-assets/Model%20Card%20Hand%20Tracking%20(Lite_Full)%20with%20Fairness%20Oct%202021.pdf
+
+Tipografía Montserrat
+  Licencia: SIL Open Font License 1.1, en montserrat-ofl.txt

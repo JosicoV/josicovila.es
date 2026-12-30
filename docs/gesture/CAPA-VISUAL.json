@@ -1,0 +1,11 @@
+{
+  "revision_base": "b66d36e",
+  "alcance": "Cambio visual y navegación autorizado por Josico; JavaScript y reglas sin cambios",
+  "excepciones_build_aprobado": [
+    "index.html"
+  ],
+  "adaptacion": {
+    "app/gesture/experiencias/index.html": "583137e9c53ab03128f89ffce2d28a4a0295b56fc239b6ee0287c6179c7082bf",
+    "app/gesture/tema-experiencias.css": "9596ec2b72693a327acf1ee924c803fe753d931339bcca7ca553cc6d72cfe7b2"
+  }
+}
