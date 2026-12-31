@@ -1,0 +1,93 @@
+{
+  "base": "http://localhost:4209",
+  "fecha": "2026-12-31T15:57:17.386Z",
+  "resultados": [
+    {
+      "nombre": "43 recursos, mayúsculas, MIME y cuatro envolturas de versión",
+      "estado": "superado",
+      "detalle": {
+        "archivos": 43,
+        "audiosDisponibles": 0,
+        "versionSilenciosa": true
+      }
+    },
+    {
+      "nombre": "chrome: cuatro tarjetas, selector, regreso y responsive",
+      "estado": "superado",
+      "detalle": {
+        "tamaños": 5,
+        "experiencias": 4,
+        "recargaNuevaVersion": true
+      }
+    },
+    {
+      "nombre": "chrome: matemáticas, manipulación y tres operandos sin sonido",
+      "estado": "superado",
+      "detalle": {
+        "manipulacion": "teclado",
+        "tresOperandos": true,
+        "audio": false
+      }
+    },
+    {
+      "nombre": "chrome: HOLA por alternativa accesible, reinicio y regreso",
+      "estado": "superado",
+      "detalle": {
+        "HOLA": true,
+        "reinicio": true,
+        "regreso": true
+      }
+    },
+    {
+      "nombre": "chrome: cuatro cámaras con detector real y vídeo simulado, navegación y privacidad",
+      "estado": "superado",
+      "detalle": {
+        "cuatroExperiencias": true,
+        "camaraFisica": false,
+        "detectorReal": true,
+        "videoSimulado": true,
+        "externas": 0,
+        "errores": []
+      }
+    },
+    {
+      "nombre": "msedge: cuatro tarjetas, selector, regreso y responsive",
+      "estado": "superado",
+      "detalle": {
+        "tamaños": 5,
+        "experiencias": 4,
+        "recargaNuevaVersion": true
+      }
+    },
+    {
+      "nombre": "msedge: matemáticas, manipulación y tres operandos sin sonido",
+      "estado": "superado",
+      "detalle": {
+        "manipulacion": "teclado",
+        "tresOperandos": true,
+        "audio": false
+      }
+    },
+    {
+      "nombre": "msedge: HOLA por alternativa accesible, reinicio y regreso",
+      "estado": "superado",
+      "detalle": {
+        "HOLA": true,
+        "reinicio": true,
+        "regreso": true
+      }
+    },
+    {
+      "nombre": "msedge: cuatro cámaras con detector real y vídeo simulado, navegación y privacidad",
+      "estado": "superado",
+      "detalle": {
+        "cuatroExperiencias": true,
+        "camaraFisica": false,
+        "detectorReal": true,
+        "videoSimulado": true,
+        "externas": 0,
+        "errores": []
+      }
+    }
+  ]
+}

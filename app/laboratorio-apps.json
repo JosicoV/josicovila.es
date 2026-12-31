@@ -91,14 +91,14 @@
       "layout": "normal",
       "glow": "rgba(95,181,181,.16)",
       "icon": "screen",
-      "description": "Dos experiencias de interacción gestual con tu cámara: señala seis círculos o agarra y coloca fichas. Sin instalaciones. Sin registros. Con acceso libre.",
+      "description": "Aprender jugando con cuatro experiencias: señala, agarra y coloca, descubre las matemáticas con tus manos y pinta letras en el aire. Acceso libre, sin instalaciones ni registro.",
       "tags": [
         "Cámara",
         "Gestos",
         "Educación",
         "Web"
       ],
-      "meta": "Dos experiencias · v <b>0.2</b>",
+      "meta": "Cuatro experiencias · v <b>0.4.0</b>",
       "buttons": [
         {
           "label": "Descubrir Gesture",

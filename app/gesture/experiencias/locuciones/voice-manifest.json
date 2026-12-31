@@ -1,0 +1,2476 @@
+{
+  "version": 1,
+  "language": "es-ES",
+  "voice": "sin-asignar",
+  "formats": [
+    "wav",
+    "mp3",
+    "ogg",
+    "m4a"
+  ],
+  "pauseMs": 160,
+  "fadeMs": 12,
+  "gain": 1,
+  "clips": [
+    {
+      "id": "Bienvenida",
+      "base": "WEB03-001-Bienvenida",
+      "text": "¡Bienvenido a Matemáticas con tus manos!",
+      "group": "01-Bienvenida",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "01-Bienvenida/WEB03-001-Bienvenida.txt",
+      "files": [
+        "Audio/WEB03-001-Bienvenida.wav",
+        "Audio/WEB03-001-Bienvenida.mp3",
+        "Audio/WEB03-001-Bienvenida.ogg",
+        "Audio/WEB03-001-Bienvenida.m4a"
+      ]
+    },
+    {
+      "id": "Jugamos",
+      "base": "WEB03-002-Jugamos",
+      "text": "Hoy vamos a jugar con los números.",
+      "group": "01-Bienvenida",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "01-Bienvenida/WEB03-002-Jugamos.txt",
+      "files": [
+        "Audio/WEB03-002-Jugamos.wav",
+        "Audio/WEB03-002-Jugamos.mp3",
+        "Audio/WEB03-002-Jugamos.ogg",
+        "Audio/WEB03-002-Jugamos.m4a"
+      ]
+    },
+    {
+      "id": "Activar",
+      "base": "WEB03-003-Activar",
+      "text": "Para usar tus manos, activa la cámara con ayuda de una persona adulta.",
+      "group": "02-Instrucciones",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "02-Instrucciones/WEB03-003-Activar.txt",
+      "files": [
+        "Audio/WEB03-003-Activar.wav",
+        "Audio/WEB03-003-Activar.mp3",
+        "Audio/WEB03-003-Activar.ogg",
+        "Audio/WEB03-003-Activar.m4a"
+      ]
+    },
+    {
+      "id": "Manos",
+      "base": "WEB03-004-Manos",
+      "text": "¿Me enseñas tus manos?",
+      "group": "02-Instrucciones",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "02-Instrucciones/WEB03-004-Manos.txt",
+      "files": [
+        "Audio/WEB03-004-Manos.wav",
+        "Audio/WEB03-004-Manos.mp3",
+        "Audio/WEB03-004-Manos.ogg",
+        "Audio/WEB03-004-Manos.m4a"
+      ]
+    },
+    {
+      "id": "Respuesta",
+      "base": "WEB03-005-Respuesta",
+      "text": "Ahora muestra el resultado con tus dedos.",
+      "group": "02-Instrucciones",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "02-Instrucciones/WEB03-005-Respuesta.txt",
+      "files": [
+        "Audio/WEB03-005-Respuesta.wav",
+        "Audio/WEB03-005-Respuesta.mp3",
+        "Audio/WEB03-005-Respuesta.ogg",
+        "Audio/WEB03-005-Respuesta.m4a"
+      ]
+    },
+    {
+      "id": "Quietas",
+      "base": "WEB03-006-Quietas",
+      "text": "Mantén tus manos un momento, sin moverte.",
+      "group": "02-Instrucciones",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "02-Instrucciones/WEB03-006-Quietas.txt",
+      "files": [
+        "Audio/WEB03-006-Quietas.wav",
+        "Audio/WEB03-006-Quietas.mp3",
+        "Audio/WEB03-006-Quietas.ogg",
+        "Audio/WEB03-006-Quietas.m4a"
+      ]
+    },
+    {
+      "id": "Cero",
+      "base": "WEB03-007-Cero",
+      "text": "Para mostrar cero, cierra una mano y enséñame el puño.",
+      "group": "02-Instrucciones",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "02-Instrucciones/WEB03-007-Cero.txt",
+      "files": [
+        "Audio/WEB03-007-Cero.wav",
+        "Audio/WEB03-007-Cero.mp3",
+        "Audio/WEB03-007-Cero.ogg",
+        "Audio/WEB03-007-Cero.m4a"
+      ]
+    },
+    {
+      "id": "Continuar",
+      "base": "WEB03-008-Continuar",
+      "text": "Cuando quieras, pulsa Siguiente.",
+      "group": "14-Transiciones",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "14-Transiciones/WEB03-008-Continuar.txt",
+      "files": [
+        "Audio/WEB03-008-Continuar.wav",
+        "Audio/WEB03-008-Continuar.mp3",
+        "Audio/WEB03-008-Continuar.ogg",
+        "Audio/WEB03-008-Continuar.m4a"
+      ]
+    },
+    {
+      "id": "Rearmar",
+      "base": "WEB03-009-Rearmar",
+      "text": "Cambia la postura de tus dedos antes de empezar.",
+      "group": "14-Transiciones",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "14-Transiciones/WEB03-009-Rearmar.txt",
+      "files": [
+        "Audio/WEB03-009-Rearmar.wav",
+        "Audio/WEB03-009-Rearmar.mp3",
+        "Audio/WEB03-009-Rearmar.ogg",
+        "Audio/WEB03-009-Rearmar.m4a"
+      ]
+    },
+    {
+      "id": "Tenemos",
+      "base": "WEB03-010-Tenemos",
+      "text": "Tenemos",
+      "group": "00-General",
+      "priority": "P0",
+      "kind": "fragmento",
+      "txt": "00-General/WEB03-010-Tenemos.txt",
+      "files": [
+        "Audio/WEB03-010-Tenemos.wav",
+        "Audio/WEB03-010-Tenemos.mp3",
+        "Audio/WEB03-010-Tenemos.ogg",
+        "Audio/WEB03-010-Tenemos.m4a"
+      ]
+    },
+    {
+      "id": "Anade",
+      "base": "WEB03-011-Anade",
+      "text": "Añade",
+      "group": "05-Sumas",
+      "priority": "P0",
+      "kind": "fragmento",
+      "txt": "05-Sumas/WEB03-011-Anade.txt",
+      "files": [
+        "Audio/WEB03-011-Anade.wav",
+        "Audio/WEB03-011-Anade.mp3",
+        "Audio/WEB03-011-Anade.ogg",
+        "Audio/WEB03-011-Anade.m4a"
+      ]
+    },
+    {
+      "id": "Lleva",
+      "base": "WEB03-012-Lleva",
+      "text": "Lleva a la cesta",
+      "group": "06-Restas",
+      "priority": "P0",
+      "kind": "fragmento",
+      "txt": "06-Restas/WEB03-012-Lleva.txt",
+      "files": [
+        "Audio/WEB03-012-Lleva.wav",
+        "Audio/WEB03-012-Lleva.mp3",
+        "Audio/WEB03-012-Lleva.ogg",
+        "Audio/WEB03-012-Lleva.m4a"
+      ]
+    },
+    {
+      "id": "Guarda",
+      "base": "WEB03-013-Guarda",
+      "text": "Guarda en la caja",
+      "group": "06-Restas",
+      "priority": "P1",
+      "kind": "fragmento",
+      "txt": "06-Restas/WEB03-013-Guarda.txt",
+      "files": [
+        "Audio/WEB03-013-Guarda.wav",
+        "Audio/WEB03-013-Guarda.mp3",
+        "Audio/WEB03-013-Guarda.ogg",
+        "Audio/WEB03-013-Guarda.m4a"
+      ]
+    },
+    {
+      "id": "Mas",
+      "base": "WEB03-014-Mas",
+      "text": "más.",
+      "group": "05-Sumas",
+      "priority": "P1",
+      "kind": "fragmento",
+      "txt": "05-Sumas/WEB03-014-Mas.txt",
+      "files": [
+        "Audio/WEB03-014-Mas.wav",
+        "Audio/WEB03-014-Mas.mp3",
+        "Audio/WEB03-014-Mas.ogg",
+        "Audio/WEB03-014-Mas.m4a"
+      ]
+    },
+    {
+      "id": "Cuanto",
+      "base": "WEB03-015-Cuanto",
+      "text": "¿Cuánto es",
+      "group": "07-Operaciones-Combinadas",
+      "priority": "P0",
+      "kind": "fragmento",
+      "txt": "07-Operaciones-Combinadas/WEB03-015-Cuanto.txt",
+      "files": [
+        "Audio/WEB03-015-Cuanto.wav",
+        "Audio/WEB03-015-Cuanto.mp3",
+        "Audio/WEB03-015-Cuanto.ogg",
+        "Audio/WEB03-015-Cuanto.m4a"
+      ]
+    },
+    {
+      "id": "Mas-Operacion",
+      "base": "WEB03-016-Mas-Operacion",
+      "text": "más",
+      "group": "07-Operaciones-Combinadas",
+      "priority": "P0",
+      "kind": "fragmento",
+      "txt": "07-Operaciones-Combinadas/WEB03-016-Mas-Operacion.txt",
+      "files": [
+        "Audio/WEB03-016-Mas-Operacion.wav",
+        "Audio/WEB03-016-Mas-Operacion.mp3",
+        "Audio/WEB03-016-Mas-Operacion.ogg",
+        "Audio/WEB03-016-Mas-Operacion.m4a"
+      ]
+    },
+    {
+      "id": "Menos-Operacion",
+      "base": "WEB03-017-Menos-Operacion",
+      "text": "menos",
+      "group": "07-Operaciones-Combinadas",
+      "priority": "P0",
+      "kind": "fragmento",
+      "txt": "07-Operaciones-Combinadas/WEB03-017-Menos-Operacion.txt",
+      "files": [
+        "Audio/WEB03-017-Menos-Operacion.wav",
+        "Audio/WEB03-017-Menos-Operacion.mp3",
+        "Audio/WEB03-017-Menos-Operacion.ogg",
+        "Audio/WEB03-017-Menos-Operacion.m4a"
+      ]
+    },
+    {
+      "id": "Quedan-F",
+      "base": "WEB03-018-Quedan-F",
+      "text": "¿Cuántas quedan? Enséñamelo con tus dedos.",
+      "group": "08-Recuento",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "08-Recuento/WEB03-018-Quedan-F.txt",
+      "files": [
+        "Audio/WEB03-018-Quedan-F.wav",
+        "Audio/WEB03-018-Quedan-F.mp3",
+        "Audio/WEB03-018-Quedan-F.ogg",
+        "Audio/WEB03-018-Quedan-F.m4a"
+      ]
+    },
+    {
+      "id": "Quedan-M",
+      "base": "WEB03-019-Quedan-M",
+      "text": "¿Cuántos quedan? Enséñamelo con tus dedos.",
+      "group": "08-Recuento",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "08-Recuento/WEB03-019-Quedan-M.txt",
+      "files": [
+        "Audio/WEB03-019-Quedan-M.wav",
+        "Audio/WEB03-019-Quedan-M.mp3",
+        "Audio/WEB03-019-Quedan-M.ogg",
+        "Audio/WEB03-019-Quedan-M.m4a"
+      ]
+    },
+    {
+      "id": "Total-F",
+      "base": "WEB03-020-Total-F",
+      "text": "¿Cuántas tenemos ahora? Enséñamelo con tus dedos.",
+      "group": "08-Recuento",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "08-Recuento/WEB03-020-Total-F.txt",
+      "files": [
+        "Audio/WEB03-020-Total-F.wav",
+        "Audio/WEB03-020-Total-F.mp3",
+        "Audio/WEB03-020-Total-F.ogg",
+        "Audio/WEB03-020-Total-F.m4a"
+      ]
+    },
+    {
+      "id": "Total-M",
+      "base": "WEB03-021-Total-M",
+      "text": "¿Cuántos tenemos ahora? Enséñamelo con tus dedos.",
+      "group": "08-Recuento",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "08-Recuento/WEB03-021-Total-M.txt",
+      "files": [
+        "Audio/WEB03-021-Total-M.wav",
+        "Audio/WEB03-021-Total-M.mp3",
+        "Audio/WEB03-021-Total-M.ogg",
+        "Audio/WEB03-021-Total-M.m4a"
+      ]
+    },
+    {
+      "id": "Logrado",
+      "base": "WEB03-022-Logrado",
+      "text": "¡Lo has conseguido!",
+      "group": "09-Refuerzo-Positivo",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "09-Refuerzo-Positivo/WEB03-022-Logrado.txt",
+      "files": [
+        "Audio/WEB03-022-Logrado.wav",
+        "Audio/WEB03-022-Logrado.mp3",
+        "Audio/WEB03-022-Logrado.ogg",
+        "Audio/WEB03-022-Logrado.m4a"
+      ]
+    },
+    {
+      "id": "Muy-Bien",
+      "base": "WEB03-023-Muy-Bien",
+      "text": "¡Muy bien!",
+      "group": "09-Refuerzo-Positivo",
+      "priority": "P1",
+      "kind": "frase",
+      "txt": "09-Refuerzo-Positivo/WEB03-023-Muy-Bien.txt",
+      "files": [
+        "Audio/WEB03-023-Muy-Bien.wav",
+        "Audio/WEB03-023-Muy-Bien.mp3",
+        "Audio/WEB03-023-Muy-Bien.ogg",
+        "Audio/WEB03-023-Muy-Bien.m4a"
+      ]
+    },
+    {
+      "id": "Fantastico",
+      "base": "WEB03-024-Fantastico",
+      "text": "¡Fantástico!",
+      "group": "09-Refuerzo-Positivo",
+      "priority": "P2",
+      "kind": "frase",
+      "txt": "09-Refuerzo-Positivo/WEB03-024-Fantastico.txt",
+      "files": [
+        "Audio/WEB03-024-Fantastico.wav",
+        "Audio/WEB03-024-Fantastico.mp3",
+        "Audio/WEB03-024-Fantastico.ogg",
+        "Audio/WEB03-024-Fantastico.m4a"
+      ]
+    },
+    {
+      "id": "Estupendo",
+      "base": "WEB03-025-Estupendo",
+      "text": "¡Estupendo!",
+      "group": "09-Refuerzo-Positivo",
+      "priority": "P2",
+      "kind": "frase",
+      "txt": "09-Refuerzo-Positivo/WEB03-025-Estupendo.txt",
+      "files": [
+        "Audio/WEB03-025-Estupendo.wav",
+        "Audio/WEB03-025-Estupendo.mp3",
+        "Audio/WEB03-025-Estupendo.ogg",
+        "Audio/WEB03-025-Estupendo.m4a"
+      ]
+    },
+    {
+      "id": "Cada-Paso",
+      "base": "WEB03-026-Cada-Paso",
+      "text": "Cada paso te ayuda a aprender.",
+      "group": "09-Refuerzo-Positivo",
+      "priority": "P2",
+      "kind": "frase",
+      "txt": "09-Refuerzo-Positivo/WEB03-026-Cada-Paso.txt",
+      "files": [
+        "Audio/WEB03-026-Cada-Paso.wav",
+        "Audio/WEB03-026-Cada-Paso.mp3",
+        "Audio/WEB03-026-Cada-Paso.ogg",
+        "Audio/WEB03-026-Cada-Paso.m4a"
+      ]
+    },
+    {
+      "id": "Intentar",
+      "base": "WEB03-027-Intentar",
+      "text": "Vamos a intentarlo otra vez. Tómate el tiempo que necesites.",
+      "group": "10-Pistas",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "10-Pistas/WEB03-027-Intentar.txt",
+      "files": [
+        "Audio/WEB03-027-Intentar.wav",
+        "Audio/WEB03-027-Intentar.mp3",
+        "Audio/WEB03-027-Intentar.ogg",
+        "Audio/WEB03-027-Intentar.m4a"
+      ]
+    },
+    {
+      "id": "Mas-Dedos",
+      "base": "WEB03-028-Mas-Dedos",
+      "text": "¿Probamos con algún dedo más?",
+      "group": "10-Pistas",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "10-Pistas/WEB03-028-Mas-Dedos.txt",
+      "files": [
+        "Audio/WEB03-028-Mas-Dedos.wav",
+        "Audio/WEB03-028-Mas-Dedos.mp3",
+        "Audio/WEB03-028-Mas-Dedos.ogg",
+        "Audio/WEB03-028-Mas-Dedos.m4a"
+      ]
+    },
+    {
+      "id": "Menos-Dedos",
+      "base": "WEB03-029-Menos-Dedos",
+      "text": "¿Y si bajamos algún dedo?",
+      "group": "10-Pistas",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "10-Pistas/WEB03-029-Menos-Dedos.txt",
+      "files": [
+        "Audio/WEB03-029-Menos-Dedos.wav",
+        "Audio/WEB03-029-Menos-Dedos.mp3",
+        "Audio/WEB03-029-Menos-Dedos.ogg",
+        "Audio/WEB03-029-Menos-Dedos.m4a"
+      ]
+    },
+    {
+      "id": "Juntos",
+      "base": "WEB03-030-Juntos",
+      "text": "Vamos a contar juntos.",
+      "group": "10-Pistas",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "10-Pistas/WEB03-030-Juntos.txt",
+      "files": [
+        "Audio/WEB03-030-Juntos.wav",
+        "Audio/WEB03-030-Juntos.mp3",
+        "Audio/WEB03-030-Juntos.ogg",
+        "Audio/WEB03-030-Juntos.m4a"
+      ]
+    },
+    {
+      "id": "Despacio",
+      "base": "WEB03-031-Despacio",
+      "text": "Cuenta despacito.",
+      "group": "10-Pistas",
+      "priority": "P2",
+      "kind": "frase",
+      "txt": "10-Pistas/WEB03-031-Despacio.txt",
+      "files": [
+        "Audio/WEB03-031-Despacio.wav",
+        "Audio/WEB03-031-Despacio.mp3",
+        "Audio/WEB03-031-Despacio.ogg",
+        "Audio/WEB03-031-Despacio.m4a"
+      ]
+    },
+    {
+      "id": "Corregir",
+      "base": "WEB03-032-Corregir",
+      "text": "Puedes devolver los objetos para cambiar tu respuesta.",
+      "group": "10-Pistas",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "10-Pistas/WEB03-032-Corregir.txt",
+      "files": [
+        "Audio/WEB03-032-Corregir.wav",
+        "Audio/WEB03-032-Corregir.mp3",
+        "Audio/WEB03-032-Corregir.ogg",
+        "Audio/WEB03-032-Corregir.m4a"
+      ]
+    },
+    {
+      "id": "Sin-Accion",
+      "base": "WEB03-033-Sin-Accion",
+      "text": "Esta vez no hay que mover ningún objeto.",
+      "group": "14-Transiciones",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "14-Transiciones/WEB03-033-Sin-Accion.txt",
+      "files": [
+        "Audio/WEB03-033-Sin-Accion.wav",
+        "Audio/WEB03-033-Sin-Accion.mp3",
+        "Audio/WEB03-033-Sin-Accion.ogg",
+        "Audio/WEB03-033-Sin-Accion.m4a"
+      ]
+    },
+    {
+      "id": "Otra-Etapa",
+      "base": "WEB03-034-Otra-Etapa",
+      "text": "Muy bien. Vamos con el siguiente paso.",
+      "group": "14-Transiciones",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "14-Transiciones/WEB03-034-Otra-Etapa.txt",
+      "files": [
+        "Audio/WEB03-034-Otra-Etapa.wav",
+        "Audio/WEB03-034-Otra-Etapa.mp3",
+        "Audio/WEB03-034-Otra-Etapa.ogg",
+        "Audio/WEB03-034-Otra-Etapa.m4a"
+      ]
+    },
+    {
+      "id": "Transicion",
+      "base": "WEB03-035-Transicion",
+      "text": "Deja los objetos. Ahora vamos a usar los dedos.",
+      "group": "14-Transiciones",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "14-Transiciones/WEB03-035-Transicion.txt",
+      "files": [
+        "Audio/WEB03-035-Transicion.wav",
+        "Audio/WEB03-035-Transicion.mp3",
+        "Audio/WEB03-035-Transicion.ogg",
+        "Audio/WEB03-035-Transicion.m4a"
+      ]
+    },
+    {
+      "id": "Raton",
+      "base": "WEB03-036-Raton",
+      "text": "También puedes mover los objetos con el ratón o con el dedo en la pantalla.",
+      "group": "11-Accesibilidad",
+      "priority": "P1",
+      "kind": "frase",
+      "txt": "11-Accesibilidad/WEB03-036-Raton.txt",
+      "files": [
+        "Audio/WEB03-036-Raton.wav",
+        "Audio/WEB03-036-Raton.mp3",
+        "Audio/WEB03-036-Raton.ogg",
+        "Audio/WEB03-036-Raton.m4a"
+      ]
+    },
+    {
+      "id": "Teclado",
+      "base": "WEB03-037-Teclado",
+      "text": "Usa el tabulador para elegir un objeto. Pulsa Intro para moverlo.",
+      "group": "11-Accesibilidad",
+      "priority": "P1",
+      "kind": "frase",
+      "txt": "11-Accesibilidad/WEB03-037-Teclado.txt",
+      "files": [
+        "Audio/WEB03-037-Teclado.wav",
+        "Audio/WEB03-037-Teclado.mp3",
+        "Audio/WEB03-037-Teclado.ogg",
+        "Audio/WEB03-037-Teclado.m4a"
+      ]
+    },
+    {
+      "id": "Alternativa",
+      "base": "WEB03-038-Alternativa",
+      "text": "Puedes elegir la cantidad con los botones de respuesta.",
+      "group": "11-Accesibilidad",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "11-Accesibilidad/WEB03-038-Alternativa.txt",
+      "files": [
+        "Audio/WEB03-038-Alternativa.wav",
+        "Audio/WEB03-038-Alternativa.mp3",
+        "Audio/WEB03-038-Alternativa.ogg",
+        "Audio/WEB03-038-Alternativa.m4a"
+      ]
+    },
+    {
+      "id": "Camara-Local",
+      "base": "WEB03-039-Camara-Local",
+      "text": "La cámara nos ayuda a ver tus manos. Las imágenes se procesan en este dispositivo.",
+      "group": "12-Problemas-Tecnicos",
+      "priority": "P1",
+      "kind": "frase",
+      "txt": "12-Problemas-Tecnicos/WEB03-039-Camara-Local.txt",
+      "files": [
+        "Audio/WEB03-039-Camara-Local.wav",
+        "Audio/WEB03-039-Camara-Local.mp3",
+        "Audio/WEB03-039-Camara-Local.ogg",
+        "Audio/WEB03-039-Camara-Local.m4a"
+      ]
+    },
+    {
+      "id": "Sin-Manos",
+      "base": "WEB03-040-Sin-Manos",
+      "text": "No veo tus manos. Acércalas al centro de la imagen.",
+      "group": "12-Problemas-Tecnicos",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "12-Problemas-Tecnicos/WEB03-040-Sin-Manos.txt",
+      "files": [
+        "Audio/WEB03-040-Sin-Manos.wav",
+        "Audio/WEB03-040-Sin-Manos.mp3",
+        "Audio/WEB03-040-Sin-Manos.ogg",
+        "Audio/WEB03-040-Sin-Manos.m4a"
+      ]
+    },
+    {
+      "id": "Dudosa",
+      "base": "WEB03-041-Dudosa",
+      "text": "No distingo bien los dedos. Sepáralos un poquito y busca una posición cómoda.",
+      "group": "12-Problemas-Tecnicos",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "12-Problemas-Tecnicos/WEB03-041-Dudosa.txt",
+      "files": [
+        "Audio/WEB03-041-Dudosa.wav",
+        "Audio/WEB03-041-Dudosa.mp3",
+        "Audio/WEB03-041-Dudosa.ogg",
+        "Audio/WEB03-041-Dudosa.m4a"
+      ]
+    },
+    {
+      "id": "Perdida",
+      "base": "WEB03-042-Perdida",
+      "text": "He perdido de vista una mano. Vuelve a mostrarla o pulsa Usar una mano.",
+      "group": "12-Problemas-Tecnicos",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "12-Problemas-Tecnicos/WEB03-042-Perdida.txt",
+      "files": [
+        "Audio/WEB03-042-Perdida.wav",
+        "Audio/WEB03-042-Perdida.mp3",
+        "Audio/WEB03-042-Perdida.ogg",
+        "Audio/WEB03-042-Perdida.m4a"
+      ]
+    },
+    {
+      "id": "Permiso",
+      "base": "WEB03-043-Permiso",
+      "text": "La cámara no está disponible. Puedes seguir jugando con los botones.",
+      "group": "12-Problemas-Tecnicos",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "12-Problemas-Tecnicos/WEB03-043-Permiso.txt",
+      "files": [
+        "Audio/WEB03-043-Permiso.wav",
+        "Audio/WEB03-043-Permiso.mp3",
+        "Audio/WEB03-043-Permiso.ogg",
+        "Audio/WEB03-043-Permiso.m4a"
+      ]
+    },
+    {
+      "id": "Cargando",
+      "base": "WEB03-044-Cargando",
+      "text": "Estoy preparando la cámara. Puedes empezar sin ella.",
+      "group": "12-Problemas-Tecnicos",
+      "priority": "P1",
+      "kind": "frase",
+      "txt": "12-Problemas-Tecnicos/WEB03-044-Cargando.txt",
+      "files": [
+        "Audio/WEB03-044-Cargando.wav",
+        "Audio/WEB03-044-Cargando.mp3",
+        "Audio/WEB03-044-Cargando.ogg",
+        "Audio/WEB03-044-Cargando.m4a"
+      ]
+    },
+    {
+      "id": "Parada",
+      "base": "WEB03-045-Parada",
+      "text": "La cámara está apagada.",
+      "group": "12-Problemas-Tecnicos",
+      "priority": "P1",
+      "kind": "frase",
+      "txt": "12-Problemas-Tecnicos/WEB03-045-Parada.txt",
+      "files": [
+        "Audio/WEB03-045-Parada.wav",
+        "Audio/WEB03-045-Parada.mp3",
+        "Audio/WEB03-045-Parada.ogg",
+        "Audio/WEB03-045-Parada.m4a"
+      ]
+    },
+    {
+      "id": "Fin",
+      "base": "WEB03-046-Fin",
+      "text": "¡Has completado diez ejercicios! Gracias por jugar.",
+      "group": "13-Fin-Partida",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "13-Fin-Partida/WEB03-046-Fin.txt",
+      "files": [
+        "Audio/WEB03-046-Fin.wav",
+        "Audio/WEB03-046-Fin.mp3",
+        "Audio/WEB03-046-Fin.ogg",
+        "Audio/WEB03-046-Fin.m4a"
+      ]
+    },
+    {
+      "id": "Otra-Partida",
+      "base": "WEB03-047-Otra-Partida",
+      "text": "¿Jugamos otra vez?",
+      "group": "13-Fin-Partida",
+      "priority": "P2",
+      "kind": "frase",
+      "txt": "13-Fin-Partida/WEB03-047-Otra-Partida.txt",
+      "files": [
+        "Audio/WEB03-047-Otra-Partida.wav",
+        "Audio/WEB03-047-Otra-Partida.mp3",
+        "Audio/WEB03-047-Otra-Partida.ogg",
+        "Audio/WEB03-047-Otra-Partida.m4a"
+      ]
+    },
+    {
+      "id": "Pausa",
+      "base": "WEB03-048-Pausa",
+      "text": "Podemos descansar. Continúa cuando quieras.",
+      "group": "13-Fin-Partida",
+      "priority": "P1",
+      "kind": "frase",
+      "txt": "13-Fin-Partida/WEB03-048-Pausa.txt",
+      "files": [
+        "Audio/WEB03-048-Pausa.wav",
+        "Audio/WEB03-048-Pausa.mp3",
+        "Audio/WEB03-048-Pausa.ogg",
+        "Audio/WEB03-048-Pausa.m4a"
+      ]
+    },
+    {
+      "id": "Pinza",
+      "base": "WEB03-049-Pinza",
+      "text": "Junta el índice y el pulgar para agarrar un objeto.",
+      "group": "15-Tutoriales",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "15-Tutoriales/WEB03-049-Pinza.txt",
+      "files": [
+        "Audio/WEB03-049-Pinza.wav",
+        "Audio/WEB03-049-Pinza.mp3",
+        "Audio/WEB03-049-Pinza.ogg",
+        "Audio/WEB03-049-Pinza.m4a"
+      ]
+    },
+    {
+      "id": "Transportar",
+      "base": "WEB03-050-Transportar",
+      "text": "Lleva el objeto hasta su lugar sin separar los dedos.",
+      "group": "15-Tutoriales",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "15-Tutoriales/WEB03-050-Transportar.txt",
+      "files": [
+        "Audio/WEB03-050-Transportar.wav",
+        "Audio/WEB03-050-Transportar.mp3",
+        "Audio/WEB03-050-Transportar.ogg",
+        "Audio/WEB03-050-Transportar.m4a"
+      ]
+    },
+    {
+      "id": "Soltar",
+      "base": "WEB03-051-Soltar",
+      "text": "Separa los dedos para soltarlo.",
+      "group": "15-Tutoriales",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "15-Tutoriales/WEB03-051-Soltar.txt",
+      "files": [
+        "Audio/WEB03-051-Soltar.wav",
+        "Audio/WEB03-051-Soltar.mp3",
+        "Audio/WEB03-051-Soltar.ogg",
+        "Audio/WEB03-051-Soltar.m4a"
+      ]
+    },
+    {
+      "id": "Exploro",
+      "base": "WEB03-052-Exploro",
+      "text": "Primero mueve los objetos. Después responde con tus dedos.",
+      "group": "15-Tutoriales",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "15-Tutoriales/WEB03-052-Exploro.txt",
+      "files": [
+        "Audio/WEB03-052-Exploro.wav",
+        "Audio/WEB03-052-Exploro.mp3",
+        "Audio/WEB03-052-Exploro.ogg",
+        "Audio/WEB03-052-Exploro.m4a"
+      ]
+    },
+    {
+      "id": "Aprendo",
+      "base": "WEB03-053-Aprendo",
+      "text": "Vamos a ver cada paso juntos. Después responde con tus dedos.",
+      "group": "15-Tutoriales",
+      "priority": "P1",
+      "kind": "frase",
+      "txt": "15-Tutoriales/WEB03-053-Aprendo.txt",
+      "files": [
+        "Audio/WEB03-053-Aprendo.wav",
+        "Audio/WEB03-053-Aprendo.mp3",
+        "Audio/WEB03-053-Aprendo.ogg",
+        "Audio/WEB03-053-Aprendo.m4a"
+      ]
+    },
+    {
+      "id": "Juego",
+      "base": "WEB03-054-Juego",
+      "text": "Mira la operación y muestra el resultado con tus dedos.",
+      "group": "15-Tutoriales",
+      "priority": "P1",
+      "kind": "frase",
+      "txt": "15-Tutoriales/WEB03-054-Juego.txt",
+      "files": [
+        "Audio/WEB03-054-Juego.wav",
+        "Audio/WEB03-054-Juego.mp3",
+        "Audio/WEB03-054-Juego.ogg",
+        "Audio/WEB03-054-Juego.m4a"
+      ]
+    },
+    {
+      "id": "Una-Mano",
+      "base": "WEB03-055-Una-Mano",
+      "text": "Voy a contar una sola mano. Mantén la otra fuera de la imagen.",
+      "group": "11-Accesibilidad",
+      "priority": "P1",
+      "kind": "frase",
+      "txt": "11-Accesibilidad/WEB03-055-Una-Mano.txt",
+      "files": [
+        "Audio/WEB03-055-Una-Mano.wav",
+        "Audio/WEB03-055-Una-Mano.mp3",
+        "Audio/WEB03-055-Una-Mano.ogg",
+        "Audio/WEB03-055-Una-Mano.m4a"
+      ]
+    },
+    {
+      "id": "Dos-Manos",
+      "base": "WEB03-056-Dos-Manos",
+      "text": "Voy a contar las dos manos. Enséñamelas al mismo tiempo.",
+      "group": "11-Accesibilidad",
+      "priority": "P0",
+      "kind": "frase",
+      "txt": "11-Accesibilidad/WEB03-056-Dos-Manos.txt",
+      "files": [
+        "Audio/WEB03-056-Dos-Manos.wav",
+        "Audio/WEB03-056-Dos-Manos.mp3",
+        "Audio/WEB03-056-Dos-Manos.ogg",
+        "Audio/WEB03-056-Dos-Manos.m4a"
+      ]
+    },
+    {
+      "id": "Numero-0",
+      "base": "WEB03-057-Numero-0",
+      "text": "cero.",
+      "group": "03-Numeros",
+      "priority": "P0",
+      "kind": "numero",
+      "txt": "03-Numeros/WEB03-057-Numero-0.txt",
+      "files": [
+        "Audio/WEB03-057-Numero-0.wav",
+        "Audio/WEB03-057-Numero-0.mp3",
+        "Audio/WEB03-057-Numero-0.ogg",
+        "Audio/WEB03-057-Numero-0.m4a"
+      ]
+    },
+    {
+      "id": "Operando-0",
+      "base": "WEB03-058-Operando-0",
+      "text": "cero",
+      "group": "03-Numeros",
+      "priority": "P1",
+      "kind": "operando",
+      "txt": "03-Numeros/WEB03-058-Operando-0.txt",
+      "files": [
+        "Audio/WEB03-058-Operando-0.wav",
+        "Audio/WEB03-058-Operando-0.mp3",
+        "Audio/WEB03-058-Operando-0.ogg",
+        "Audio/WEB03-058-Operando-0.m4a"
+      ]
+    },
+    {
+      "id": "Numero-1",
+      "base": "WEB03-059-Numero-1",
+      "text": "uno.",
+      "group": "03-Numeros",
+      "priority": "P0",
+      "kind": "numero",
+      "txt": "03-Numeros/WEB03-059-Numero-1.txt",
+      "files": [
+        "Audio/WEB03-059-Numero-1.wav",
+        "Audio/WEB03-059-Numero-1.mp3",
+        "Audio/WEB03-059-Numero-1.ogg",
+        "Audio/WEB03-059-Numero-1.m4a"
+      ]
+    },
+    {
+      "id": "Operando-1",
+      "base": "WEB03-060-Operando-1",
+      "text": "uno",
+      "group": "03-Numeros",
+      "priority": "P1",
+      "kind": "operando",
+      "txt": "03-Numeros/WEB03-060-Operando-1.txt",
+      "files": [
+        "Audio/WEB03-060-Operando-1.wav",
+        "Audio/WEB03-060-Operando-1.mp3",
+        "Audio/WEB03-060-Operando-1.ogg",
+        "Audio/WEB03-060-Operando-1.m4a"
+      ]
+    },
+    {
+      "id": "Numero-2",
+      "base": "WEB03-061-Numero-2",
+      "text": "dos.",
+      "group": "03-Numeros",
+      "priority": "P0",
+      "kind": "numero",
+      "txt": "03-Numeros/WEB03-061-Numero-2.txt",
+      "files": [
+        "Audio/WEB03-061-Numero-2.wav",
+        "Audio/WEB03-061-Numero-2.mp3",
+        "Audio/WEB03-061-Numero-2.ogg",
+        "Audio/WEB03-061-Numero-2.m4a"
+      ]
+    },
+    {
+      "id": "Operando-2",
+      "base": "WEB03-062-Operando-2",
+      "text": "dos",
+      "group": "03-Numeros",
+      "priority": "P1",
+      "kind": "operando",
+      "txt": "03-Numeros/WEB03-062-Operando-2.txt",
+      "files": [
+        "Audio/WEB03-062-Operando-2.wav",
+        "Audio/WEB03-062-Operando-2.mp3",
+        "Audio/WEB03-062-Operando-2.ogg",
+        "Audio/WEB03-062-Operando-2.m4a"
+      ]
+    },
+    {
+      "id": "Numero-3",
+      "base": "WEB03-063-Numero-3",
+      "text": "tres.",
+      "group": "03-Numeros",
+      "priority": "P0",
+      "kind": "numero",
+      "txt": "03-Numeros/WEB03-063-Numero-3.txt",
+      "files": [
+        "Audio/WEB03-063-Numero-3.wav",
+        "Audio/WEB03-063-Numero-3.mp3",
+        "Audio/WEB03-063-Numero-3.ogg",
+        "Audio/WEB03-063-Numero-3.m4a"
+      ]
+    },
+    {
+      "id": "Operando-3",
+      "base": "WEB03-064-Operando-3",
+      "text": "tres",
+      "group": "03-Numeros",
+      "priority": "P1",
+      "kind": "operando",
+      "txt": "03-Numeros/WEB03-064-Operando-3.txt",
+      "files": [
+        "Audio/WEB03-064-Operando-3.wav",
+        "Audio/WEB03-064-Operando-3.mp3",
+        "Audio/WEB03-064-Operando-3.ogg",
+        "Audio/WEB03-064-Operando-3.m4a"
+      ]
+    },
+    {
+      "id": "Numero-4",
+      "base": "WEB03-065-Numero-4",
+      "text": "cuatro.",
+      "group": "03-Numeros",
+      "priority": "P0",
+      "kind": "numero",
+      "txt": "03-Numeros/WEB03-065-Numero-4.txt",
+      "files": [
+        "Audio/WEB03-065-Numero-4.wav",
+        "Audio/WEB03-065-Numero-4.mp3",
+        "Audio/WEB03-065-Numero-4.ogg",
+        "Audio/WEB03-065-Numero-4.m4a"
+      ]
+    },
+    {
+      "id": "Operando-4",
+      "base": "WEB03-066-Operando-4",
+      "text": "cuatro",
+      "group": "03-Numeros",
+      "priority": "P1",
+      "kind": "operando",
+      "txt": "03-Numeros/WEB03-066-Operando-4.txt",
+      "files": [
+        "Audio/WEB03-066-Operando-4.wav",
+        "Audio/WEB03-066-Operando-4.mp3",
+        "Audio/WEB03-066-Operando-4.ogg",
+        "Audio/WEB03-066-Operando-4.m4a"
+      ]
+    },
+    {
+      "id": "Numero-5",
+      "base": "WEB03-067-Numero-5",
+      "text": "cinco.",
+      "group": "03-Numeros",
+      "priority": "P0",
+      "kind": "numero",
+      "txt": "03-Numeros/WEB03-067-Numero-5.txt",
+      "files": [
+        "Audio/WEB03-067-Numero-5.wav",
+        "Audio/WEB03-067-Numero-5.mp3",
+        "Audio/WEB03-067-Numero-5.ogg",
+        "Audio/WEB03-067-Numero-5.m4a"
+      ]
+    },
+    {
+      "id": "Operando-5",
+      "base": "WEB03-068-Operando-5",
+      "text": "cinco",
+      "group": "03-Numeros",
+      "priority": "P1",
+      "kind": "operando",
+      "txt": "03-Numeros/WEB03-068-Operando-5.txt",
+      "files": [
+        "Audio/WEB03-068-Operando-5.wav",
+        "Audio/WEB03-068-Operando-5.mp3",
+        "Audio/WEB03-068-Operando-5.ogg",
+        "Audio/WEB03-068-Operando-5.m4a"
+      ]
+    },
+    {
+      "id": "Numero-6",
+      "base": "WEB03-069-Numero-6",
+      "text": "seis.",
+      "group": "03-Numeros",
+      "priority": "P0",
+      "kind": "numero",
+      "txt": "03-Numeros/WEB03-069-Numero-6.txt",
+      "files": [
+        "Audio/WEB03-069-Numero-6.wav",
+        "Audio/WEB03-069-Numero-6.mp3",
+        "Audio/WEB03-069-Numero-6.ogg",
+        "Audio/WEB03-069-Numero-6.m4a"
+      ]
+    },
+    {
+      "id": "Operando-6",
+      "base": "WEB03-070-Operando-6",
+      "text": "seis",
+      "group": "03-Numeros",
+      "priority": "P1",
+      "kind": "operando",
+      "txt": "03-Numeros/WEB03-070-Operando-6.txt",
+      "files": [
+        "Audio/WEB03-070-Operando-6.wav",
+        "Audio/WEB03-070-Operando-6.mp3",
+        "Audio/WEB03-070-Operando-6.ogg",
+        "Audio/WEB03-070-Operando-6.m4a"
+      ]
+    },
+    {
+      "id": "Numero-7",
+      "base": "WEB03-071-Numero-7",
+      "text": "siete.",
+      "group": "03-Numeros",
+      "priority": "P0",
+      "kind": "numero",
+      "txt": "03-Numeros/WEB03-071-Numero-7.txt",
+      "files": [
+        "Audio/WEB03-071-Numero-7.wav",
+        "Audio/WEB03-071-Numero-7.mp3",
+        "Audio/WEB03-071-Numero-7.ogg",
+        "Audio/WEB03-071-Numero-7.m4a"
+      ]
+    },
+    {
+      "id": "Operando-7",
+      "base": "WEB03-072-Operando-7",
+      "text": "siete",
+      "group": "03-Numeros",
+      "priority": "P1",
+      "kind": "operando",
+      "txt": "03-Numeros/WEB03-072-Operando-7.txt",
+      "files": [
+        "Audio/WEB03-072-Operando-7.wav",
+        "Audio/WEB03-072-Operando-7.mp3",
+        "Audio/WEB03-072-Operando-7.ogg",
+        "Audio/WEB03-072-Operando-7.m4a"
+      ]
+    },
+    {
+      "id": "Numero-8",
+      "base": "WEB03-073-Numero-8",
+      "text": "ocho.",
+      "group": "03-Numeros",
+      "priority": "P0",
+      "kind": "numero",
+      "txt": "03-Numeros/WEB03-073-Numero-8.txt",
+      "files": [
+        "Audio/WEB03-073-Numero-8.wav",
+        "Audio/WEB03-073-Numero-8.mp3",
+        "Audio/WEB03-073-Numero-8.ogg",
+        "Audio/WEB03-073-Numero-8.m4a"
+      ]
+    },
+    {
+      "id": "Operando-8",
+      "base": "WEB03-074-Operando-8",
+      "text": "ocho",
+      "group": "03-Numeros",
+      "priority": "P1",
+      "kind": "operando",
+      "txt": "03-Numeros/WEB03-074-Operando-8.txt",
+      "files": [
+        "Audio/WEB03-074-Operando-8.wav",
+        "Audio/WEB03-074-Operando-8.mp3",
+        "Audio/WEB03-074-Operando-8.ogg",
+        "Audio/WEB03-074-Operando-8.m4a"
+      ]
+    },
+    {
+      "id": "Numero-9",
+      "base": "WEB03-075-Numero-9",
+      "text": "nueve.",
+      "group": "03-Numeros",
+      "priority": "P0",
+      "kind": "numero",
+      "txt": "03-Numeros/WEB03-075-Numero-9.txt",
+      "files": [
+        "Audio/WEB03-075-Numero-9.wav",
+        "Audio/WEB03-075-Numero-9.mp3",
+        "Audio/WEB03-075-Numero-9.ogg",
+        "Audio/WEB03-075-Numero-9.m4a"
+      ]
+    },
+    {
+      "id": "Operando-9",
+      "base": "WEB03-076-Operando-9",
+      "text": "nueve",
+      "group": "03-Numeros",
+      "priority": "P1",
+      "kind": "operando",
+      "txt": "03-Numeros/WEB03-076-Operando-9.txt",
+      "files": [
+        "Audio/WEB03-076-Operando-9.wav",
+        "Audio/WEB03-076-Operando-9.mp3",
+        "Audio/WEB03-076-Operando-9.ogg",
+        "Audio/WEB03-076-Operando-9.m4a"
+      ]
+    },
+    {
+      "id": "Numero-10",
+      "base": "WEB03-077-Numero-10",
+      "text": "diez.",
+      "group": "03-Numeros",
+      "priority": "P0",
+      "kind": "numero",
+      "txt": "03-Numeros/WEB03-077-Numero-10.txt",
+      "files": [
+        "Audio/WEB03-077-Numero-10.wav",
+        "Audio/WEB03-077-Numero-10.mp3",
+        "Audio/WEB03-077-Numero-10.ogg",
+        "Audio/WEB03-077-Numero-10.m4a"
+      ]
+    },
+    {
+      "id": "Operando-10",
+      "base": "WEB03-078-Operando-10",
+      "text": "diez",
+      "group": "03-Numeros",
+      "priority": "P1",
+      "kind": "operando",
+      "txt": "03-Numeros/WEB03-078-Operando-10.txt",
+      "files": [
+        "Audio/WEB03-078-Operando-10.wav",
+        "Audio/WEB03-078-Operando-10.mp3",
+        "Audio/WEB03-078-Operando-10.ogg",
+        "Audio/WEB03-078-Operando-10.m4a"
+      ]
+    },
+    {
+      "id": "Un",
+      "base": "WEB03-079-Un",
+      "text": "un",
+      "group": "03-Numeros",
+      "priority": "P1",
+      "kind": "fragmento",
+      "txt": "03-Numeros/WEB03-079-Un.txt",
+      "files": [
+        "Audio/WEB03-079-Un.wav",
+        "Audio/WEB03-079-Un.mp3",
+        "Audio/WEB03-079-Un.ogg",
+        "Audio/WEB03-079-Un.m4a"
+      ]
+    },
+    {
+      "id": "Una",
+      "base": "WEB03-080-Una",
+      "text": "una",
+      "group": "03-Numeros",
+      "priority": "P1",
+      "kind": "fragmento",
+      "txt": "03-Numeros/WEB03-080-Una.txt",
+      "files": [
+        "Audio/WEB03-080-Una.wav",
+        "Audio/WEB03-080-Una.mp3",
+        "Audio/WEB03-080-Una.ogg",
+        "Audio/WEB03-080-Una.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-manzana-0",
+      "base": "WEB03-081-Cantidad-manzana-0",
+      "text": "Cero manzanas.",
+      "group": "04-Objetos",
+      "priority": "P0",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-081-Cantidad-manzana-0.txt",
+      "files": [
+        "Audio/WEB03-081-Cantidad-manzana-0.wav",
+        "Audio/WEB03-081-Cantidad-manzana-0.mp3",
+        "Audio/WEB03-081-Cantidad-manzana-0.ogg",
+        "Audio/WEB03-081-Cantidad-manzana-0.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-manzana-1",
+      "base": "WEB03-082-Cantidad-manzana-1",
+      "text": "Una manzana.",
+      "group": "04-Objetos",
+      "priority": "P0",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-082-Cantidad-manzana-1.txt",
+      "files": [
+        "Audio/WEB03-082-Cantidad-manzana-1.wav",
+        "Audio/WEB03-082-Cantidad-manzana-1.mp3",
+        "Audio/WEB03-082-Cantidad-manzana-1.ogg",
+        "Audio/WEB03-082-Cantidad-manzana-1.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-manzana-2",
+      "base": "WEB03-083-Cantidad-manzana-2",
+      "text": "Dos manzanas.",
+      "group": "04-Objetos",
+      "priority": "P0",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-083-Cantidad-manzana-2.txt",
+      "files": [
+        "Audio/WEB03-083-Cantidad-manzana-2.wav",
+        "Audio/WEB03-083-Cantidad-manzana-2.mp3",
+        "Audio/WEB03-083-Cantidad-manzana-2.ogg",
+        "Audio/WEB03-083-Cantidad-manzana-2.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-manzana-3",
+      "base": "WEB03-084-Cantidad-manzana-3",
+      "text": "Tres manzanas.",
+      "group": "04-Objetos",
+      "priority": "P0",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-084-Cantidad-manzana-3.txt",
+      "files": [
+        "Audio/WEB03-084-Cantidad-manzana-3.wav",
+        "Audio/WEB03-084-Cantidad-manzana-3.mp3",
+        "Audio/WEB03-084-Cantidad-manzana-3.ogg",
+        "Audio/WEB03-084-Cantidad-manzana-3.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-manzana-4",
+      "base": "WEB03-085-Cantidad-manzana-4",
+      "text": "Cuatro manzanas.",
+      "group": "04-Objetos",
+      "priority": "P0",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-085-Cantidad-manzana-4.txt",
+      "files": [
+        "Audio/WEB03-085-Cantidad-manzana-4.wav",
+        "Audio/WEB03-085-Cantidad-manzana-4.mp3",
+        "Audio/WEB03-085-Cantidad-manzana-4.ogg",
+        "Audio/WEB03-085-Cantidad-manzana-4.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-manzana-5",
+      "base": "WEB03-086-Cantidad-manzana-5",
+      "text": "Cinco manzanas.",
+      "group": "04-Objetos",
+      "priority": "P0",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-086-Cantidad-manzana-5.txt",
+      "files": [
+        "Audio/WEB03-086-Cantidad-manzana-5.wav",
+        "Audio/WEB03-086-Cantidad-manzana-5.mp3",
+        "Audio/WEB03-086-Cantidad-manzana-5.ogg",
+        "Audio/WEB03-086-Cantidad-manzana-5.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-manzana-6",
+      "base": "WEB03-087-Cantidad-manzana-6",
+      "text": "Seis manzanas.",
+      "group": "04-Objetos",
+      "priority": "P0",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-087-Cantidad-manzana-6.txt",
+      "files": [
+        "Audio/WEB03-087-Cantidad-manzana-6.wav",
+        "Audio/WEB03-087-Cantidad-manzana-6.mp3",
+        "Audio/WEB03-087-Cantidad-manzana-6.ogg",
+        "Audio/WEB03-087-Cantidad-manzana-6.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-manzana-7",
+      "base": "WEB03-088-Cantidad-manzana-7",
+      "text": "Siete manzanas.",
+      "group": "04-Objetos",
+      "priority": "P0",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-088-Cantidad-manzana-7.txt",
+      "files": [
+        "Audio/WEB03-088-Cantidad-manzana-7.wav",
+        "Audio/WEB03-088-Cantidad-manzana-7.mp3",
+        "Audio/WEB03-088-Cantidad-manzana-7.ogg",
+        "Audio/WEB03-088-Cantidad-manzana-7.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-manzana-8",
+      "base": "WEB03-089-Cantidad-manzana-8",
+      "text": "Ocho manzanas.",
+      "group": "04-Objetos",
+      "priority": "P0",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-089-Cantidad-manzana-8.txt",
+      "files": [
+        "Audio/WEB03-089-Cantidad-manzana-8.wav",
+        "Audio/WEB03-089-Cantidad-manzana-8.mp3",
+        "Audio/WEB03-089-Cantidad-manzana-8.ogg",
+        "Audio/WEB03-089-Cantidad-manzana-8.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-manzana-9",
+      "base": "WEB03-090-Cantidad-manzana-9",
+      "text": "Nueve manzanas.",
+      "group": "04-Objetos",
+      "priority": "P0",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-090-Cantidad-manzana-9.txt",
+      "files": [
+        "Audio/WEB03-090-Cantidad-manzana-9.wav",
+        "Audio/WEB03-090-Cantidad-manzana-9.mp3",
+        "Audio/WEB03-090-Cantidad-manzana-9.ogg",
+        "Audio/WEB03-090-Cantidad-manzana-9.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-manzana-10",
+      "base": "WEB03-091-Cantidad-manzana-10",
+      "text": "Diez manzanas.",
+      "group": "04-Objetos",
+      "priority": "P0",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-091-Cantidad-manzana-10.txt",
+      "files": [
+        "Audio/WEB03-091-Cantidad-manzana-10.wav",
+        "Audio/WEB03-091-Cantidad-manzana-10.mp3",
+        "Audio/WEB03-091-Cantidad-manzana-10.ogg",
+        "Audio/WEB03-091-Cantidad-manzana-10.m4a"
+      ]
+    },
+    {
+      "id": "Quedan-manzana",
+      "base": "WEB03-092-Quedan-manzana",
+      "text": "¿Cuántas manzanas quedan?",
+      "group": "08-Recuento",
+      "priority": "P1",
+      "kind": "frase",
+      "txt": "08-Recuento/WEB03-092-Quedan-manzana.txt",
+      "files": [
+        "Audio/WEB03-092-Quedan-manzana.wav",
+        "Audio/WEB03-092-Quedan-manzana.mp3",
+        "Audio/WEB03-092-Quedan-manzana.ogg",
+        "Audio/WEB03-092-Quedan-manzana.m4a"
+      ]
+    },
+    {
+      "id": "Total-manzana",
+      "base": "WEB03-093-Total-manzana",
+      "text": "¿Cuántas manzanas tenemos ahora?",
+      "group": "08-Recuento",
+      "priority": "P1",
+      "kind": "frase",
+      "txt": "08-Recuento/WEB03-093-Total-manzana.txt",
+      "files": [
+        "Audio/WEB03-093-Total-manzana.wav",
+        "Audio/WEB03-093-Total-manzana.mp3",
+        "Audio/WEB03-093-Total-manzana.ogg",
+        "Audio/WEB03-093-Total-manzana.m4a"
+      ]
+    },
+    {
+      "id": "Otro-manzana",
+      "base": "WEB03-094-Otro-manzana",
+      "text": "Lleva otra manzana a la cesta.",
+      "group": "06-Restas",
+      "priority": "P2",
+      "kind": "frase",
+      "txt": "06-Restas/WEB03-094-Otro-manzana.txt",
+      "files": [
+        "Audio/WEB03-094-Otro-manzana.wav",
+        "Audio/WEB03-094-Otro-manzana.mp3",
+        "Audio/WEB03-094-Otro-manzana.ogg",
+        "Audio/WEB03-094-Otro-manzana.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-tomate-0",
+      "base": "WEB03-095-Cantidad-tomate-0",
+      "text": "Cero tomates.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-095-Cantidad-tomate-0.txt",
+      "files": [
+        "Audio/WEB03-095-Cantidad-tomate-0.wav",
+        "Audio/WEB03-095-Cantidad-tomate-0.mp3",
+        "Audio/WEB03-095-Cantidad-tomate-0.ogg",
+        "Audio/WEB03-095-Cantidad-tomate-0.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-tomate-1",
+      "base": "WEB03-096-Cantidad-tomate-1",
+      "text": "Un tomate.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-096-Cantidad-tomate-1.txt",
+      "files": [
+        "Audio/WEB03-096-Cantidad-tomate-1.wav",
+        "Audio/WEB03-096-Cantidad-tomate-1.mp3",
+        "Audio/WEB03-096-Cantidad-tomate-1.ogg",
+        "Audio/WEB03-096-Cantidad-tomate-1.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-tomate-2",
+      "base": "WEB03-097-Cantidad-tomate-2",
+      "text": "Dos tomates.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-097-Cantidad-tomate-2.txt",
+      "files": [
+        "Audio/WEB03-097-Cantidad-tomate-2.wav",
+        "Audio/WEB03-097-Cantidad-tomate-2.mp3",
+        "Audio/WEB03-097-Cantidad-tomate-2.ogg",
+        "Audio/WEB03-097-Cantidad-tomate-2.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-tomate-3",
+      "base": "WEB03-098-Cantidad-tomate-3",
+      "text": "Tres tomates.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-098-Cantidad-tomate-3.txt",
+      "files": [
+        "Audio/WEB03-098-Cantidad-tomate-3.wav",
+        "Audio/WEB03-098-Cantidad-tomate-3.mp3",
+        "Audio/WEB03-098-Cantidad-tomate-3.ogg",
+        "Audio/WEB03-098-Cantidad-tomate-3.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-tomate-4",
+      "base": "WEB03-099-Cantidad-tomate-4",
+      "text": "Cuatro tomates.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-099-Cantidad-tomate-4.txt",
+      "files": [
+        "Audio/WEB03-099-Cantidad-tomate-4.wav",
+        "Audio/WEB03-099-Cantidad-tomate-4.mp3",
+        "Audio/WEB03-099-Cantidad-tomate-4.ogg",
+        "Audio/WEB03-099-Cantidad-tomate-4.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-tomate-5",
+      "base": "WEB03-100-Cantidad-tomate-5",
+      "text": "Cinco tomates.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-100-Cantidad-tomate-5.txt",
+      "files": [
+        "Audio/WEB03-100-Cantidad-tomate-5.wav",
+        "Audio/WEB03-100-Cantidad-tomate-5.mp3",
+        "Audio/WEB03-100-Cantidad-tomate-5.ogg",
+        "Audio/WEB03-100-Cantidad-tomate-5.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-tomate-6",
+      "base": "WEB03-101-Cantidad-tomate-6",
+      "text": "Seis tomates.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-101-Cantidad-tomate-6.txt",
+      "files": [
+        "Audio/WEB03-101-Cantidad-tomate-6.wav",
+        "Audio/WEB03-101-Cantidad-tomate-6.mp3",
+        "Audio/WEB03-101-Cantidad-tomate-6.ogg",
+        "Audio/WEB03-101-Cantidad-tomate-6.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-tomate-7",
+      "base": "WEB03-102-Cantidad-tomate-7",
+      "text": "Siete tomates.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-102-Cantidad-tomate-7.txt",
+      "files": [
+        "Audio/WEB03-102-Cantidad-tomate-7.wav",
+        "Audio/WEB03-102-Cantidad-tomate-7.mp3",
+        "Audio/WEB03-102-Cantidad-tomate-7.ogg",
+        "Audio/WEB03-102-Cantidad-tomate-7.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-tomate-8",
+      "base": "WEB03-103-Cantidad-tomate-8",
+      "text": "Ocho tomates.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-103-Cantidad-tomate-8.txt",
+      "files": [
+        "Audio/WEB03-103-Cantidad-tomate-8.wav",
+        "Audio/WEB03-103-Cantidad-tomate-8.mp3",
+        "Audio/WEB03-103-Cantidad-tomate-8.ogg",
+        "Audio/WEB03-103-Cantidad-tomate-8.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-tomate-9",
+      "base": "WEB03-104-Cantidad-tomate-9",
+      "text": "Nueve tomates.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-104-Cantidad-tomate-9.txt",
+      "files": [
+        "Audio/WEB03-104-Cantidad-tomate-9.wav",
+        "Audio/WEB03-104-Cantidad-tomate-9.mp3",
+        "Audio/WEB03-104-Cantidad-tomate-9.ogg",
+        "Audio/WEB03-104-Cantidad-tomate-9.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-tomate-10",
+      "base": "WEB03-105-Cantidad-tomate-10",
+      "text": "Diez tomates.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-105-Cantidad-tomate-10.txt",
+      "files": [
+        "Audio/WEB03-105-Cantidad-tomate-10.wav",
+        "Audio/WEB03-105-Cantidad-tomate-10.mp3",
+        "Audio/WEB03-105-Cantidad-tomate-10.ogg",
+        "Audio/WEB03-105-Cantidad-tomate-10.m4a"
+      ]
+    },
+    {
+      "id": "Quedan-tomate",
+      "base": "WEB03-106-Quedan-tomate",
+      "text": "¿Cuántos tomates quedan?",
+      "group": "08-Recuento",
+      "priority": "P1",
+      "kind": "frase",
+      "txt": "08-Recuento/WEB03-106-Quedan-tomate.txt",
+      "files": [
+        "Audio/WEB03-106-Quedan-tomate.wav",
+        "Audio/WEB03-106-Quedan-tomate.mp3",
+        "Audio/WEB03-106-Quedan-tomate.ogg",
+        "Audio/WEB03-106-Quedan-tomate.m4a"
+      ]
+    },
+    {
+      "id": "Total-tomate",
+      "base": "WEB03-107-Total-tomate",
+      "text": "¿Cuántos tomates tenemos ahora?",
+      "group": "08-Recuento",
+      "priority": "P1",
+      "kind": "frase",
+      "txt": "08-Recuento/WEB03-107-Total-tomate.txt",
+      "files": [
+        "Audio/WEB03-107-Total-tomate.wav",
+        "Audio/WEB03-107-Total-tomate.mp3",
+        "Audio/WEB03-107-Total-tomate.ogg",
+        "Audio/WEB03-107-Total-tomate.m4a"
+      ]
+    },
+    {
+      "id": "Otro-tomate",
+      "base": "WEB03-108-Otro-tomate",
+      "text": "Lleva otro tomate a la bandeja.",
+      "group": "06-Restas",
+      "priority": "P2",
+      "kind": "frase",
+      "txt": "06-Restas/WEB03-108-Otro-tomate.txt",
+      "files": [
+        "Audio/WEB03-108-Otro-tomate.wav",
+        "Audio/WEB03-108-Otro-tomate.mp3",
+        "Audio/WEB03-108-Otro-tomate.ogg",
+        "Audio/WEB03-108-Otro-tomate.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-pera-0",
+      "base": "WEB03-109-Cantidad-pera-0",
+      "text": "Cero peras.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-109-Cantidad-pera-0.txt",
+      "files": [
+        "Audio/WEB03-109-Cantidad-pera-0.wav",
+        "Audio/WEB03-109-Cantidad-pera-0.mp3",
+        "Audio/WEB03-109-Cantidad-pera-0.ogg",
+        "Audio/WEB03-109-Cantidad-pera-0.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-pera-1",
+      "base": "WEB03-110-Cantidad-pera-1",
+      "text": "Una pera.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-110-Cantidad-pera-1.txt",
+      "files": [
+        "Audio/WEB03-110-Cantidad-pera-1.wav",
+        "Audio/WEB03-110-Cantidad-pera-1.mp3",
+        "Audio/WEB03-110-Cantidad-pera-1.ogg",
+        "Audio/WEB03-110-Cantidad-pera-1.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-pera-2",
+      "base": "WEB03-111-Cantidad-pera-2",
+      "text": "Dos peras.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-111-Cantidad-pera-2.txt",
+      "files": [
+        "Audio/WEB03-111-Cantidad-pera-2.wav",
+        "Audio/WEB03-111-Cantidad-pera-2.mp3",
+        "Audio/WEB03-111-Cantidad-pera-2.ogg",
+        "Audio/WEB03-111-Cantidad-pera-2.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-pera-3",
+      "base": "WEB03-112-Cantidad-pera-3",
+      "text": "Tres peras.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-112-Cantidad-pera-3.txt",
+      "files": [
+        "Audio/WEB03-112-Cantidad-pera-3.wav",
+        "Audio/WEB03-112-Cantidad-pera-3.mp3",
+        "Audio/WEB03-112-Cantidad-pera-3.ogg",
+        "Audio/WEB03-112-Cantidad-pera-3.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-pera-4",
+      "base": "WEB03-113-Cantidad-pera-4",
+      "text": "Cuatro peras.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-113-Cantidad-pera-4.txt",
+      "files": [
+        "Audio/WEB03-113-Cantidad-pera-4.wav",
+        "Audio/WEB03-113-Cantidad-pera-4.mp3",
+        "Audio/WEB03-113-Cantidad-pera-4.ogg",
+        "Audio/WEB03-113-Cantidad-pera-4.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-pera-5",
+      "base": "WEB03-114-Cantidad-pera-5",
+      "text": "Cinco peras.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-114-Cantidad-pera-5.txt",
+      "files": [
+        "Audio/WEB03-114-Cantidad-pera-5.wav",
+        "Audio/WEB03-114-Cantidad-pera-5.mp3",
+        "Audio/WEB03-114-Cantidad-pera-5.ogg",
+        "Audio/WEB03-114-Cantidad-pera-5.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-pera-6",
+      "base": "WEB03-115-Cantidad-pera-6",
+      "text": "Seis peras.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-115-Cantidad-pera-6.txt",
+      "files": [
+        "Audio/WEB03-115-Cantidad-pera-6.wav",
+        "Audio/WEB03-115-Cantidad-pera-6.mp3",
+        "Audio/WEB03-115-Cantidad-pera-6.ogg",
+        "Audio/WEB03-115-Cantidad-pera-6.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-pera-7",
+      "base": "WEB03-116-Cantidad-pera-7",
+      "text": "Siete peras.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-116-Cantidad-pera-7.txt",
+      "files": [
+        "Audio/WEB03-116-Cantidad-pera-7.wav",
+        "Audio/WEB03-116-Cantidad-pera-7.mp3",
+        "Audio/WEB03-116-Cantidad-pera-7.ogg",
+        "Audio/WEB03-116-Cantidad-pera-7.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-pera-8",
+      "base": "WEB03-117-Cantidad-pera-8",
+      "text": "Ocho peras.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-117-Cantidad-pera-8.txt",
+      "files": [
+        "Audio/WEB03-117-Cantidad-pera-8.wav",
+        "Audio/WEB03-117-Cantidad-pera-8.mp3",
+        "Audio/WEB03-117-Cantidad-pera-8.ogg",
+        "Audio/WEB03-117-Cantidad-pera-8.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-pera-9",
+      "base": "WEB03-118-Cantidad-pera-9",
+      "text": "Nueve peras.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-118-Cantidad-pera-9.txt",
+      "files": [
+        "Audio/WEB03-118-Cantidad-pera-9.wav",
+        "Audio/WEB03-118-Cantidad-pera-9.mp3",
+        "Audio/WEB03-118-Cantidad-pera-9.ogg",
+        "Audio/WEB03-118-Cantidad-pera-9.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-pera-10",
+      "base": "WEB03-119-Cantidad-pera-10",
+      "text": "Diez peras.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-119-Cantidad-pera-10.txt",
+      "files": [
+        "Audio/WEB03-119-Cantidad-pera-10.wav",
+        "Audio/WEB03-119-Cantidad-pera-10.mp3",
+        "Audio/WEB03-119-Cantidad-pera-10.ogg",
+        "Audio/WEB03-119-Cantidad-pera-10.m4a"
+      ]
+    },
+    {
+      "id": "Quedan-pera",
+      "base": "WEB03-120-Quedan-pera",
+      "text": "¿Cuántas peras quedan?",
+      "group": "08-Recuento",
+      "priority": "P1",
+      "kind": "frase",
+      "txt": "08-Recuento/WEB03-120-Quedan-pera.txt",
+      "files": [
+        "Audio/WEB03-120-Quedan-pera.wav",
+        "Audio/WEB03-120-Quedan-pera.mp3",
+        "Audio/WEB03-120-Quedan-pera.ogg",
+        "Audio/WEB03-120-Quedan-pera.m4a"
+      ]
+    },
+    {
+      "id": "Total-pera",
+      "base": "WEB03-121-Total-pera",
+      "text": "¿Cuántas peras tenemos ahora?",
+      "group": "08-Recuento",
+      "priority": "P1",
+      "kind": "frase",
+      "txt": "08-Recuento/WEB03-121-Total-pera.txt",
+      "files": [
+        "Audio/WEB03-121-Total-pera.wav",
+        "Audio/WEB03-121-Total-pera.mp3",
+        "Audio/WEB03-121-Total-pera.ogg",
+        "Audio/WEB03-121-Total-pera.m4a"
+      ]
+    },
+    {
+      "id": "Otro-pera",
+      "base": "WEB03-122-Otro-pera",
+      "text": "Lleva otra pera a la cesta.",
+      "group": "06-Restas",
+      "priority": "P2",
+      "kind": "frase",
+      "txt": "06-Restas/WEB03-122-Otro-pera.txt",
+      "files": [
+        "Audio/WEB03-122-Otro-pera.wav",
+        "Audio/WEB03-122-Otro-pera.mp3",
+        "Audio/WEB03-122-Otro-pera.ogg",
+        "Audio/WEB03-122-Otro-pera.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-estrella-0",
+      "base": "WEB03-123-Cantidad-estrella-0",
+      "text": "Cero estrellas.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-123-Cantidad-estrella-0.txt",
+      "files": [
+        "Audio/WEB03-123-Cantidad-estrella-0.wav",
+        "Audio/WEB03-123-Cantidad-estrella-0.mp3",
+        "Audio/WEB03-123-Cantidad-estrella-0.ogg",
+        "Audio/WEB03-123-Cantidad-estrella-0.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-estrella-1",
+      "base": "WEB03-124-Cantidad-estrella-1",
+      "text": "Una estrella.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-124-Cantidad-estrella-1.txt",
+      "files": [
+        "Audio/WEB03-124-Cantidad-estrella-1.wav",
+        "Audio/WEB03-124-Cantidad-estrella-1.mp3",
+        "Audio/WEB03-124-Cantidad-estrella-1.ogg",
+        "Audio/WEB03-124-Cantidad-estrella-1.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-estrella-2",
+      "base": "WEB03-125-Cantidad-estrella-2",
+      "text": "Dos estrellas.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-125-Cantidad-estrella-2.txt",
+      "files": [
+        "Audio/WEB03-125-Cantidad-estrella-2.wav",
+        "Audio/WEB03-125-Cantidad-estrella-2.mp3",
+        "Audio/WEB03-125-Cantidad-estrella-2.ogg",
+        "Audio/WEB03-125-Cantidad-estrella-2.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-estrella-3",
+      "base": "WEB03-126-Cantidad-estrella-3",
+      "text": "Tres estrellas.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-126-Cantidad-estrella-3.txt",
+      "files": [
+        "Audio/WEB03-126-Cantidad-estrella-3.wav",
+        "Audio/WEB03-126-Cantidad-estrella-3.mp3",
+        "Audio/WEB03-126-Cantidad-estrella-3.ogg",
+        "Audio/WEB03-126-Cantidad-estrella-3.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-estrella-4",
+      "base": "WEB03-127-Cantidad-estrella-4",
+      "text": "Cuatro estrellas.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-127-Cantidad-estrella-4.txt",
+      "files": [
+        "Audio/WEB03-127-Cantidad-estrella-4.wav",
+        "Audio/WEB03-127-Cantidad-estrella-4.mp3",
+        "Audio/WEB03-127-Cantidad-estrella-4.ogg",
+        "Audio/WEB03-127-Cantidad-estrella-4.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-estrella-5",
+      "base": "WEB03-128-Cantidad-estrella-5",
+      "text": "Cinco estrellas.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-128-Cantidad-estrella-5.txt",
+      "files": [
+        "Audio/WEB03-128-Cantidad-estrella-5.wav",
+        "Audio/WEB03-128-Cantidad-estrella-5.mp3",
+        "Audio/WEB03-128-Cantidad-estrella-5.ogg",
+        "Audio/WEB03-128-Cantidad-estrella-5.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-estrella-6",
+      "base": "WEB03-129-Cantidad-estrella-6",
+      "text": "Seis estrellas.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-129-Cantidad-estrella-6.txt",
+      "files": [
+        "Audio/WEB03-129-Cantidad-estrella-6.wav",
+        "Audio/WEB03-129-Cantidad-estrella-6.mp3",
+        "Audio/WEB03-129-Cantidad-estrella-6.ogg",
+        "Audio/WEB03-129-Cantidad-estrella-6.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-estrella-7",
+      "base": "WEB03-130-Cantidad-estrella-7",
+      "text": "Siete estrellas.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-130-Cantidad-estrella-7.txt",
+      "files": [
+        "Audio/WEB03-130-Cantidad-estrella-7.wav",
+        "Audio/WEB03-130-Cantidad-estrella-7.mp3",
+        "Audio/WEB03-130-Cantidad-estrella-7.ogg",
+        "Audio/WEB03-130-Cantidad-estrella-7.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-estrella-8",
+      "base": "WEB03-131-Cantidad-estrella-8",
+      "text": "Ocho estrellas.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-131-Cantidad-estrella-8.txt",
+      "files": [
+        "Audio/WEB03-131-Cantidad-estrella-8.wav",
+        "Audio/WEB03-131-Cantidad-estrella-8.mp3",
+        "Audio/WEB03-131-Cantidad-estrella-8.ogg",
+        "Audio/WEB03-131-Cantidad-estrella-8.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-estrella-9",
+      "base": "WEB03-132-Cantidad-estrella-9",
+      "text": "Nueve estrellas.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-132-Cantidad-estrella-9.txt",
+      "files": [
+        "Audio/WEB03-132-Cantidad-estrella-9.wav",
+        "Audio/WEB03-132-Cantidad-estrella-9.mp3",
+        "Audio/WEB03-132-Cantidad-estrella-9.ogg",
+        "Audio/WEB03-132-Cantidad-estrella-9.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-estrella-10",
+      "base": "WEB03-133-Cantidad-estrella-10",
+      "text": "Diez estrellas.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-133-Cantidad-estrella-10.txt",
+      "files": [
+        "Audio/WEB03-133-Cantidad-estrella-10.wav",
+        "Audio/WEB03-133-Cantidad-estrella-10.mp3",
+        "Audio/WEB03-133-Cantidad-estrella-10.ogg",
+        "Audio/WEB03-133-Cantidad-estrella-10.m4a"
+      ]
+    },
+    {
+      "id": "Quedan-estrella",
+      "base": "WEB03-134-Quedan-estrella",
+      "text": "¿Cuántas estrellas quedan?",
+      "group": "08-Recuento",
+      "priority": "P1",
+      "kind": "frase",
+      "txt": "08-Recuento/WEB03-134-Quedan-estrella.txt",
+      "files": [
+        "Audio/WEB03-134-Quedan-estrella.wav",
+        "Audio/WEB03-134-Quedan-estrella.mp3",
+        "Audio/WEB03-134-Quedan-estrella.ogg",
+        "Audio/WEB03-134-Quedan-estrella.m4a"
+      ]
+    },
+    {
+      "id": "Total-estrella",
+      "base": "WEB03-135-Total-estrella",
+      "text": "¿Cuántas estrellas tenemos ahora?",
+      "group": "08-Recuento",
+      "priority": "P1",
+      "kind": "frase",
+      "txt": "08-Recuento/WEB03-135-Total-estrella.txt",
+      "files": [
+        "Audio/WEB03-135-Total-estrella.wav",
+        "Audio/WEB03-135-Total-estrella.mp3",
+        "Audio/WEB03-135-Total-estrella.ogg",
+        "Audio/WEB03-135-Total-estrella.m4a"
+      ]
+    },
+    {
+      "id": "Otro-estrella",
+      "base": "WEB03-136-Otro-estrella",
+      "text": "Lleva otra estrella a la caja.",
+      "group": "06-Restas",
+      "priority": "P2",
+      "kind": "frase",
+      "txt": "06-Restas/WEB03-136-Otro-estrella.txt",
+      "files": [
+        "Audio/WEB03-136-Otro-estrella.wav",
+        "Audio/WEB03-136-Otro-estrella.mp3",
+        "Audio/WEB03-136-Otro-estrella.ogg",
+        "Audio/WEB03-136-Otro-estrella.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-triangulo-0",
+      "base": "WEB03-137-Cantidad-triangulo-0",
+      "text": "Cero triángulos.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-137-Cantidad-triangulo-0.txt",
+      "files": [
+        "Audio/WEB03-137-Cantidad-triangulo-0.wav",
+        "Audio/WEB03-137-Cantidad-triangulo-0.mp3",
+        "Audio/WEB03-137-Cantidad-triangulo-0.ogg",
+        "Audio/WEB03-137-Cantidad-triangulo-0.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-triangulo-1",
+      "base": "WEB03-138-Cantidad-triangulo-1",
+      "text": "Un triángulo.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-138-Cantidad-triangulo-1.txt",
+      "files": [
+        "Audio/WEB03-138-Cantidad-triangulo-1.wav",
+        "Audio/WEB03-138-Cantidad-triangulo-1.mp3",
+        "Audio/WEB03-138-Cantidad-triangulo-1.ogg",
+        "Audio/WEB03-138-Cantidad-triangulo-1.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-triangulo-2",
+      "base": "WEB03-139-Cantidad-triangulo-2",
+      "text": "Dos triángulos.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-139-Cantidad-triangulo-2.txt",
+      "files": [
+        "Audio/WEB03-139-Cantidad-triangulo-2.wav",
+        "Audio/WEB03-139-Cantidad-triangulo-2.mp3",
+        "Audio/WEB03-139-Cantidad-triangulo-2.ogg",
+        "Audio/WEB03-139-Cantidad-triangulo-2.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-triangulo-3",
+      "base": "WEB03-140-Cantidad-triangulo-3",
+      "text": "Tres triángulos.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-140-Cantidad-triangulo-3.txt",
+      "files": [
+        "Audio/WEB03-140-Cantidad-triangulo-3.wav",
+        "Audio/WEB03-140-Cantidad-triangulo-3.mp3",
+        "Audio/WEB03-140-Cantidad-triangulo-3.ogg",
+        "Audio/WEB03-140-Cantidad-triangulo-3.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-triangulo-4",
+      "base": "WEB03-141-Cantidad-triangulo-4",
+      "text": "Cuatro triángulos.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-141-Cantidad-triangulo-4.txt",
+      "files": [
+        "Audio/WEB03-141-Cantidad-triangulo-4.wav",
+        "Audio/WEB03-141-Cantidad-triangulo-4.mp3",
+        "Audio/WEB03-141-Cantidad-triangulo-4.ogg",
+        "Audio/WEB03-141-Cantidad-triangulo-4.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-triangulo-5",
+      "base": "WEB03-142-Cantidad-triangulo-5",
+      "text": "Cinco triángulos.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-142-Cantidad-triangulo-5.txt",
+      "files": [
+        "Audio/WEB03-142-Cantidad-triangulo-5.wav",
+        "Audio/WEB03-142-Cantidad-triangulo-5.mp3",
+        "Audio/WEB03-142-Cantidad-triangulo-5.ogg",
+        "Audio/WEB03-142-Cantidad-triangulo-5.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-triangulo-6",
+      "base": "WEB03-143-Cantidad-triangulo-6",
+      "text": "Seis triángulos.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-143-Cantidad-triangulo-6.txt",
+      "files": [
+        "Audio/WEB03-143-Cantidad-triangulo-6.wav",
+        "Audio/WEB03-143-Cantidad-triangulo-6.mp3",
+        "Audio/WEB03-143-Cantidad-triangulo-6.ogg",
+        "Audio/WEB03-143-Cantidad-triangulo-6.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-triangulo-7",
+      "base": "WEB03-144-Cantidad-triangulo-7",
+      "text": "Siete triángulos.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-144-Cantidad-triangulo-7.txt",
+      "files": [
+        "Audio/WEB03-144-Cantidad-triangulo-7.wav",
+        "Audio/WEB03-144-Cantidad-triangulo-7.mp3",
+        "Audio/WEB03-144-Cantidad-triangulo-7.ogg",
+        "Audio/WEB03-144-Cantidad-triangulo-7.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-triangulo-8",
+      "base": "WEB03-145-Cantidad-triangulo-8",
+      "text": "Ocho triángulos.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-145-Cantidad-triangulo-8.txt",
+      "files": [
+        "Audio/WEB03-145-Cantidad-triangulo-8.wav",
+        "Audio/WEB03-145-Cantidad-triangulo-8.mp3",
+        "Audio/WEB03-145-Cantidad-triangulo-8.ogg",
+        "Audio/WEB03-145-Cantidad-triangulo-8.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-triangulo-9",
+      "base": "WEB03-146-Cantidad-triangulo-9",
+      "text": "Nueve triángulos.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-146-Cantidad-triangulo-9.txt",
+      "files": [
+        "Audio/WEB03-146-Cantidad-triangulo-9.wav",
+        "Audio/WEB03-146-Cantidad-triangulo-9.mp3",
+        "Audio/WEB03-146-Cantidad-triangulo-9.ogg",
+        "Audio/WEB03-146-Cantidad-triangulo-9.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-triangulo-10",
+      "base": "WEB03-147-Cantidad-triangulo-10",
+      "text": "Diez triángulos.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-147-Cantidad-triangulo-10.txt",
+      "files": [
+        "Audio/WEB03-147-Cantidad-triangulo-10.wav",
+        "Audio/WEB03-147-Cantidad-triangulo-10.mp3",
+        "Audio/WEB03-147-Cantidad-triangulo-10.ogg",
+        "Audio/WEB03-147-Cantidad-triangulo-10.m4a"
+      ]
+    },
+    {
+      "id": "Quedan-triangulo",
+      "base": "WEB03-148-Quedan-triangulo",
+      "text": "¿Cuántos triángulos quedan?",
+      "group": "08-Recuento",
+      "priority": "P1",
+      "kind": "frase",
+      "txt": "08-Recuento/WEB03-148-Quedan-triangulo.txt",
+      "files": [
+        "Audio/WEB03-148-Quedan-triangulo.wav",
+        "Audio/WEB03-148-Quedan-triangulo.mp3",
+        "Audio/WEB03-148-Quedan-triangulo.ogg",
+        "Audio/WEB03-148-Quedan-triangulo.m4a"
+      ]
+    },
+    {
+      "id": "Total-triangulo",
+      "base": "WEB03-149-Total-triangulo",
+      "text": "¿Cuántos triángulos tenemos ahora?",
+      "group": "08-Recuento",
+      "priority": "P1",
+      "kind": "frase",
+      "txt": "08-Recuento/WEB03-149-Total-triangulo.txt",
+      "files": [
+        "Audio/WEB03-149-Total-triangulo.wav",
+        "Audio/WEB03-149-Total-triangulo.mp3",
+        "Audio/WEB03-149-Total-triangulo.ogg",
+        "Audio/WEB03-149-Total-triangulo.m4a"
+      ]
+    },
+    {
+      "id": "Otro-triangulo",
+      "base": "WEB03-150-Otro-triangulo",
+      "text": "Lleva otro triángulo a la caja.",
+      "group": "06-Restas",
+      "priority": "P2",
+      "kind": "frase",
+      "txt": "06-Restas/WEB03-150-Otro-triangulo.txt",
+      "files": [
+        "Audio/WEB03-150-Otro-triangulo.wav",
+        "Audio/WEB03-150-Otro-triangulo.mp3",
+        "Audio/WEB03-150-Otro-triangulo.ogg",
+        "Audio/WEB03-150-Otro-triangulo.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-cuadrado-0",
+      "base": "WEB03-151-Cantidad-cuadrado-0",
+      "text": "Cero cuadrados.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-151-Cantidad-cuadrado-0.txt",
+      "files": [
+        "Audio/WEB03-151-Cantidad-cuadrado-0.wav",
+        "Audio/WEB03-151-Cantidad-cuadrado-0.mp3",
+        "Audio/WEB03-151-Cantidad-cuadrado-0.ogg",
+        "Audio/WEB03-151-Cantidad-cuadrado-0.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-cuadrado-1",
+      "base": "WEB03-152-Cantidad-cuadrado-1",
+      "text": "Un cuadrado.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-152-Cantidad-cuadrado-1.txt",
+      "files": [
+        "Audio/WEB03-152-Cantidad-cuadrado-1.wav",
+        "Audio/WEB03-152-Cantidad-cuadrado-1.mp3",
+        "Audio/WEB03-152-Cantidad-cuadrado-1.ogg",
+        "Audio/WEB03-152-Cantidad-cuadrado-1.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-cuadrado-2",
+      "base": "WEB03-153-Cantidad-cuadrado-2",
+      "text": "Dos cuadrados.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-153-Cantidad-cuadrado-2.txt",
+      "files": [
+        "Audio/WEB03-153-Cantidad-cuadrado-2.wav",
+        "Audio/WEB03-153-Cantidad-cuadrado-2.mp3",
+        "Audio/WEB03-153-Cantidad-cuadrado-2.ogg",
+        "Audio/WEB03-153-Cantidad-cuadrado-2.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-cuadrado-3",
+      "base": "WEB03-154-Cantidad-cuadrado-3",
+      "text": "Tres cuadrados.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-154-Cantidad-cuadrado-3.txt",
+      "files": [
+        "Audio/WEB03-154-Cantidad-cuadrado-3.wav",
+        "Audio/WEB03-154-Cantidad-cuadrado-3.mp3",
+        "Audio/WEB03-154-Cantidad-cuadrado-3.ogg",
+        "Audio/WEB03-154-Cantidad-cuadrado-3.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-cuadrado-4",
+      "base": "WEB03-155-Cantidad-cuadrado-4",
+      "text": "Cuatro cuadrados.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-155-Cantidad-cuadrado-4.txt",
+      "files": [
+        "Audio/WEB03-155-Cantidad-cuadrado-4.wav",
+        "Audio/WEB03-155-Cantidad-cuadrado-4.mp3",
+        "Audio/WEB03-155-Cantidad-cuadrado-4.ogg",
+        "Audio/WEB03-155-Cantidad-cuadrado-4.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-cuadrado-5",
+      "base": "WEB03-156-Cantidad-cuadrado-5",
+      "text": "Cinco cuadrados.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-156-Cantidad-cuadrado-5.txt",
+      "files": [
+        "Audio/WEB03-156-Cantidad-cuadrado-5.wav",
+        "Audio/WEB03-156-Cantidad-cuadrado-5.mp3",
+        "Audio/WEB03-156-Cantidad-cuadrado-5.ogg",
+        "Audio/WEB03-156-Cantidad-cuadrado-5.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-cuadrado-6",
+      "base": "WEB03-157-Cantidad-cuadrado-6",
+      "text": "Seis cuadrados.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-157-Cantidad-cuadrado-6.txt",
+      "files": [
+        "Audio/WEB03-157-Cantidad-cuadrado-6.wav",
+        "Audio/WEB03-157-Cantidad-cuadrado-6.mp3",
+        "Audio/WEB03-157-Cantidad-cuadrado-6.ogg",
+        "Audio/WEB03-157-Cantidad-cuadrado-6.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-cuadrado-7",
+      "base": "WEB03-158-Cantidad-cuadrado-7",
+      "text": "Siete cuadrados.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-158-Cantidad-cuadrado-7.txt",
+      "files": [
+        "Audio/WEB03-158-Cantidad-cuadrado-7.wav",
+        "Audio/WEB03-158-Cantidad-cuadrado-7.mp3",
+        "Audio/WEB03-158-Cantidad-cuadrado-7.ogg",
+        "Audio/WEB03-158-Cantidad-cuadrado-7.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-cuadrado-8",
+      "base": "WEB03-159-Cantidad-cuadrado-8",
+      "text": "Ocho cuadrados.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-159-Cantidad-cuadrado-8.txt",
+      "files": [
+        "Audio/WEB03-159-Cantidad-cuadrado-8.wav",
+        "Audio/WEB03-159-Cantidad-cuadrado-8.mp3",
+        "Audio/WEB03-159-Cantidad-cuadrado-8.ogg",
+        "Audio/WEB03-159-Cantidad-cuadrado-8.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-cuadrado-9",
+      "base": "WEB03-160-Cantidad-cuadrado-9",
+      "text": "Nueve cuadrados.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-160-Cantidad-cuadrado-9.txt",
+      "files": [
+        "Audio/WEB03-160-Cantidad-cuadrado-9.wav",
+        "Audio/WEB03-160-Cantidad-cuadrado-9.mp3",
+        "Audio/WEB03-160-Cantidad-cuadrado-9.ogg",
+        "Audio/WEB03-160-Cantidad-cuadrado-9.m4a"
+      ]
+    },
+    {
+      "id": "Cantidad-cuadrado-10",
+      "base": "WEB03-161-Cantidad-cuadrado-10",
+      "text": "Diez cuadrados.",
+      "group": "04-Objetos",
+      "priority": "P1",
+      "kind": "grupo-nominal",
+      "txt": "04-Objetos/WEB03-161-Cantidad-cuadrado-10.txt",
+      "files": [
+        "Audio/WEB03-161-Cantidad-cuadrado-10.wav",
+        "Audio/WEB03-161-Cantidad-cuadrado-10.mp3",
+        "Audio/WEB03-161-Cantidad-cuadrado-10.ogg",
+        "Audio/WEB03-161-Cantidad-cuadrado-10.m4a"
+      ]
+    },
+    {
+      "id": "Quedan-cuadrado",
+      "base": "WEB03-162-Quedan-cuadrado",
+      "text": "¿Cuántos cuadrados quedan?",
+      "group": "08-Recuento",
+      "priority": "P1",
+      "kind": "frase",
+      "txt": "08-Recuento/WEB03-162-Quedan-cuadrado.txt",
+      "files": [
+        "Audio/WEB03-162-Quedan-cuadrado.wav",
+        "Audio/WEB03-162-Quedan-cuadrado.mp3",
+        "Audio/WEB03-162-Quedan-cuadrado.ogg",
+        "Audio/WEB03-162-Quedan-cuadrado.m4a"
+      ]
+    },
+    {
+      "id": "Total-cuadrado",
+      "base": "WEB03-163-Total-cuadrado",
+      "text": "¿Cuántos cuadrados tenemos ahora?",
+      "group": "08-Recuento",
+      "priority": "P1",
+      "kind": "frase",
+      "txt": "08-Recuento/WEB03-163-Total-cuadrado.txt",
+      "files": [
+        "Audio/WEB03-163-Total-cuadrado.wav",
+        "Audio/WEB03-163-Total-cuadrado.mp3",
+        "Audio/WEB03-163-Total-cuadrado.ogg",
+        "Audio/WEB03-163-Total-cuadrado.m4a"
+      ]
+    },
+    {
+      "id": "Otro-cuadrado",
+      "base": "WEB03-164-Otro-cuadrado",
+      "text": "Lleva otro cuadrado a la caja.",
+      "group": "06-Restas",
+      "priority": "P2",
+      "kind": "frase",
+      "txt": "06-Restas/WEB03-164-Otro-cuadrado.txt",
+      "files": [
+        "Audio/WEB03-164-Otro-cuadrado.wav",
+        "Audio/WEB03-164-Otro-cuadrado.mp3",
+        "Audio/WEB03-164-Otro-cuadrado.ogg",
+        "Audio/WEB03-164-Otro-cuadrado.m4a"
+      ]
+    }
+  ]
+}

@@ -22,6 +22,11 @@ jobs:
           script: |
             set -e
             cd /opt/containers/josicovila-es/repo
+            printf 'GESTURE_DEPLOY_BEFORE=%s\n' "$(git rev-parse HEAD)"
+            if [ -n "$(git status --porcelain --untracked-files=no)" ]; then
+              echo 'Hay cambios locales versionados en el VPS; no se sobrescriben.'
+              exit 1
+            fi
             git fetch origin
             git checkout ${{ github.ref_name }}
             git pull --ff-only origin ${{ github.ref_name }}
@@ -30,3 +35,4 @@ jobs:
             # mismo se invoque desde donde se invoque.
             DOCKER_BUILDKIT=0 docker compose -f docker-compose.prod.yml up -d --build
             docker compose -f docker-compose.prod.yml ps
+            printf 'GESTURE_DEPLOY_AFTER=%s\n' "$(git rev-parse HEAD)"

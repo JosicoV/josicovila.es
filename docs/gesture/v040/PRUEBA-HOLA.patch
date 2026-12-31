@@ -1,0 +1,12 @@
+diff --git a/web/tests/web04/util.ts b/web/tests/web04/util.ts
+index 96d16fc..c82d6a8 100644
+--- a/web/tests/web04/util.ts
++++ b/web/tests/web04/util.ts
+@@ -23,5 +23,7 @@ export async function trazar(p: Page, hasta = Infinity, soltar = true): Promise<
+   await p.mouse.move(...a(e.avance)); await p.mouse.down();
+   for (let s = e.avance; s <= Math.min(hasta, t.largo) + 0.04; s += 0.04) await p.mouse.move(...a(s));
+   if (soltar) await p.mouse.up();
++  // El estado de diagnóstico se publica al dibujar, no al recibir el evento.
++  await p.evaluate(() => new Promise<void>(resolve => requestAnimationFrame(() => resolve())));
+ }
+ export async function completar(p: Page): Promise<void> { const { letra } = await estado(p); for (let i = 0; i < modelo(letra).trazos.length; i++) await trazar(p); await expect.poll(async () => (await estado(p)).fase).toBe('completa'); }

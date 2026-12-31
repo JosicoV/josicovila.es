@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "confirmacionMs": 800,
+  "pistaMs": 2500,
+  "asistenciaPx": 24,
+  "toleranciaPx": 44,
+  "acumulacionUnaMano": {"habilitada": false, "estado": "reservada para desarrollo posterior"}
+}

@@ -8,7 +8,7 @@ header('Content-Type: text/html; charset=utf-8');
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>JV Studio Gesture — Tus manos son la interfaz · JosicoVila.es</title>
-  <meta name="description" content="Explora dos experiencias de interacción gestual con tu cámara: señala seis círculos o agarra y coloca fichas. Sin instalaciones ni registros. Con acceso libre.">
+  <meta name="description" content="Aprender jugando con cuatro experiencias: señala, agarra, descubre las matemáticas con tus manos y dibuja letras en el aire. Acceso libre, sin instalaciones ni registro.">
   <meta name="theme-color" content="#080b13">
   <meta name="referrer" content="no-referrer">
   <link rel="canonical" href="https://josicovila.es/gesture/">
@@ -16,11 +16,11 @@ header('Content-Type: text/html; charset=utf-8');
   <meta property="og:locale" content="es_ES">
   <meta property="og:site_name" content="JosicoVila.es">
   <meta property="og:title" content="JV Studio Gesture · Tus manos son la interfaz">
-  <meta property="og:description" content="Dos experiencias para descubrir la interacción gestual con tu cámara. Sin instalaciones. Sin registros. Con acceso libre.">
+  <meta property="og:description" content="Cuatro experiencias para aprender jugando: gestos, matemáticas y letras en el aire. Acceso libre, sin instalaciones ni registro.">
   <meta property="og:url" content="https://josicovila.es/gesture/">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="JV Studio Gesture · Tus manos son la interfaz">
-  <meta name="twitter:description" content="Señala, agarra y coloca con tus manos. Dos experiencias abiertas del Laboratorio de Apps de Josico Vila.">
+  <meta name="twitter:description" content="Señala, agarra, cuenta y pinta letras con tus manos. Cuatro experiencias abiertas del Laboratorio de Apps de Josico Vila.">
   <link rel="icon" href="./experiencias/icono.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./fuentes/fuentes.css">
   <link rel="stylesheet" href="/css/blog-styles.css">
@@ -44,12 +44,12 @@ header('Content-Type: text/html; charset=utf-8');
       <p class="jv-gesture-ceja">Interacción gestual · Experimento abierto</p>
       <h1 id="titulo">JV Studio Gesture</h1>
       <p class="jv-gesture-lema">Tus manos<br>son <em>la interfaz.</em></p>
-      <p class="jv-gesture-intro">Descubre una nueva forma de interactuar con la tecnología utilizando únicamente tu cámara.</p>
+      <p class="jv-gesture-intro">Aprender jugando. Descubre una nueva forma de interactuar con la tecnología y explorar los números y las letras utilizando tus manos.</p>
       <p class="jv-gesture-libre">Sin instalaciones. Sin registros. Con acceso libre.</p>
       <div class="jv-gesture-acciones"><a class="jv-gesture-boton" href="#experiencias">Elegir una experiencia <span aria-hidden="true">↗</span></a><a class="jv-gesture-enlace" href="#primeros-pasos">Cómo empezar ↓</a></div>
     </div>
     <figure class="jv-gesture-figura">
-      <div class="jv-gesture-figura-cabecera"><span>Una mano. Seis posibilidades.</span><span aria-hidden="true">✦</span></div>
+      <div class="jv-gesture-figura-cabecera"><span>Un gesto. Cuatro experiencias.</span><span aria-hidden="true">✦</span></div>
       <svg class="jv-gesture-mano" viewBox="0 0 480 440" role="img" aria-labelledby="mano-titulo mano-desc">
         <title id="mano-titulo">Una mano señala uno de seis círculos</title><desc id="mano-desc">El índice se acerca al círculo número tres. Un anillo representa el avance de la interacción.</desc>
         <g fill="none" stroke-width="2"><circle cx="72" cy="65" r="29" stroke="#ff7a59"/><circle cx="408" cy="65" r="29" stroke="#ffc93c"/><circle cx="190" cy="207" r="34" stroke="#4dd68c"/><circle cx="317" cy="207" r="29" stroke="#5aa9ff"/><circle cx="72" cy="358" r="29" stroke="#b08cff"/><circle cx="408" cy="358" r="29" stroke="#ff7fb4"/></g>
@@ -65,7 +65,7 @@ header('Content-Type: text/html; charset=utf-8');
   </section>
 
   <section id="experiencias" class="jv-gesture-seccion" aria-labelledby="experiencias-titulo">
-    <div class="jv-gesture-seccion-cabecera"><div><p class="jv-gesture-ceja">Dos formas de descubrir</p><h2 id="experiencias-titulo">Empieza con un gesto.</h2></div><p>Una sola mano. A tu ritmo.<br>Sin límite de tiempo.</p></div>
+    <div class="jv-gesture-seccion-cabecera"><div><p class="jv-gesture-ceja">Cuatro formas de aprender jugando</p><h2 id="experiencias-titulo">Empieza con un gesto.</h2></div><p>Una o dos manos, según la experiencia. A tu ritmo.<br>Sin límite de tiempo.</p></div>
     <div class="jv-gesture-experiencias">
       <article class="jv-gesture-tarjeta">
         <span class="jv-gesture-numero">Experiencia 01</span>
@@ -79,6 +79,18 @@ header('Content-Type: text/html; charset=utf-8');
         <h3>02 — Agarra y coloca</h3><p>Utiliza el índice y el pulgar para recoger las fichas y colocarlas en sus destinos.</p><p class="jv-gesture-detalle">Junta las yemas sobre la ficha, llévala al destino del mismo número y abre los dedos con su centro dentro. Si sueltas fuera, vuelve a recogerla.</p>
         <a class="jv-gesture-boton" id="experiencia-02" href="./experiencias/?modo=agarrar">Probar Agarra y coloca <span aria-hidden="true">↗</span></a>
       </article>
+      <article class="jv-gesture-tarjeta">
+        <span class="jv-gesture-numero">Experiencia 03</span>
+        <svg class="jv-gesture-esquema" viewBox="0 0 320 150" role="img" aria-label="Objetos que se agrupan para sumar y restar"><g fill="#d4b465"><circle cx="50" cy="64" r="18"/><circle cx="95" cy="64" r="18"/></g><path d="M139 64h32m-16-16v32" stroke="#5fb5b5" stroke-width="4"/><circle cx="211" cy="64" r="18" fill="#ed7666"/><path d="M252 54h32m-32 20h32" stroke="#ece8df" stroke-width="4"/></svg>
+        <h3>03 — Matemáticas con tus manos</h3><p>Descubre los números, las sumas y las restas aprendiendo con tus manos.</p><p class="jv-gesture-detalle">Mueve objetos con la pinza y muestra el resultado con tus dedos. Diez niveles y tres modalidades para explorar, aprender y jugar, sin prisas ni penalizaciones.</p>
+        <a class="jv-gesture-boton" id="experiencia-03" href="./experiencias/matematicas.html">Probar Matemáticas <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="jv-gesture-tarjeta">
+        <span class="jv-gesture-numero">Experiencia 04</span>
+        <svg class="jv-gesture-esquema" viewBox="0 0 320 150" role="img" aria-label="El índice sigue el recorrido guiado de la letra L"><path d="M108 24v102h104" fill="none" stroke="#ece8df" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/><path d="M108 24v68" stroke="#ed7666" stroke-width="12" stroke-linecap="round"/><circle cx="108" cy="92" r="10" fill="#d4b465"/></svg>
+        <h3>04 — Pinta las letras</h3><p>Aprende a dibujar letras en el aire siguiendo el camino con el índice.</p><p class="jv-gesture-detalle">Practica trazos y las letras H, O, L y A, o pinta HOLA. Una guía visual indica el recorrido y te ayuda a retomarlo donde lo dejaste.</p>
+        <a class="jv-gesture-boton" id="experiencia-04" href="./experiencias/letras.html">Probar Pinta las letras <span aria-hidden="true">↗</span></a>
+      </article>
     </div>
     <p class="jv-gesture-alternativa">¿Prefieres probar sin cámara? En cada experiencia puedes elegir ratón o toque. También hay controles de teclado.</p>
   </section>
@@ -88,20 +100,20 @@ header('Content-Type: text/html; charset=utf-8');
     <ol class="jv-gesture-pasos">
       <li><span aria-hidden="true">☀</span><h3>Busca buena luz</h3><p>Colócate frente a la cámara y deja espacio para que se vea la mano completa.</p></li>
       <li><span aria-hidden="true">◎</span><h3>Activa tu cámara</h3><p>Pulsa «Activar cámara» y acepta el permiso del navegador. No se usa el micrófono.</p></li>
-      <li><span aria-hidden="true">↔</span><h3>Elige tu mano</h3><p>Izquierda o derecha. Mira la imagen en espejo y mueve una sola mano para empezar.</p></li>
+      <li><span aria-hidden="true">↔</span><h3>Elige tu mano</h3><p>Izquierda o derecha para señalar y mover. En Matemáticas puedes responder con los dedos de ambas manos.</p></li>
       <li><span aria-hidden="true">✦</span><h3>Explora sin prisa</h3><p>Sigue los números y las señales. Pulsa «Detener cámara» en cualquier momento.</p></li>
     </ol>
-    <details class="jv-gesture-ayuda"><summary>¿No aparece la cámara o cuesta reconocer la mano?</summary><p>Comprueba el permiso de cámara del navegador y que otra aplicación no la esté usando. En «Opciones» puedes seleccionar otro dispositivo o ajustar el espejo. Acerca un poco la mano, mejora la luz y evita tapar las yemas. Si tu dispositivo va lento, prueba sin cámara con ratón, dedo o teclado.</p></details>
+    <details class="jv-gesture-ayuda"><summary>¿No aparece la cámara o cuesta reconocer la mano?</summary><p>Comprueba el permiso de cámara del navegador y que otra aplicación no la esté usando. En las opciones o ajustes puedes seleccionar otro dispositivo y consultar las ayudas disponibles. Acerca un poco la mano, mejora la luz y evita tapar las yemas. Si tu dispositivo va lento, prueba sin cámara con ratón, dedo o teclado.</p></details>
   </section>
 
   <section id="proyecto" class="jv-gesture-seccion jv-gesture-contexto" aria-labelledby="proyecto-titulo">
     <div><p class="jv-gesture-ceja">Del taller al navegador</p><h2 id="proyecto-titulo">Una investigación<br>que se puede tocar.</h2></div>
-    <div><p>JV Studio Gesture es una iniciativa experimental de Josico Vila para explorar la interacción gestual, la educación y la accesibilidad. Un pequeño laboratorio abierto donde probar cómo se relacionan nuestros movimientos con la tecnología.</p><p>Las dos experiencias disponibles se centran en señalar y en agarrar y colocar. En paralelo seguimos investigando el control de Windows mediante gestos en la aplicación de escritorio, actualmente en desarrollo. Esa función no forma parte de estas experiencias web.</p></div>
+    <div><p>JV Studio Gesture es una iniciativa experimental de Josico Vila para explorar la interacción gestual, la educación y la accesibilidad. Un pequeño laboratorio abierto donde probar cómo se relacionan nuestros movimientos con la tecnología.</p><p>Las cuatro experiencias invitan a señalar, agarrar y colocar, descubrir las matemáticas con nuestras manos y aprender a dibujar letras en el aire. Matemáticas ofrece diez niveles con objetos y respuestas con los dedos. Pinta las letras permite practicar trazos, H, O, L, A y la palabra HOLA, con guías visuales. En paralelo seguimos investigando el control de Windows mediante gestos en la aplicación de escritorio, actualmente en desarrollo. Esa función no forma parte de estas experiencias web.</p></div>
   </section>
 
   <section id="privacidad" class="jv-gesture-privacidad" aria-labelledby="privacidad-titulo">
     <div><p class="jv-gesture-ceja">Tu cámara, bajo tu control</p><h2 id="privacidad-titulo">El gesto se queda<br>en tu dispositivo.</h2></div>
-    <div><ul><li>La cámara solo se activa cuando pulsas «Activar cámara» y concedes el permiso.</li><li>Las imágenes y las coordenadas de las manos se procesan localmente; la experiencia no las envía a servidores.</li><li>Sin micrófono, grabaciones automáticas ni analítica en esta página o en las experiencias.</li><li>Puedes detener la cámara en cualquier momento. Al salir de la experiencia se detienen sus pistas.</li></ul><p>Los modelos y archivos de la experiencia se descargan desde esta web. Como en cualquier visita, el servidor recibe las peticiones de esos archivos. Otras secciones del sitio tienen su propia configuración de cookies estadísticas.</p><p>El informe TXT es opcional: solo se descarga si lo solicitas y contiene tiempos y contadores, no imágenes ni posiciones de tus manos.</p><a class="jv-gesture-enlace" href="/politica-de-privacidad.html">Política de privacidad del sitio ↗</a></div>
+    <div><ul><li>La cámara solo se activa cuando pulsas «Activar cámara» y concedes el permiso.</li><li>Las imágenes y las coordenadas de las manos se procesan localmente; la experiencia no las envía a servidores.</li><li>Sin micrófono, grabaciones automáticas ni analítica en esta página o en las experiencias.</li><li>Puedes detener la cámara en cualquier momento. Al salir de la experiencia se detienen sus pistas.</li></ul><p>Los modelos y archivos de la experiencia se descargan desde esta web. Como en cualquier visita, el servidor recibe las peticiones de esos archivos. Otras secciones del sitio tienen su propia configuración de cookies estadísticas.</p><p>El informe TXT es opcional: solo se descarga si lo solicitas y contiene tiempos, contadores y datos de la actividad, no imágenes ni posiciones de tus manos.</p><a class="jv-gesture-enlace" href="/politica-de-privacidad.html">Política de privacidad del sitio ↗</a></div>
   </section>
 </main>
 <footer class="jv-gesture-footer"><span class="jv-gesture-firma">Josico Vila</span><p>© <?= date('Y') ?> · Laboratorio de Apps</p><div><a href="/laboratorio-de-apps/">Volver al laboratorio</a><a href="./experiencias/recursos/licencias/LEEME.txt">Licencias de las experiencias</a><a href="./fuentes/licencias/ORIGEN.json">Fuentes y licencias</a></div></footer>

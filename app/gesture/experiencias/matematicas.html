@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es"><head>
+  <meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;self&#39; &#39;wasm-unsafe-eval&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39;; font-src &#39;self&#39;; img-src &#39;self&#39; data: blob:; media-src &#39;self&#39; blob: mediastream:; connect-src &#39;self&#39;; base-uri &#39;none&#39;; form-action &#39;none&#39;">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101622"><meta name="robots" content="noindex,nofollow"><title>Matemáticas con tus manos · JV Studio Gesture</title>  <script type="module" crossorigin src="./assets/matematicas-48PiCNtz.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/proyeccion-BqCf8E0D.js">
+  <link rel="modulepreload" crossorigin href="./assets/pinza-DJmUQbyF.js">
+  <link rel="stylesheet" crossorigin href="./assets/matematicas-5EFEjWcy.css">
+</head>
+<body data-jv-version="0.4.0">
+<header class="cabecera"><a href="./experiencias.html">← Todas las experiencias</a><span>JV STUDIO GESTURE</span><button id="limpio" aria-pressed="false">Vista limpia</button></header>
+<main>
+<section class="titulo"><p class="ceja">JV STUDIO GESTURE</p><h1>Matemáticas<br><em>con tus manos.</em></h1><p>Un pequeño mundo para mover, contar y descubrir.</p><span class="etiqueta">Acceso libre · Sin instalaciones ni registro</span></section>
+<details id="configuracion" open><summary>Prepara tu aventura</summary><div class="ajustes">
+<label>Nivel<select id="nivel"></select></label><label>Cómo jugar<select id="modo"><option value="exploro">Exploro · muevo y cuento</option><option value="aprendo">Aprendo · paso a paso</option><option value="juego">Juego · pienso y respondo</option></select></label>
+<label>Objetos<select id="familia"></select></label><label>Mano para mover<select id="dominante"><option value="derecha">Derecha</option><option value="izquierda">Izquierda</option></select></label>
+<label>Manos para responder<select id="manos"><option value="auto">Automático · recuerda ambas</option><option value="una">Usar una mano</option><option value="dos">Usar dos manos</option></select></label>
+<label>Confirmación (ms)<input id="confirmacion" type="number" min="500" max="3000" step="100" value="800"></label>
+<label>Pista (ms)<input id="pista-tiempo" type="number" min="2500" max="15000" step="500" value="2500"></label>
+<label>Asistencia de agarre<input id="asistencia" type="range" min="0" max="50" value="24"></label><label>Tolerancia al soltar<input id="tolerancia" type="range" min="0" max="80" value="44"></label>
+<label>Tamaño de objetos<select id="tamano"><option value="normal">Normal</option><option value="grande">Grande</option></select></label>
+<label><input id="ayudas" type="checkbox" checked> Ayudas visuales</label><label><input id="reducir" type="checkbox"> Reducir movimiento</label><label><input id="tecnico" type="checkbox"> Diagnóstico técnico</label>
+<button id="reiniciar">Empezar una partida nueva</button></div></details>
+<section class="juego" aria-label="Actividad matemática">
+<div id="visor" hidden><video id="video" autoplay playsinline muted></video><canvas id="manos-lienzo" aria-hidden="true"></canvas></div>
+<div class="barra"><span id="estrellas" aria-live="polite">0 de 10 estrellas</span><span id="etapa"></span></div>
+<div id="operacion" class="operacion" aria-label="Operación"></div>
+<p id="instruccion" class="instruccion" role="status" aria-live="polite"></p>
+<div class="acciones"><button id="repetir" aria-label="Repetir instrucción visual">↻ Repetir</button><button id="tutorial-abrir">Ver cómo se hace</button><button id="accion" class="principal">Vamos a jugar</button></div>
+<div id="tablero" class="tablero"><section id="trabajo" class="zona" aria-label="Zona de trabajo"><h2>Tu mesa</h2><div id="objetos-trabajo" class="objetos"></div></section><section id="reserva" class="zona reserva" aria-label="Bandeja y cesta"><h2 id="contenedor-titulo">Bandeja y cesta</h2><div id="objetos-reserva" class="objetos"></div></section><div id="cursor" hidden aria-hidden="true"></div></div>
+<div id="respuesta" hidden><p>Enséñalo con tus dedos, o elige una cantidad.</p><div id="cantidades" class="cantidades" aria-label="Respuestas alternativas"></div><div class="lectura"><span id="recuento">Esperando tus manos</span><progress id="progreso" max="1" value="0" aria-label="Confirmación de respuesta"></progress><span id="anillo" aria-hidden="true"></span></div></div>
+<div id="celebracion" hidden><img src="objetos/recompensa.svg" alt="Estrella conseguida"><p>¡Lo has conseguido!</p></div>
+</section>
+<section class="camara-panel"><div class="camara-cabecera"><h2>Tus manos</h2><button id="activar">Activar cámara</button><button id="detener" disabled>Detener cámara</button><label>Cámara<select id="dispositivo"><option value="">Frontal o predeterminada</option></select></label></div><p id="estado-camara" role="status">Cámara apagada. Puedes jugar con ratón, pantalla táctil o teclado.</p><p class="privacidad">La cámara se activa al pulsar el botón. El reconocimiento se realiza en este dispositivo. Sin micrófono, grabaciones ni envío de imágenes o coordenadas. Detenla cuando quieras. No guardamos tu nombre ni tu edad.</p></section>
+<details><summary>Ayuda para familias y educadores</summary><p>Todos los niveles están disponibles. No hay vidas, prisas ni penalizaciones. Elige Exploro para mover objetos y Aprendo para ver cada paso. En Juego se muestra la operación directamente.</p><p>Ratón o táctil: arrastra un objeto entre las dos zonas. Teclado: Tabulador elige un objeto, Intro o Espacio lo mueve a la otra zona. Las respuestas tienen botones de cero a diez.</p><p>Cámara: elige tu mano dominante para mover; junta índice y pulgar, transporta y separa para soltar. Para responder, extiende los dedos que quieras. Para cero, muestra un puño cerrado. Si desaparece una mano, el recuento espera. Puedes elegir explícitamente «Usar una mano».</p><p>Revisión experimental educativa. Las lecturas dudosas no se confirman. No se presenta como tratamiento ni certificación pedagógica.</p></details>
+<div class="acciones"><button id="exportar">Descargar informe TXT local</button><button id="pausar">Pausar</button></div><pre id="diagnostico" hidden></pre>
+</main>
+<dialog id="tutorial"><h2>Agarrar, llevar y soltar</h2><div class="demo" aria-label="Demostración: juntar los dedos, transportar el objeto y separarlos"><img src="objetos/manzana.svg" alt="Objeto que se transporta"><svg viewBox="0 0 180 120" role="img" aria-label="Índice y pulgar que forman una pinza"><path d="M30 99 40 60Q47 43 57 59L67 77 103 20Q114 7 120 22L96 78 132 48Q147 39 150 54L115 106Z" fill="#e9c2a6" stroke="#344a50" stroke-width="4"/><circle cx="108" cy="30" r="9" fill="none" stroke="#d4b465" stroke-width="3"/></svg><span>1 · Junta &nbsp; → &nbsp; 2 · Lleva &nbsp; → &nbsp; 3 · Separa</span></div><p id="tutorial-texto">Junta el índice y el pulgar. Mueve el objeto. Separa los dedos sobre la mesa o la cesta.</p><button id="tutorial-repetir">↻ Repetir demostración</button><button id="tutorial-cerrar" class="principal">Entendido · continuar</button></dialog>
+</body></html>
