@@ -31,6 +31,7 @@ services:
       - ../data/intro-video:/var/www/html/intro/video
       - ../data/intro-mp3:/var/www/html/intro/mp3
       - ../data/js-model:/var/www/html/js/model
+      - ../data/gesture-voces:/var/www/html/gesture/experiencias/locuciones/web04
     networks:
       - proxy
     labels:

@@ -9,6 +9,10 @@
 /data/intro-video/
 /data/intro-mp3/
 /data/js-model/
+/data/gesture-voces/
+
+# Voces de Gesture: solo en la carpeta externa, nunca en el repositorio
+/app/gesture/experiencias/locuciones/web04/
 
 # OS / editor noise
 .DS_Store
