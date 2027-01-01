@@ -91,14 +91,14 @@
       "layout": "normal",
       "glow": "rgba(95,181,181,.16)",
       "icon": "screen",
-      "description": "Aprender jugando con cuatro experiencias: señala, agarra y coloca, descubre las matemáticas con tus manos y pinta letras en el aire. Acceso libre, sin instalaciones ni registro.",
+      "description": "Aprender y crear con cinco experiencias: señala, agarra y coloca, descubre las matemáticas con tus manos, pinta letras en el aire y amuebla una casa. Acceso libre, sin instalaciones ni registro.",
       "tags": [
         "Cámara",
         "Gestos",
         "Educación",
         "Web"
       ],
-      "meta": "Cuatro experiencias · v <b>0.4.3</b>",
+      "meta": "Cinco experiencias · v <b>0.5.0</b>",
       "buttons": [
         {
           "label": "Descubrir Gesture",

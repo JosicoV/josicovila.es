@@ -1,0 +1,12 @@
+JV Studio Gesture Home
+
+Gráficos, catálogo de muebles y plano: originales de este proyecto.
+
+MediaPipe Tasks Vision 0.10.35 (JavaScript y WASM, sin modificar)
+  Origen: https://www.npmjs.com/package/@mediapipe/tasks-vision/v/0.10.35
+  Licencia: Apache 2.0, en ../experiencias/recursos/licencias/mediapipe-apache-2.0.txt
+
+Modelo Hand Landmarker, float16, versión 1 (sin modificar)
+  Licencia: Apache 2.0. Origen y huella en ../experiencias/recursos/licencias/LEEME.txt
+
+Sin audio, fuentes externas, analítica ni grabaciones.

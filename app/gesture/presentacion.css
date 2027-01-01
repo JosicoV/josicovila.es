@@ -41,6 +41,9 @@
 .jv-gesture-tarjeta p { font-size:15px; line-height:1.7; margin-bottom:16px; }
 .jv-gesture-tarjeta .jv-gesture-detalle { font-size:13px; color:var(--jv-suave); margin-bottom:28px; }
 .jv-gesture-tarjeta .jv-gesture-boton { margin-top:auto; }
+.jv-gesture-tarjeta-ancha { grid-column:1/-1; display:grid; grid-template-columns:1fr 1fr; gap:36px; align-items:center; }
+.jv-gesture-tarjeta-ancha .jv-gesture-esquema { max-height:250px; margin:0; }
+.jv-gesture-tarjeta-ancha .jv-gesture-numero { display:block; }
 .jv-gesture-alternativa { color:var(--jv-suave); font-size:13px; margin-top:24px; text-align:center; }
 .jv-gesture-pasos { list-style:none; display:grid; grid-template-columns:repeat(4,1fr); gap:28px; counter-reset:pasos; margin:32px 0; }
 .jv-gesture-pasos li { counter-increment:pasos; border-left:1px solid var(--jv-linea); padding-left:20px; }
@@ -62,5 +65,6 @@
 .jv-gesture-footer div { display:grid; gap:10px; }
 @media(max-width:900px) { .jv-gesture-hero { gap:28px; } .jv-gesture-main { padding-top:100px; } .jv-gesture-pasos { grid-template-columns:1fr 1fr; } .jv-gesture-contexto,.jv-gesture-privacidad { gap:30px; } .jv-gesture-tarjeta { padding:24px; } }
 @media(max-width:680px) { .jv-gesture-main { padding:95px 20px 50px; } .jv-gesture-hero { grid-template-columns:1fr; padding-bottom:45px; gap:42px; } .jv-gesture-miga { margin-bottom:25px; } .jv-gesture-figura { max-width:440px; width:100%; margin:auto; } .jv-gesture-experiencias,.jv-gesture-contexto,.jv-gesture-privacidad { grid-template-columns:1fr; } .jv-gesture-seccion-cabecera { display:block; } .jv-gesture-seccion-cabecera>p { margin-top:18px; } .jv-gesture-privacidad { padding:25px; gap:12px; } .jv-gesture-tarjeta h3 { font-size:30px; } .jv-gesture-footer { flex-wrap:wrap; padding-inline:20px; } .jv-gesture-footer div { width:100%; } .jv-gesture-acciones { gap:16px; } .jv-gesture-ceja { letter-spacing:.12em; } }
+@media(max-width:680px) { .jv-gesture-tarjeta-ancha { grid-template-columns:1fr; gap:20px; } }
 @media(max-width:360px) { .jv-gesture-pasos { grid-template-columns:1fr; } .jv-gesture-lema { font-size:52px; } .jv-gesture-boton { padding-inline:14px; } }
 @media(prefers-reduced-motion:reduce) { .jv-gesture-anillo { animation:none; } .jv-gesture * { scroll-behavior:auto; transition:none; } }

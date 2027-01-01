@@ -1,0 +1,70 @@
+{
+  "version": "0.5.0",
+  "home": {
+    "origen": "WEB-05 Gesture Home 0.5.0-experimental.2 (v02), código sin cambios; compilación vite.sitio.config.js",
+    "paquete_v02_sha256": "9ee318e4253162f0f004930b877dd5ddc7372d6f63864cd906924fdab5a48ce9",
+    "recursos": "Reutiliza modelo y WASM de ../experiencias/recursos (huellas idénticas)",
+    "files": {
+      "assets/index-Bd_I9FX2.js": "8206e9d969bf484ce0b86181148dd1ffed31ece9b9dc71f846d6dabb6882bf6b",
+      "assets/index-CyXVul2I.css": "2f735f0155dace6e1b55e1b10eb2465e917bf095ecf8f70076f6b051c59968fb",
+      "assets/vision_bundle-BsqFQnpg.js": "a33baa8cba05a3ed067de468c8b18120a06d45e68f1f50248cd5c1f91b4f0633",
+      "index.html": "b6662d20b8225ca33cd02c53ab17745d913e8d8d169736ac9ca4e4f593804894",
+      "LICENCIAS.txt": "a7a7e2804b5eb6874e73b172cbfecde48fa257b74a18c86cfddfc2457e7a4e4b"
+    }
+  },
+  "experiencias": {
+    "version": "0.4.3",
+    "files": {
+      "assets/anterior-B5K53qax.js": "5c924c0caf5f7bf6330f38a4243c2f392886efddfaa9afa2467756aa9f2e5e43",
+      "assets/anterior-By7co8Jd.css": "3d6d4938598dce6b293fe06cc6b1131246c24faab8527a5cf7594771d85fa9ee",
+      "assets/experiencias-BOQGno2G.css": "ef377c3714cb4dc8e3b3ae307e7d1768a5c0e3e39d5401112b31d5d90dc963b2",
+      "assets/letras-B5OcGW0_.js": "e2db7b25c23ac99e8aa19aebb8fc3612b58554cee477b6ef41eb2d86491a5ec5",
+      "assets/letras-BB2FoUcM.css": "8a46533059328fe6ead786ed0e5f2481e667259579b85d799814abcf696ab4de",
+      "assets/matematicas-DLuPaogb.js": "d9ccb5f085b4e6ee0954f12e3b5af920c84670c2b47176574df8e734fe4d08fa",
+      "assets/matematicas-QpEkj3r_.css": "f838eaaa89719f5205947909613fa632f087c4d09f5072e00627008d5d9575e2",
+      "assets/montserrat-cyrillic-ext-wght-normal-Cmc1_LUF.woff2": "4540c5ef4cbbc5a096effd2d7a239741c0f8d1fe56afea1d060db861cd63a5f8",
+      "assets/montserrat-cyrillic-wght-normal-CMtrrEDB.woff2": "b15175b2dab142e126df5fa3737036797218aa2cd4bb017fd25700975dbfc779",
+      "assets/montserrat-extra-wght-normal-Cv2mSMRi.woff2": "10c4e7c055a34f605004f7ae61adfe5e743411782347ab97d76422776dcafe2c",
+      "assets/montserrat-latin-ext-wght-normal-B_7B5AW0.woff2": "88e7f79e70f390f0fc7c05ce6f41c7399dc2fb8a69d37b10534bff3ae3be89db",
+      "assets/montserrat-latin-wght-normal-B5d5yhrU.woff2": "defd0e9855688499a01d8e6f849c74715eeb9ccb014325eb9f0b4fb93afe936a",
+      "assets/montserrat-vietnamese-wght-normal-fKHMlUP5.woff2": "a947370920fd6ad03d102e6f7a73f85e677de465b04f631b1dc7636677e98aca",
+      "assets/tipos-JTqsRESd.js": "3c66c442306de97a94c67d77d9640b4c190d60693ddbed1c723e4279c8e921e0",
+      "assets/vision_bundle-BsqFQnpg.js": "a33baa8cba05a3ed067de468c8b18120a06d45e68f1f50248cd5c1f91b4f0633",
+      "assets/voz-BhBsrvFT.js": "0aee04f39f229248709901c2c736e03483c1900a1f59eefbf2dcdb4a4c5b093c",
+      "assets/voz-WUsOYT8N.css": "79c3fac617d3e79557801239a74a1bb59ac891a610c32750cbdcc9269c564300",
+      "configuracion-web03.json": "99968cc76c9e9010b68398863d802cb96387644966d90d4d162f3afe098ce3e2",
+      "experiencias.html": "1c4bd73886d5d71917a73811309fe80e8d7c7136142a1d713cc78ac28a3c5daa",
+      "icono.svg": "e68ba054603a4161b992834f3925ae90ef06254cd7e6ee947dcb7a3fb1103c24",
+      "index.html": "1684ad466980250df82e73512da24398d8aad6ef7b24802cd77144ff73267320",
+      "letras.html": "9b3df872e80abc249c226b391b2cbe4de5e7be10f4b65e088c5fdd24ccb0c90a",
+      "locuciones/voice-manifest.json": "66705784e7ef1f5fbf1b8e4b2edfead63d97dfa134cb0383c9fff62094c7329d",
+      "matematicas.html": "c7e8cbee4879ef6cb748a5995aa999b16df341154c2b426e03da2a02dae80e8c",
+      "objetos/bandeja.svg": "0be1b927b9531c92c1f50fa414cbf3f8b05d1a2cb33f71e9a2d88a7e1c6e0275",
+      "objetos/caja.svg": "e5b2ad8dec1e0bfc91f9bb97dcd01f60ec87ac6ae5cbb2258103fcf0c2836b56",
+      "objetos/cesta.svg": "79447c93deeba479686e3e0c149938af884584ff932de11908f9085385219f0d",
+      "objetos/cuadrado.svg": "01e528d7c9e7c6c3cfaaf7e5919ebcbec8a5b510dc13865bc662787fe055c512",
+      "objetos/estrella.svg": "bceef1844bccb6cc7c4a1db842f6c06eb411b5062afa13de48d287297cb8ca2d",
+      "objetos/manzana.svg": "e7b788b9ec00ce03f19f67547f70b25477b4aaf08390c7b406cfe81996c558fb",
+      "objetos/pera.svg": "a314a765642b1a70eecbbb2f6f6677751da26c8c589ad6aa1ac1c0df90cd5181",
+      "objetos/recompensa.svg": "92087325f2b86d38fecf1f2f7eed4ea3715d8a813698be244a2bc07734b680cb",
+      "objetos/tomate.svg": "5968a763335b4feee800500683fcdbeb65b7f525a01ef420b1a62e1fe3f090ab",
+      "objetos/trabajo.svg": "aeaa5540502b5308fd286632213d64f43c11714cd848a775acd51aeceff0d2b9",
+      "objetos/triangulo.svg": "bda937fee29af08279ac2abdd598d3406029f76acc335eeca4089c8cebfe5599",
+      "recursos/licencias/LEEME.txt": "8732b04a1d28665aa6e2b7b086ce7bc22a35139c7b53303074cead17c69b9185",
+      "recursos/licencias/mediapipe-apache-2.0.txt": "364aafdc6c88e810a89323e46a2c50b7e5e2e67076c89d20eb9732031fa36a3b",
+      "recursos/licencias/montserrat-ofl.txt": "e8ea3e532e2fcccd6fc50989bbb31869e424cd5f00dc4f63f866b08a4c2ebd9c",
+      "recursos/modelos/hand_landmarker.task": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+      "recursos/wasm/vision_wasm_internal.js": "e7fd9858e8e8f221d9b96eddc11f8e077f263e0b7bbd79d3cbe882b134274f8c",
+      "recursos/wasm/vision_wasm_internal.wasm": "6a5c64584c2ab61c763b6e204afbdbc7ce1caf7f5216187322bca8df94f646bc",
+      "recursos/wasm/vision_wasm_nosimd_internal.js": "438d1fe8ff7f4d946025bc211c291543c037d8a3785ed4eee60f1f521b236296",
+      "recursos/wasm/vision_wasm_nosimd_internal.wasm": "8a3092d34c79d3f57e6ba8592105e8a90f6b07c27891ffecd14cca428bfd3e31"
+    },
+    "adaptaciones_html": {
+      "index.html": "ee02c9fa97bb189f5d9d91bc56744f5121dfb6e950b28f43ad41cfa8cc2ef81c",
+      "experiencias.html": "0a800f9a9729ee70bda96232481fdca47b6083d7bf0a55a7eef2e79d340e9f2e",
+      "matematicas.html": "68a232fc2507c3d9d787a5b7d392fc35cacec34bfc5c6777dfc199b7dbb6071b",
+      "letras.html": "2f9302285e5570a230597bdf50e3df34154f2a250f7ccdb54658e845e68128e0"
+    }
+  },
+  "privados_incluidos": false
+}
